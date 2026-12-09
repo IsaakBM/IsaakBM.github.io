@@ -87,33 +87,13 @@ Schoeman DS, Sen Gupta A, Harrison CS, Everett J, **Brito-Morales I**, Hannah L,
 
 ### Identifying marine climate refugia to advance climate-smart conservation.
 
-Sanz-Martin M, Olguin-Jacobson C, Bolin JA, Quiles-Pons C, **Brito-Morales I**, Garcia Molinos J, Hidalgo M, Alabia ID, Gissi E, Provost MM, Micheli F, Arafeh-Dalmau N. *Trends in Ecology & Evolution*. In press.
+Sanz-Martín M, Olguín-Jacobson C, Bolin JA, Quiles-Pons C, **Brito-Morales I**, García Molinos J, Hidalgo M, Alabia ID, Gissi E, Provost MM, Micheli F, Arafeh-Dalmau N. 2026. *Trends in Ecology & Evolution* 41(7), 651–667.
 
 ::: {.tag-row}
 `marine refugia` `climate-smart conservation` `protected areas`
 :::
 
 **Significance:** Reviews how marine climate refugia can strengthen climate-smart conservation and protected-area planning.
-
-[DOI](https://doi.org/10.1016/j.tree.2026.04.007) | [Code](https://github.com/IsaakBM/tree_climate_refugia)
-:::
-:::
-
-## Accepted / In Press
-
-::: {.publication-list}
-::: {.publication}
-::: {.pub-meta}
-**Co-author** · climate-velocity and reproducible figures lead · *Trends in Ecology & Evolution* · 2026
-:::
-
-### Identifying marine climate refugia to advance climate-smart conservation.
-
-Marina Sanz-Martin, Carolina Olguin-Jacobson, Jessica A. Bolin, Carla Quiles-Pons, **Isaac Brito-Morales**, Jorge Garcia Molinos, Manuel Hidalgo, Irene D. Alabia, Elena Gissi, Mikaela M. Provost, Fiorenza Micheli, Nur Arafeh-Dalmau. 2026. *Trends in Ecology & Evolution*. In press.
-
-::: {.tag-row}
-`marine refugia` `climate adaptation` `conservation planning`
-:::
 
 [DOI](https://doi.org/10.1016/j.tree.2026.04.007) | [Code](https://github.com/IsaakBM/tree_climate_refugia)
 :::
@@ -188,6 +168,22 @@ Lee Hannah, Sarayu Ramnath, Kylie L. Scales, Vincent Rossi, Ana Sequeira, Tammy 
 :::
 
 [DOI](https://doi.org/10.1111/con4.70106)
+:::
+
+::: {.publication}
+::: {.pub-meta}
+**Co-author** · climate-velocity and reproducible figures lead · *Trends in Ecology & Evolution* · 2026
+:::
+
+### Identifying marine climate refugia to advance climate-smart conservation.
+
+Marina Sanz-Martín, Carolina Olguín-Jacobson, Jessica A. Bolin, Carla Quiles-Pons, **Isaac Brito-Morales**, Jorge García Molinos, Manuel Hidalgo, Irene D. Alabia, Elena Gissi, Mikaela M. Provost, Fiorenza Micheli, Nur Arafeh-Dalmau. 2026. *Trends in Ecology & Evolution* 41(7), 651–667.
+
+::: {.tag-row}
+`marine refugia` `climate adaptation` `conservation planning`
+:::
+
+[DOI](https://doi.org/10.1016/j.tree.2026.04.007) | [Code](https://github.com/IsaakBM/tree_climate_refugia)
 :::
 
 ::: {.publication}
