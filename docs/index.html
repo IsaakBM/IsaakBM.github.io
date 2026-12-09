@@ -176,6 +176,51 @@ header#title-block-header {
 
 
 
+<style>
+.paper-ticker { position: fixed; z-index: 1000; inset: var(--paper-nav-bottom, 60px) 0 auto; background: #eaf5f5; border-bottom: 2px solid #087582; color: #183b3e; }
+.paper-ticker a { display: flex; align-items: center; gap: .75rem; padding: .8rem 1rem; font-size: 1.08rem; color: #075861; }
+.paper-ticker-window { flex: 1; min-width: 0; overflow: hidden; }
+.paper-ticker-track { display: flex; width: max-content; animation: paper-scroll 24s linear infinite; }
+.paper-ticker-track span { white-space: nowrap; padding-inline-end: 3rem; }
+.paper-ticker:hover .paper-ticker-track, .paper-ticker:focus-within .paper-ticker-track,
+.paper-ticker:has(input:checked) .paper-ticker-track { animation-play-state: paused; }
+.paper-ticker label { display: flex; align-items: center; gap: .3rem; margin: 0 .75rem; font-size: .8rem; }
+.paper-ticker { display: flex; align-items: center; }
+.paper-ticker a { flex: 1; min-width: 0; }
+.paper-ticker + .hero { margin-top: 4rem; }
+@keyframes paper-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .paper-ticker-track { animation: none; width: auto; }
+  .paper-ticker-track span { white-space: normal; padding: 0; }
+  .paper-ticker-track [aria-hidden], .paper-ticker label { display: none; }
+}
+</style>
+<aside class="paper-ticker" aria-label="New paper announcement">
+  <a href="./posts/static-boundary-climate-strategy/index.html">
+    <span class="paper-ticker-window"><span class="paper-ticker-track">
+      <span><strong>New in Conservation Letters</strong> · How can marine conservation keep pace with a dynamic ocean?</span>
+      <span aria-hidden="true"><strong>New in Conservation Letters</strong> · How can marine conservation keep pace with a dynamic ocean?</span>
+    </span></span>
+    <strong>Read &amp; watch &rarr;</strong>
+  </a>
+  <label><input type="checkbox"> Pause</label>
+</aside>
+<script>
+(() => {
+  const header = document.getElementById("quarto-header");
+  const ticker = document.querySelector(".paper-ticker");
+  if (!header || !ticker) return;
+  const alignTicker = () => {
+    ticker.style.setProperty("--paper-nav-bottom", Math.max(0, header.getBoundingClientRect().bottom) + "px");
+  };
+  alignTicker();
+  new ResizeObserver(alignTicker).observe(header);
+  new MutationObserver(alignTicker).observe(header, { attributes: true, attributeFilter: ["class", "style"] });
+  header.addEventListener("transitionend", alignTicker);
+  window.addEventListener("scroll", alignTicker, { passive: true });
+})();
+</script>
+
 <div class="hero">
 <div class="hero-copy">
 <section id="marine-climate-change-ecology-biodiversity-redistribution-and-conservation-planning." class="level2">
