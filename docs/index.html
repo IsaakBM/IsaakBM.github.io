@@ -181,7 +181,8 @@ header#title-block-header {
 .paper-ticker a { display: flex; align-items: center; gap: .75rem; padding: .8rem 1rem; font-size: 1.08rem; color: #075861; }
 .paper-ticker-window { flex: 1; min-width: 0; overflow: hidden; }
 .paper-ticker-track { display: flex; width: max-content; animation: paper-scroll 24s linear infinite; }
-.paper-ticker-track span { white-space: nowrap; padding-inline-end: 3rem; }
+.paper-ticker-track > span { white-space: nowrap; padding-inline-end: 3rem; }
+.paper-ticker-track strong { display: inline-flex; align-items: center; gap: .25em; }
 .paper-ticker:hover .paper-ticker-track, .paper-ticker:focus-within .paper-ticker-track,
 .paper-ticker:has(input:checked) .paper-ticker-track { animation-play-state: paused; }
 .paper-ticker label { display: flex; align-items: center; gap: .3rem; margin: 0 .75rem; font-size: .8rem; }
@@ -189,17 +190,28 @@ header#title-block-header {
 .paper-ticker a { flex: 1; min-width: 0; }
 .paper-ticker + .hero { margin-top: 4rem; }
 @keyframes paper-scroll { to { transform: translateX(-50%); } }
+.paper-ticker-track strong > span { display: inline-block; animation: paper-siren 1.8s ease-in-out infinite; }
+.paper-ticker-track strong > span:last-child { animation-delay: .2s; }
+.paper-ticker:hover .paper-ticker-track strong > span,
+.paper-ticker:focus-within .paper-ticker-track strong > span,
+.paper-ticker:has(input:checked) .paper-ticker-track strong > span { animation-play-state: paused; }
+@keyframes paper-siren {
+  0%, 100% { transform: perspective(2em) rotateY(0); filter: brightness(1); }
+  25% { transform: perspective(2em) rotateY(40deg); filter: brightness(1.2) drop-shadow(0 0 .2em #d52835); }
+  75% { transform: perspective(2em) rotateY(-40deg); filter: brightness(1.2) drop-shadow(0 0 .2em #d52835); }
+}
 @media (prefers-reduced-motion: reduce) {
+  .paper-ticker-track strong > span { animation: none; }
   .paper-ticker-track { animation: none; width: auto; }
-  .paper-ticker-track span { white-space: normal; padding: 0; }
+  .paper-ticker-track > span { white-space: normal; padding: 0; }
   .paper-ticker-track [aria-hidden], .paper-ticker label { display: none; }
 }
 </style>
 <aside class="paper-ticker" aria-label="New paper announcement">
   <a href="./posts/static-boundary-climate-strategy/index.html">
     <span class="paper-ticker-window"><span class="paper-ticker-track">
-      <span><strong>New in Conservation Letters</strong> · How can marine conservation keep pace with a dynamic ocean?</span>
-      <span aria-hidden="true"><strong>New in Conservation Letters</strong> · How can marine conservation keep pace with a dynamic ocean?</span>
+      <span><strong><span aria-hidden="true">&#128680;</span> New Paper Alert <span aria-hidden="true">&#128680;</span></strong> · How can marine conservation keep pace with a dynamic ocean? · <em>Conservation Letters</em></span>
+      <span aria-hidden="true"><strong><span aria-hidden="true">&#128680;</span> New Paper Alert <span aria-hidden="true">&#128680;</span></strong> · How can marine conservation keep pace with a dynamic ocean? · <em>Conservation Letters</em></span>
     </span></span>
     <strong>Read &amp; watch &rarr;</strong>
   </a>
