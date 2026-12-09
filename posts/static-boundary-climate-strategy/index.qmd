@@ -1,0 +1,29 @@
+---
+title: "A static boundary is not a climate strategy"
+description: "What would it look like to design marine conservation for an ocean that keeps changing?"
+date: "2026-12-08"
+author: Isaac Brito-Morales
+categories: [research, marine conservation, climate change]
+resources:
+  - instagram-reel-en-centred.mp4
+---
+
+Too often, climate change enters conservation after the key decisions have already been made. The area is chosen, the map is drawn, the boundaries are fixed. Only then comes the question: **How do we include climate change?**
+
+By then, some of the decisions that would help us respond are already behind us.
+
+<figure style="width: 100%; max-width: 360px; margin: 1.5rem auto;">
+  <video controls playsinline autoplay muted preload="metadata" aria-label="Isaac Brito-Morales on designing marine conservation for a changing ocean" style="display: block; width: 100%; height: auto;">
+    <source src="instagram-reel-en-centred.mp4" type="video/mp4">
+    <a href="instagram-reel-en-centred.mp4">Download the video</a>
+  </video>
+  <figcaption>Isaac Brito-Morales on designing marine conservation for a changing ocean.</figcaption>
+</figure>
+
+That’s the difference I care about between managing conservation under climate change and designing it for climate change. Species move. Habitats shift. A protected area can still have the same boundaries years later, even when the conditions that made it worth protecting have changed.
+
+Some areas should keep fixed boundaries. The question is what we do when the ecology moves. When we draw a boundary, we should also decide what to monitor, what would trigger a review, and who can act when the species we’re trying to protect move across it. That last part matters when the response depends on more than one agency or jurisdiction.
+
+For me, that’s why science needs to be part of the conversation while there’s still time to change the design. That’s the argument we make in our new paper.
+
+[Evolving Area-Based Conservation for a Dynamic Ocean](https://doi.org/10.1111/con4.70106) · *Conservation Letters* · 8 December 2026
