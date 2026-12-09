@@ -104,20 +104,6 @@ Sanz-Martin M, Olguin-Jacobson C, Bolin JA, Quiles-Pons C, **Brito-Morales I**, 
 ::: {.publication-list}
 ::: {.publication}
 ::: {.pub-meta}
-**First author** · *Conservation Letters* · 2026
-:::
-
-### Evolving area-based conservation for a dynamic ocean.
-
-**Isaac Brito-Morales**, Yulia Egorova, Lee Hannah, Guillermo Ortuño Crespo, Nur Arafeh-Dalmau. 2026. *Conservation Letters*. In press.
-
-::: {.tag-row}
-`dynamic ocean` `area-based conservation` `climate adaptation`
-:::
-:::
-
-::: {.publication}
-::: {.pub-meta}
 **Co-author** · climate-velocity and reproducible figures lead · *Trends in Ecology & Evolution* · 2026
 :::
 
@@ -188,6 +174,22 @@ Lee Hannah, Sarayu Ramnath, Kylie L. Scales, Vincent Rossi, Ana Sequeira, Tammy 
 ## Published Papers
 
 ::: {.publication-list}
+::: {.publication}
+::: {.pub-meta}
+**First author** · *Conservation Letters* · Published online December 8, 2026
+:::
+
+### Evolving Area-Based Conservation for a Dynamic Ocean
+
+**Isaac Brito-Morales**, Yulia Egorova, Lee Hannah, Guillermo Ortuño Crespo, Nur Arafeh-Dalmau. 2026. *Conservation Letters* 19(6), e70106.
+
+::: {.tag-row}
+`dynamic ocean` `area-based conservation` `climate adaptation`
+:::
+
+[DOI](https://doi.org/10.1111/con4.70106)
+:::
+
 ::: {.publication}
 ::: {.pub-meta}
 **Co-author** · climate-velocity section lead · *Nature Reviews Biodiversity* · 2025

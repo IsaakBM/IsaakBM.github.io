@@ -81,7 +81,7 @@ IKI Save the Blue Five and Belmont Forum Ocean Front Change
 ::: {.content-band .subtle}
 ## Selected Publications
 
-Three first-author papers anchor the research program; the full publication page includes contribution roles, DOI links, preprints, and code repositories.
+New in *Conservation Letters*: [Evolving Area-Based Conservation for a Dynamic Ocean](https://doi.org/10.1111/con4.70106), published online December 8, 2026. The paper explores how adaptive spatial design and flexible governance can help marine conservation keep pace with a changing ocean.
 
 ::: {.publication-list .selected-publications}
 ::: {.publication}
