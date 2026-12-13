@@ -4,6 +4,7 @@ project:
   resources:
     - googlea62d897c821078dc.html
   pre-render: scripts/sync-cv.sh
+  post-render: scripts/canonicalize-sitemap.py
 
 website:
   title: "Dr Isaac Brito-Morales"
