@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - googlea62d897c821078dc.html
   pre-render: scripts/sync-cv.sh
 
 website:
