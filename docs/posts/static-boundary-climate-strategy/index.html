@@ -73,6 +73,54 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
+<style>
+#quarto-content {
+  background-color: #142b33;
+}
+#quarto-content main {
+  box-sizing: border-box;
+  width: min(100%, 48rem);
+  justify-self: center;
+  margin-top: 0;
+  overflow-wrap: break-word;
+}
+#quarto-content #title-block-header {
+  box-sizing: border-box;
+  margin-bottom: 0;
+  padding: 2rem .5rem;
+  color: #fff;
+}
+#title-block-header .title, #title-block-header .description,
+#title-block-header .quarto-title-meta, #title-block-header .quarto-category {
+  color: inherit;
+}
+.article-reading-panel {
+  padding: 1.5rem;
+  background: #142b33;
+  color: #f5fafb;
+}
+.article-reading-panel a { color: #91e3e8; }
+.backdrop-credit { font-size: .875rem; color: #c0d5d9; text-align: right; }
+.article-hero-photo { display: block; width: 100%; height: auto; }
+@media (min-width: 768px) {
+  #quarto-content {
+    --photo-height: 58vw;
+    background-image: radial-gradient(ellipse at top left, #102833f5, #102833a6 40%, transparent 74%),
+      url("whale-and-krill-fishing-vessel.jpg");
+    background-size: 75% calc(var(--photo-height) * .64), 100% auto;
+    background-position: left top, center -5vw;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+  }
+  #quarto-content #title-block-header { min-height: var(--photo-height); }
+  #title-block-header .quarto-title,
+  #title-block-header .quarto-title-meta { max-width: 34rem; }
+  .article-hero-photo { display: none; }
+}
+@media (max-width: 575.98px) {
+  .article-reading-panel { padding: 1rem; }
+}
+</style>
 
 
 <meta property="og:title" content="A static boundary is not a climate strategy – Dr Isaac Brito-Morales">
@@ -210,26 +258,39 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="whale-and-krill-fishing-vessel.jpg" class="img-fluid figure-img" style="width:100.0%" alt="A whale surfaces in the foreground near a krill fishing vessel."></p>
-<figcaption>A whale surfaces near a krill fishing vessel. Photo: Sea Shepherd.</figcaption>
-</figure>
+<div class="backdrop-credit">
+<p><img class="article-hero-photo" src="whale-and-krill-fishing-vessel.jpg" alt="A whale surfaces near a krill fishing vessel." width="1600" height="1067"></p>
+<p>Photo: <strong>Sea Shepherd</strong>.</p>
 </div>
+<div class="article-reading-panel">
 <p>Too often, climate change enters conservation after the key decisions have already been made. The area is chosen, the map is drawn, the boundaries are fixed. Only then comes the question: <strong>How do we include climate change?</strong></p>
 <p>By then, some of the decisions that would help us respond are already behind us.</p>
 <figure style="width: 100%; max-width: 360px; margin: 1.5rem auto;" class="figure">
-<video controls="" playsinline="" autoplay="" muted="" preload="metadata" aria-label="Isaac Brito-Morales on designing marine conservation for a changing ocean" style="display: block; width: 100%; height: auto;">
-<source src="instagram-reel-en-centred.mp4" type="video/mp4">
-<a href="instagram-reel-en-centred.mp4">Download the video</a> </video>
-<figcaption>
-Isaac Brito-Morales on designing marine conservation for a changing ocean.
-</figcaption>
+  <video id="article-reel" controls="" playsinline="" muted="" preload="none" poster="reel-poster.jpg" aria-label="Isaac Brito-Morales on designing marine conservation for a changing ocean" style="display: block; width: 100%; aspect-ratio: 9 / 16;">
+    <source src="reel-mobile.mp4" media="(max-width: 767px)" type="video/mp4">
+    <source src="instagram-reel-en-centred.mp4" type="video/mp4">
+    <a href="instagram-reel-en-centred.mp4">Download the video</a>
+  </video>
+  <figcaption>Isaac Brito-Morales on designing marine conservation for a changing ocean.</figcaption>
 </figure>
+<script>
+(() => {
+  const reel = document.getElementById("article-reel");
+  if (!("IntersectionObserver" in window)) return;
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  let played = false;
+  reel.addEventListener("play", () => { played = true; });
+  new IntersectionObserver(([entry]) => {
+    if (entry.intersectionRatio < .35) reel.pause();
+    else if (!played && !reducedMotion.matches) reel.play().catch(() => {});
+  }, { threshold: .35 }).observe(reel);
+})();
+</script>
 <p>That’s the difference I care about between managing conservation under climate change and designing it for climate change. Species move. Habitats shift. A protected area can still have the same boundaries years later, even when the conditions that made it worth protecting have changed.</p>
 <p>Some areas should keep fixed boundaries. The question is what we do when the ecology moves. When we draw a boundary, we should also decide what to monitor, what would trigger a review, and who can act when the species we’re trying to protect move across it. That last part matters when the response depends on more than one agency or jurisdiction.</p>
 <p>For me, that’s why science needs to be part of the conversation while there’s still time to change the design. That’s the argument we make in our new paper.</p>
 <p><a href="https://doi.org/10.1111/con4.70106">Evolving Area-Based Conservation for a Dynamic Ocean</a> · <em>Conservation Letters</em> · 8 December 2026</p>
+</div>
 
 
 
