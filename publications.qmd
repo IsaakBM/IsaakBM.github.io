@@ -151,6 +151,26 @@ Lee Hannah, Sarayu Ramnath, Kylie L. Scales, Vincent Rossi, Ana Sequeira, Tammy 
 :::
 :::
 
+## Manuscripts in Preparation
+
+::: {.publication-list}
+::: {.publication}
+::: {.pub-meta}
+**Sole author**
+:::
+
+### What happens to ocean conservation on 1 January 2031?
+
+**Isaac Brito-Morales**.
+:::
+
+::: {.publication}
+### A global high-resolution three-dimensional ocean climate dataset for biodiversity and ecosystem modelling
+
+**Isaac Brito-Morales**, Yulia Egorova.
+:::
+:::
+
 ## Published Papers
 
 ::: {.publication-list}

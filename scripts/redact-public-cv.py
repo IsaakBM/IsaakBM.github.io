@@ -17,7 +17,7 @@ REDACTIONS_BY_PAGE = {
     ],
     2: [
         # Hide mentoring details to protect mentee privacy.
-        (36, 456, 560, 772),
+        (36, 477, 560, 793),
     ],
     3: [
         # Hide referee names and email addresses.
