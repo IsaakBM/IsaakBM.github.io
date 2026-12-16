@@ -351,6 +351,20 @@ Arafeh-Dalmau N, **Brito-Morales I**, Schoeman DS, Possingham HP, Klein CJ, Rich
 :::
 :::
 
+## Technical briefs
+
+::: {.publication-list}
+::: {.publication}
+::: {.pub-meta}
+**Technical brief** · Zenodo · December 16, 2026
+:::
+
+### [Technical Brief: Recommended actions for climate-smart implementation of the BBNJ Agreement](https://doi.org/10.5281/zenodo.25191081)
+
+Ana M Queiros, Lisa Levin, Juliano Palacios-Abrantes, Matt Frost, Susanna Lidström, Christine Gaebel, Kristine Buenafe, Andres Beita-Jiménez, Anna Lafforgue, Anna Metaxas, Anthony Richardson, Derek Tittensor, Fuad Bateh, **Isaac Brito-Morales**, Jason D. Everett, Kristen Johannes, Elizabeth Talbot, Lowri Mai Griffiths, Magie Rodríguez, Pierre Karleskind, Sheila JJ Heymans, Tanya Brodie Rudolph, Talya S. ten Brink, Tekau Frere, Thecla Keizer, Tom Brook, Tom Dallison, Victor Brun.
+:::
+:::
+
 ## Research Outputs Beyond Papers
 
 ::: {.publication-list}
