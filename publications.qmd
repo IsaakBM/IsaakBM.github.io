@@ -363,6 +363,18 @@ Arafeh-Dalmau N, **Brito-Morales I**, Schoeman DS, Possingham HP, Klein CJ, Rich
 
 Ana M Queiros, Lisa Levin, Juliano Palacios-Abrantes, Matt Frost, Susanna Lidström, Christine Gaebel, Kristine Buenafe, Andres Beita-Jiménez, Anna Lafforgue, Anna Metaxas, Anthony Richardson, Derek Tittensor, Fuad Bateh, **Isaac Brito-Morales**, Jason D. Everett, Kristen Johannes, Elizabeth Talbot, Lowri Mai Griffiths, Magie Rodríguez, Pierre Karleskind, Sheila JJ Heymans, Tanya Brodie Rudolph, Talya S. ten Brink, Tekau Frere, Thecla Keizer, Tom Brook, Tom Dallison, Victor Brun.
 :::
+
+::: {.publication}
+::: {.pub-meta}
+**Technical note no. 22** · IUCN WCPA · June 2025
+:::
+
+### [Connectivity in the Context of the BBNJ Agreement](https://iucn.org/resources/information-brief/iucn-wcpa-technical-note-connectivity-context-bbnj-agreement)
+
+IUCN WCPA High Seas Specialist Group. Gland, Switzerland. 9 pp.
+
+Written by Guillermo Ortuño Crespo, Kristine Buenafe, **Isaac Brito-Morales**, Tammy Davies, Susie Grant, Patrick N. Halpin, Barbara Lausche, Laur Aaron, Anna Metaxas, Spike Millington, Gabriel Oppler, Shane Orchard, Anthony J. Richardson, Fabrice Stephenson, and Emily Stokes.
+:::
 :::
 
 ## Research Outputs Beyond Papers
