@@ -2,35 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://isaakbm.github.io/cv.html</loc>
-    <lastmod>2026-07-13T23:10:12.021Z</lastmod>
+    <lastmod>2026-12-17T22:03:31.459Z</lastmod>
   </url>
   <url>
     <loc>https://isaakbm.github.io/publications.html</loc>
-    <lastmod>2026-12-17T17:11:09.844Z</lastmod>
+    <lastmod>2026-12-17T21:53:04.178Z</lastmod>
   </url>
   <url>
     <loc>https://isaakbm.github.io/projects.html</loc>
-    <lastmod>2026-07-13T22:30:56.987Z</lastmod>
+    <lastmod>2026-12-17T21:53:03.936Z</lastmod>
   </url>
   <url>
-    <loc>https://isaakbm.github.io/posts/ocean-climate-downscaling-pipeline/index.html</loc>
+    <loc>https://isaakbm.github.io/posts/welcome/index.html</loc>
     <lastmod>2026-06-22T16:58:04.471Z</lastmod>
-  </url>
-  <url>
-    <loc>https://isaakbm.github.io/contact.html</loc>
-    <lastmod>2026-07-13T22:28:31.582Z</lastmod>
-  </url>
-  <url>
-    <loc>https://isaakbm.github.io/research.html</loc>
-    <lastmod>2026-12-17T20:10:29.971Z</lastmod>
   </url>
   <url>
     <loc>https://isaakbm.github.io/posts/static-boundary-climate-strategy/index.html</loc>
     <lastmod>2026-12-17T20:13:10.568Z</lastmod>
   </url>
   <url>
-    <loc>https://isaakbm.github.io/posts/welcome/index.html</loc>
+    <loc>https://isaakbm.github.io/research.html</loc>
+    <lastmod>2026-12-17T21:52:42.340Z</lastmod>
+  </url>
+  <url>
+    <loc>https://isaakbm.github.io/teaching.html</loc>
+    <lastmod>2026-12-17T21:52:42.358Z</lastmod>
+  </url>
+  <url>
+    <loc>https://isaakbm.github.io/contact.html</loc>
+    <lastmod>2026-07-13T22:28:31.582Z</lastmod>
+  </url>
+  <url>
+    <loc>https://isaakbm.github.io/posts/ocean-climate-downscaling-pipeline/index.html</loc>
     <lastmod>2026-06-22T16:58:04.471Z</lastmod>
+  </url>
+  <url>
+    <loc>https://isaakbm.github.io/leadership.html</loc>
+    <lastmod>2026-12-17T22:03:31.438Z</lastmod>
   </url>
   <url>
     <loc>https://isaakbm.github.io/</loc>

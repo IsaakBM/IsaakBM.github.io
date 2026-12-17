@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Research tools, applied conservation projects, and teaching materials.">
+<meta name="description" content="Research projects, interactive Shiny viewers and reusable software for quantitative ocean science and marine conservation.">
 
-<title>Projects – Dr Isaac Brito-Morales</title>
+<title>Projects &amp; Tools – Dr Isaac Brito-Morales</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-eb34dd08303bab43760d39d1b5869eb0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-736994a640a6d5107288bc97d33913c9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,12 +73,16 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 
 
-<meta property="og:title" content="Projects – Dr Isaac Brito-Morales">
-<meta property="og:description" content="Research tools, applied conservation projects, and teaching materials.">
+<meta property="og:title" content="Projects &amp; Tools – Dr Isaac Brito-Morales">
+<meta property="og:description" content="Research projects, interactive Shiny viewers and reusable software for quantitative ocean science and marine conservation.">
+<meta property="og:image" content="https://isaakbm.github.io/content/images/ocean-downscaling-viewer-preview.webp">
 <meta property="og:site_name" content="Dr Isaac Brito-Morales">
-<meta name="twitter:title" content="Projects – Dr Isaac Brito-Morales">
-<meta name="twitter:description" content="Research tools, applied conservation projects, and teaching materials.">
+<meta property="og:image:alt" content="The Ocean Downscaling Viewer shows a sea-temperature raster in the Eastern Pacific, with environmental variable, depth, scenario and time controls alongside the map.">
+<meta name="twitter:title" content="Projects &amp; Tools – Dr Isaac Brito-Morales">
+<meta name="twitter:description" content="Research projects, interactive Shiny viewers and reusable software for quantitative ocean science and marine conservation.">
+<meta name="twitter:image" content="https://isaakbm.github.io/content/images/ocean-downscaling-viewer-preview.webp">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="The Ocean Downscaling Viewer shows a sea-temperature raster in the Eastern Pacific, with environmental variable, depth, scenario and time controls alongside the map.">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -115,6 +119,14 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Projects &amp; Tools</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./leadership.html"> 
+<span class="menu-text">Leadership &amp; Impact</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./posts.html"> 
 <span class="menu-text">Posts</span></a>
   </li>  
@@ -141,9 +153,10 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul>
-  <li><a href="#selected-research-tools-projects" id="toc-selected-research-tools-projects" class="nav-link active" data-scroll-target="#selected-research-tools-projects">Selected Research Tools &amp; Projects</a></li>
-  <li><a href="#workshops-and-teaching-materials" id="toc-workshops-and-teaching-materials" class="nav-link" data-scroll-target="#workshops-and-teaching-materials">Workshops and Teaching Materials</a></li>
+  <ul class="collapse">
+  <li><a href="#research-projects" id="toc-research-projects" class="nav-link active" data-scroll-target="#research-projects">Research projects</a></li>
+  <li><a href="#research-software-and-data" id="toc-research-software-and-data" class="nav-link" data-scroll-target="#research-software-and-data">Research software and data</a></li>
+  <li><a href="#workshops-and-teaching-materials" id="toc-workshops-and-teaching-materials" class="nav-link" data-scroll-target="#workshops-and-teaching-materials">Workshops and teaching materials</a></li>
   </ul>
 </nav>
     </div>
@@ -152,12 +165,12 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Projects</h1>
+<h1 class="title">Projects &amp; Tools</h1>
 </div>
 
 <div>
   <div class="description">
-    Research tools, applied conservation projects, and teaching materials.
+    Research projects, interactive Shiny viewers and reusable software for quantitative ocean science and marine conservation.
   </div>
 </div>
 
@@ -174,92 +187,82 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>These projects emphasize reusable science: data products, decision-support tools, workshops, and workflows that help collaborators move from climate and biodiversity data to conservation action.</p>
-<section id="selected-research-tools-projects" class="level2">
-<h2 class="anchored" data-anchor-id="selected-research-tools-projects">Selected Research Tools &amp; Projects</h2>
+<p><a href="#research-software-and-data">Jump to the interactive viewers and software</a></p>
+<section id="research-projects" class="level2">
+<h2 class="anchored" data-anchor-id="research-projects">Research projects</h2>
+<div class="project-grid detail-cards">
+<section id="save-the-blue-five" class="level3 project-card">
+<h3 class="anchored" data-anchor-id="save-the-blue-five">Save the Blue Five</h3>
+<p>How will climate change affect habitat for migratory whales, dolphins, sharks, sea turtles and manta rays in the Eastern Tropical Pacific?</p>
+<p>I co-lead the climate-vulnerability component of this regional collaboration through Conservation International and UC Santa Barbara. We combine downscaled ocean projections and three-dimensional species distribution models to examine how habitat might shift across depths and national boundaries. The work supports regional conservation planning for migratory species.</p>
+<p><a href="https://savethebluefive.net/">Project site</a> · <a href="https://www.international-climate-initiative.com/en/project/save-the-blue-five-regional-approach-to-protect-migratory-marine-megafauna-in-the-southeast-pacific-region-sepr-23-iv-107-lac-g-save-the-blue-five/">IKI project profile</a> · <a href="#megafauna-data-viewer">Megafauna Data Viewer</a></p>
 </section>
-<div class="project-grid">
-<section id="ocean-downscaling-viewer" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="ocean-downscaling-viewer">Ocean Downscaling Viewer</h2>
-<p>Interactive viewer for high-resolution derived ocean products, designed for mapping, inspection, and summary statistics across baseline and future products.</p>
-<p><strong>Methods and skills:</strong> R/Shiny, spatial raster workflows, ocean-climate downscaling, baseline and future climatologies, depth layers, regional overlays.</p>
-<p><strong>Conservation or policy relevance:</strong> Supports inspection of climate layers used in species distribution models, exposure analyses, and marine spatial planning.</p>
-<p><a href="https://isaakbm-ocean-downscaling-viewer.share.connect.posit.cloud/">Open app</a> | <a href="posts/ocean-climate-downscaling-pipeline/">Related post</a></p>
+<section id="ocean-fronts-and-biodiversity" class="level3 project-card">
+<h3 class="anchored" data-anchor-id="ocean-fronts-and-biodiversity">Ocean Front Change</h3>
+<p>Where do physical ocean fronts concentrate marine megafauna, and how might shifting fronts affect conservation and fishing?</p>
+<p>I contributed to the Belmont Forum collaboration on ocean fronts, biodiversity and climate change. Our public preprint tests how marine megafauna associate with thermal and dynamical fronts in the southwestern Indian Ocean, including the Mozambique Channel. It connects those associations with the management of habitats that move.</p>
+<p><a href="https://jpi-oceans.eu/en/oceanfrontchange">Project profile</a> · <a href="https://doi.org/10.1101/2025.06.17.660201">Megafauna and fronts preprint</a> · <a href="content/images/mozambique-channel-ocean-fronts.jpg">Ocean fronts map</a> · <a href="https://github.com/IsaakBM/fronts-threatened-megafauna">Fronts and fishing analysis code</a></p>
 </section>
-<section id="megafauna-data-viewer" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="megafauna-data-viewer">Megafauna Data Viewer</h2>
-<p>Interactive explorer for marine megafauna occurrence records, with filters for species, data source, telemetry or observation records, quality control, year, and exclusive economic zone overlays.</p>
-<p><strong>Methods and skills:</strong> R/Shiny, biodiversity-data processing, telemetry and observation data, interactive maps, quality-control workflows.</p>
-<p><strong>Conservation or policy relevance:</strong> Makes Save the Blue 5 biodiversity data easier to review, communicate, and use in climate-informed conservation analyses for the Southeast Pacific.</p>
-<p><a href="https://isaakbm-megafauna-data-viewer.share.connect.posit.cloud/">Open app</a> | <a href="https://savethebluefive.net/">Save the Blue 5</a></p>
-</section>
-<section id="save-the-blue-5" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="save-the-blue-5">Save the Blue 5</h2>
-<p>Applied research on climate change, marine megafauna, and conservation planning in the Southeast Pacific, including data workflows and modelling products for migratory species.</p>
-<p><strong>Methods and skills:</strong> Species distribution modelling, climate-data processing, spatial ecology, marine megafauna data synthesis, collaborative conservation science.</p>
-<p><strong>Conservation or policy relevance:</strong> Supports climate-smart conservation planning for threatened and migratory marine species across national waters and regional ocean governance contexts.</p>
-<p><a href="https://savethebluefive.net/">Project site</a> | <a href="https://isaakbm-megafauna-data-viewer.share.connect.posit.cloud/">Megafauna Data Viewer</a></p>
-</section>
-<section id="ocean-fronts-and-biodiversity" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="ocean-fronts-and-biodiversity">Ocean Fronts and Biodiversity</h2>
-<p>Research on how oceanographic fronts structure marine biodiversity, influence fishing pressure, and shape conservation priorities in a dynamic ocean.</p>
-<p><strong>Methods and skills:</strong> Spatial ecology, oceanography, ocean fronts, biodiversity modelling, climate-change analysis.</p>
-<p><strong>Conservation or policy relevance:</strong> Connects dynamic habitat features to adaptive conservation, spatial management, and policy-relevant marine science.</p>
-<p><a href="https://www.conservation.org/projects/oceanfrontchange">Project link</a></p>
-</section>
-<section id="ocean-climate-downscaling-pipeline" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="ocean-climate-downscaling-pipeline">Ocean Climate Downscaling Pipeline</h2>
-<p>Workflow for transforming coarse-resolution future ocean projections into high-resolution 3D marine data layers for species distribution models and climate exposure analyses.</p>
-<p><strong>Methods and skills:</strong> R, HPC workflows, CMIP and reanalysis products, vertical interpolation, climatologies, anomaly methods, NetCDF and tabular exports.</p>
-<p><strong>Conservation or policy relevance:</strong> Converts raw climate-model products into reusable layers for ecological forecasting, climate-risk assessment, and conservation planning.</p>
-<p><a href="posts/ocean-climate-downscaling-pipeline/">Read the workflow post</a> | <a href="https://isaakbm-ocean-downscaling-viewer.share.connect.posit.cloud/">Open viewer</a></p>
-</section>
-<section id="reproducible-marine-ecology-in-r" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="reproducible-marine-ecology-in-r">Reproducible Marine Ecology in R</h2>
-<p>Reusable repositories and teaching material for transparent analysis, maps, species distribution workflows, environmental data processing, and collaborative code review.</p>
-<p><strong>Methods and skills:</strong> R, Git/GitHub, Quarto, spatial data, gridded climate products, biodiversity data workflows.</p>
-<p><strong>Conservation or policy relevance:</strong> Builds capacity for transparent, repeatable conservation analyses across students, collaborators, and applied research teams.</p>
-<p><a href="https://github.com/IsaakBM">GitHub</a></p>
+<section id="ocean-climate-downscaling-pipeline" class="level3 project-card full-card">
+<h3 class="anchored" data-anchor-id="ocean-climate-downscaling-pipeline">Three-dimensional ocean climate downscaling</h3>
+<p>What environmental layers do we need to model habitat when different parts of the water column change at different rates?</p>
+<p>I developed an R workflow that combines coarse climate-model projections with finer-resolution ocean baselines. The workflow harmonises model depth layers, calculates climatologies and anomalies, and produces layers for comparing variables, scenarios and time periods. I use these products for ongoing species distribution modelling and climate-exposure analyses.</p>
+<figure class="review-figure downscaling-method figure">
+  <ol>
+    <li><strong>Align the layers</strong><span>Match climate-model and reference data to the same grid and depths.</span></li>
+    <li><strong>Estimate change</strong><span>Subtract historical from future model climatology for each layer.</span></li>
+    <li><strong>Downscale the projection</strong><span>Add the change to the finer-resolution ocean baseline.</span></li>
+  </ol>
+  <figcaption>How the downscaling workflow produces future ocean layers at matched depths.</figcaption>
+</figure>
+<p><a href="./posts/ocean-climate-downscaling-pipeline/index.html">Downscaling workflow</a> · <a href="https://github.com/IsaakBM/cesmle-ocn-fetch">CESM downscaling code</a> · <a href="#ocean-downscaling-viewer">Ocean Downscaling Viewer</a></p>
 </section>
 </div>
+</section>
+<section id="research-software-and-data" class="level2">
+<h2 class="anchored" data-anchor-id="research-software-and-data">Research software and data</h2>
+<div class="project-grid detail-cards viewer-grid">
+<section id="ocean-downscaling-viewer" class="level3 project-card">
+<h3 class="anchored" data-anchor-id="ocean-downscaling-viewer">Ocean Downscaling Viewer</h3>
+<p><em>R Shiny research prototype · 2026</em></p>
+<p>I built this viewer to inspect derived ocean climate layers across variables, depths, scenarios and time periods. It supports map comparisons and checks of the products used in downstream habitat analyses.</p>
+<figure class="review-figure figure">
+  <a href="content/images/ocean-downscaling-viewer-preview.webp" aria-label="Enlarge the Ocean Downscaling Viewer screenshot">
+    <img src="content/images/ocean-downscaling-viewer-preview.webp" width="1514" height="1275" loading="lazy" decoding="async" alt="The Ocean Downscaling Viewer shows a sea-temperature raster in the Eastern Pacific, with environmental variable, depth, scenario and time controls alongside the map." class="figure-img">
+  </a>
+  <figcaption>Eastern Pacific sea-temperature layer, 2026 workshop demonstration. Basemap © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, © <a href="https://carto.com/attribution/">CARTO</a>.</figcaption>
+</figure>
+<div class="viewer-actions">
+<p><a href="https://isaakbm-ocean-downscaling-viewer.share.connect.posit.cloud/" class="btn btn-primary">Open Ocean Downscaling Viewer</a> <a href="./posts/ocean-climate-downscaling-pipeline/index.html">Read the workflow</a></p>
+</div>
+</section>
+<section id="megafauna-data-viewer" class="level3 project-card">
+<h3 class="anchored" data-anchor-id="megafauna-data-viewer">Megafauna Data Viewer</h3>
+<p><em>R Shiny research prototype · 2026</em></p>
+<p>I built this viewer to explore and check occurrence records used by Save the Blue Five. Users can filter the public view by species, record type, source, quality-control flag and year, and inspect distributions alongside jurisdictional boundaries.</p>
+<figure class="review-figure figure">
+  <a href="content/images/megafauna-data-viewer-preview.webp" aria-label="Enlarge the Megafauna Data Viewer screenshot">
+    <img src="content/images/megafauna-data-viewer-preview.webp" width="1514" height="1280" loading="lazy" decoding="async" alt="The Megafauna Data Viewer maps marine megafauna records in the Eastern Tropical Pacific and shows filters for species, data source, record type and year." class="figure-img">
+  </a>
+  <figcaption>Marine megafauna occurrence records, 2026 workshop demonstration. Basemap © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, © <a href="https://carto.com/attribution/">CARTO</a>.</figcaption>
+</figure>
+<div class="viewer-actions">
+<p><a href="https://isaakbm-megafauna-data-viewer.share.connect.posit.cloud/" class="btn btn-primary">Open Megafauna Data Viewer</a> <a href="#save-the-blue-five">Save the Blue Five</a></p>
+</div>
+</section>
+</div>
+<section id="climate-velocity-software" class="level3">
+<h3 class="anchored" data-anchor-id="climate-velocity-software">Climate velocity software</h3>
+<p>Brito-Morales I and Schoeman D (2020). Version 2.1 of the research software supporting the analysis of climate velocity across ocean depths.</p>
+<p><a href="https://doi.org/10.5281/zenodo.3596584">Archived software on Zenodo</a> · <a href="https://doi.org/10.1038/s41558-020-0773-5">Associated paper</a> · <a href="https://github.com/IsaakBM">Other research code on GitHub</a></p>
+</section>
+</section>
 <section id="workshops-and-teaching-materials" class="level2">
-<h2 class="anchored" data-anchor-id="workshops-and-teaching-materials">Workshops and Teaching Materials</h2>
-</section>
-<div class="project-grid">
-<section id="climate-change-biology-hands-on-session" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="climate-change-biology-hands-on-session">Climate Change Biology Hands-on Session</h2>
-<p>Course practicals for ESM 240 at the Bren School, focused on climate-smart marine conservation, CMIP6 climate data, R workflows, and applied climate-change biology.</p>
-<p><strong>Audience:</strong> master’s students in environmental science and management.</p>
-<p><strong>Role:</strong> instructor, with graduate-level lectures, assignments, project supervision, and coursework evaluation.</p>
-<p><a href="https://github.com/IsaakBM/ESM_240">GitHub</a> | <a href="https://isaakbm.github.io/ESM_240/">Course site</a></p>
-</section>
-<section id="ocean-fronts-and-marine-megafauna-workshop" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="ocean-fronts-and-marine-megafauna-workshop">Ocean Fronts and Marine Megafauna Workshop</h2>
-<p>Workshop eBook and practical material from the 2024 NACECC workshop in Halifax, with modules on setup, Git and GitHub, climate data, gridded rasters, ocean fronts, megafauna data, and CMIP6 models.</p>
-<p><strong>Audience:</strong> marine conservation researchers and workshop participants.</p>
-<p><a href="https://github.com/IsaakBM/NACECC_workshop_2024">GitHub</a> | <a href="https://isaakbm.github.io/NACECC_workshop_2024/">Workshop eBook</a></p>
-</section>
-<section id="megafauna-and-climate-change-workshop" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="megafauna-and-climate-change-workshop">Megafauna and Climate Change Workshop</h2>
-<p>Teaching repository for a marine megafauna and climate-change workshop, collecting reusable scripts, examples, and practical material for climate-informed biodiversity work.</p>
-<p><strong>Audience:</strong> researchers and students working with marine species, climate exposure, and reproducible analysis.</p>
-<p><a href="https://github.com/IsaakBM/megafauna_CC_workshop2025">GitHub</a></p>
-</section>
-<section id="guide-to-climate-models-in-r" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="guide-to-climate-models-in-r">Guide to Climate Models in R</h2>
-<p>Teaching notes for working with climate-model outputs in R, useful for onboarding students and collaborators to climate-data workflows.</p>
-<p><strong>Audience:</strong> learners getting started with climate model data in R.</p>
-<p><a href="https://github.com/IsaakBM/Guide_ClimateModelsR">GitHub</a></p>
-</section>
-<section id="climate-data-operators-guide" class="level2 project-card">
-<h2 class="anchored" data-anchor-id="climate-data-operators-guide">Climate Data Operators Guide</h2>
-<p>Introductory guide to using CDO for CMIP climate-data manipulation, including regridding, interpolation, batch processing, and summary operations on netCDF files.</p>
-<p><strong>Audience:</strong> students and analysts working with gridded climate data.</p>
-<p><a href="https://github.com/IsaakBM/CDO-climate-data-operators-">GitHub</a></p>
-</section>
-</div>
+<h2 class="anchored" data-anchor-id="workshops-and-teaching-materials">Workshops and teaching materials</h2>
+<p>Find practicals, workshop eBooks and R and Climate Data Operators guides under <a href="./teaching.html#educational-resources">Teaching and Mentoring</a>.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

@@ -46,14 +46,14 @@
     "href": "cv.html#grants-fellowships-and-awards",
     "title": "CV",
     "section": "Grants, Fellowships, and Awards",
-    "text": "Grants, Fellowships, and Awards\nSave the Blue Five - IKI Project\nInternational Climate Initiative, BMUV/Germany, 2023 - Present. Co-lead on climate-change vulnerability and conservation planning for highly migratory megafauna.\nBelmont Forum / Ocean Front Change Project\nInternational project on climate and dynamic ocean features, 2021 - 2024.\nCompetitive PhD scholarship\nDoctoral funding support for PhD studies.\nAcademic Excellence\nScience Faculty, Universidad Católica de la Santísima Concepción, 2008."
+    "text": "Grants, Fellowships, and Awards\nSave the Blue Five - IKI Project\nInternational Climate Initiative, BMUV/Germany, 2023 - Present. Co-lead on climate-change vulnerability and conservation planning for highly migratory megafauna.\nBelmont Forum / Ocean Front Change Project\nInternational project on climate and dynamic ocean features, 2021 - 2024.\nAcademic Excellence\nScience Faculty, Universidad Católica de la Santísima Concepción, 2008."
   },
   {
     "objectID": "cv.html#teaching-training-and-mentoring",
     "href": "cv.html#teaching-training-and-mentoring",
     "title": "CV",
     "section": "Teaching, Training, and Mentoring",
-    "text": "Teaching, Training, and Mentoring\nTeaching and supervision interests include quantitative ecology, marine conservation, climate-change biology, R, spatial modelling, biodiversity data science, climate-model products, and reproducible research.\nInstructor, UCSB ESM240 Climate Change Biology\n2023 and 2025. Designed and delivered graduate-level lectures, developed assignments, supervised projects, and evaluated coursework.\nTeaching Assistant, University of Queensland\n2018 - 2020. Courses included Advanced Analysis of Scientific Data, Analysis of Scientific Data, Pharmacy Data Analysis and Professional Practice, Probability and Statistics in Engineering, Environmental Data Analysis, and Biostatistics and Experimental Design.\nWorkshop organizer and contributor\nClimate and Ocean Modeling Workshop at CERFACS, Climate Change and Marine Megafauna Workshop in Panama, Ocean Front Megafauna and Climate Change workshop at Acadia University, and Ocean Front and Climate Change workshop at Nelson Mandela University.\nMentoring\nMentored graduate students and collaborators on Save the Blue Five climate-change assessment, megafauna-fisheries interactions, climate-smart closures for pelagic fisheries, high-seas conservation, and climate-proof marine protected areas.\nSelected public teaching materials are available on the Projects page, including climate-change biology practicals, ocean-front and marine-megafauna workshop material, climate-model tutorials in R, and Climate Data Operators training notes."
+    "text": "Teaching, Training, and Mentoring\nTeaching and supervision interests include quantitative ecology, marine conservation, climate-change biology, R, spatial modelling, biodiversity data science, climate-model products, and reproducible research.\nInstructor, UCSB ESM240 Climate Change Biology\n2023 and 2025. Designed and delivered graduate-level lectures, developed assignments, supervised projects, and evaluated coursework.\nTeaching Assistant, University of Queensland\n2018 - 2020. Courses included Advanced Analysis of Scientific Data, Analysis of Scientific Data, Pharmacy Data Analysis and Professional Practice, Probability and Statistics in Engineering, Environmental Data Analysis, and Biostatistics and Experimental Design.\nWorkshop organizer and contributor\nClimate and Ocean Modeling Workshop at CERFACS, Climate Change and Marine Megafauna Workshop in Panama, Ocean Front Megafauna and Climate Change workshop at Acadia University, and Ocean Front and Climate Change workshop at Nelson Mandela University.\nMentoring\nGraduate supervision and mentoring of master’s students working on climate change ecology, marine biodiversity modelling and spatial conservation planning.\nSelected public teaching materials are available on the Projects page, including climate-change biology practicals, ocean-front and marine-megafauna workshop material, climate-model tutorials in R, and Climate Data Operators training notes."
   },
   {
     "objectID": "cv.html#presentations-and-service",
@@ -81,147 +81,182 @@
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "Selected publications are organized for quick scanning by search committees, collaborators, and conservation-science partners. Tags highlight major research themes; DOI links are included where available."
+    "text": "Jump to the complete publication record"
   },
   {
     "objectID": "publications.html#selected-flagship-papers",
     "href": "publications.html#selected-flagship-papers",
     "title": "Publications",
-    "section": "Selected / Flagship Papers",
-    "text": "Selected / Flagship Papers\n\n\n\nFirst author · Nature Climate Change · 2022\n\n\nTowards climate-smart, three-dimensional protected areas for biodiversity conservation in the high seas.\nBrito-Morales I, Schoeman DS, Everett J, Klein CJ, Dunn D, Garcia Molinos J, Burrows MT, Buenafe KCV, Dominguez RM, Possingham HP, Richardson AJ. Nature Climate Change 12, 402-407.\n\nclimate adaptation conservation planning high seas spatial ecology\n\nSignificance: Advances climate-smart, depth-aware protected-area design for biodiversity conservation in the high seas.\nDOI\n\n\n\n\nFirst author · Nature Climate Change · 2020\n\n\nClimate velocity reveals increasing exposure of deep-ocean biodiversity to future warming.\nBrito-Morales I, Schoeman DS, Garcia Molinos J, Burrows MT, Klein CJ, Arafeh-Dalmau N, Kaschner K, Garilao C, Kesner-Reyes K, Richardson AJ. Nature Climate Change 10, 576-581.\n\nclimate velocity marine biodiversity deep ocean global change ecology\n\nSignificance: Shows that deep-ocean biodiversity faces increasing exposure to future warming, broadening climate-risk assessment beyond surface ecosystems.\nDOI\n\n\n\n\nFirst author · Trends in Ecology & Evolution · 2018\n\n\nClimate velocity can inform conservation in a warming world.\nBrito-Morales I, Garcia Molinos J, Schoeman DS, Burrows MT, Poloczanska ES, Brown CJ, Ferrier S, Harwood TD, Klein CJ, McDonald-Madden E, Moore PJ, Pandolfi JM, Watson JEM, Wenger AS, Richardson AJ. Trends in Ecology & Evolution 33, 441-457.\n\nclimate velocity conservation science climate adaptation spatial ecology\n\nSignificance: Synthesizes how climate velocity can guide conservation decisions as species and environmental conditions move under climate change.\nDOI\n\n\n\n\nCo-author · conceptual/methods contributor · Trends in Ecology & Evolution · 2023\n\n\nDemystifying global climate models for use in the life sciences.\nSchoeman DS, Sen Gupta A, Harrison CS, Everett J, Brito-Morales I, Hannah L, Bopp L, Roehrdanz P, Richardson AJ. Trends in Ecology & Evolution.\n\nclimate models biodiversity data science reproducible workflows\n\nSignificance: Helps ecologists and conservation scientists use global climate-model products more defensibly in biodiversity research.\nDOI\n\n\n\n\nCo-author · climate-velocity and reproducible figures lead · Trends in Ecology & Evolution · 2026\n\n\nIdentifying marine climate refugia to advance climate-smart conservation.\nSanz-Martín M, Olguín-Jacobson C, Bolin JA, Quiles-Pons C, Brito-Morales I, García Molinos J, Hidalgo M, Alabia ID, Gissi E, Provost MM, Micheli F, Arafeh-Dalmau N. 2026. Trends in Ecology & Evolution 41(7), 651–667.\n\nmarine refugia climate-smart conservation protected areas\n\nSignificance: Reviews how marine climate refugia can strengthen climate-smart conservation and protected-area planning.\nDOI | Code"
+    "section": "Selected publications",
+    "text": "Selected publications\n\n\n\nConservation Letters · 2026\n\n\nEvolving area-based conservation for a dynamic ocean\n\ndynamic ocean area-based conservation climate adaptation\n\nExamines how area-based conservation can adapt to shifting ocean conditions while maintaining predictable rules for ocean users.\nRead paper · Research explainer\n\n\n\n\nTrends in Ecology & Evolution · 2026\n\n\nIdentifying marine climate refugia to advance climate-smart conservation.\n\nmarine refugia climate-smart conservation protected areas\n\nReviews how marine climate refugia can strengthen climate-smart conservation and protected-area planning.\nRead paper | Code\n\n\n\n\nNature Climate Change · 2022\n\n\nTowards climate-smart, three-dimensional protected areas for biodiversity conservation in the high seas.\n\nclimate adaptation conservation planning high seas spatial ecology\n\nAdvances climate-smart, depth-aware protected-area design for biodiversity conservation in the high seas.\nRead paper\n\n\n\n\nNature Climate Change · 2020\n\n\nClimate velocity reveals increasing exposure of deep-ocean biodiversity to future warming.\n\nclimate velocity marine biodiversity deep ocean global change ecology\n\nShows that deep-ocean biodiversity faces increasing exposure to future warming, broadening climate-risk assessment beyond surface ecosystems.\nRead paper"
   },
   {
     "objectID": "publications.html#published-papers",
     "href": "publications.html#published-papers",
     "title": "Publications",
-    "section": "Published Papers",
-    "text": "Published Papers\n\n\n\nFirst author · Conservation Letters · Published online December 8, 2026\n\n\nEvolving Area-Based Conservation for a Dynamic Ocean\nIsaac Brito-Morales, Yulia Egorova, Lee Hannah, Guillermo Ortuño Crespo, Nur Arafeh-Dalmau. 2026. Conservation Letters 19(6), e70106.\n\ndynamic ocean area-based conservation climate adaptation\n\nDOI\n\n\n\n\nCo-author · climate-velocity and reproducible figures lead · Trends in Ecology & Evolution · 2026\n\n\nIdentifying marine climate refugia to advance climate-smart conservation.\nMarina Sanz-Martín, Carolina Olguín-Jacobson, Jessica A. Bolin, Carla Quiles-Pons, Isaac Brito-Morales, Jorge García Molinos, Manuel Hidalgo, Irene D. Alabia, Elena Gissi, Mikaela M. Provost, Fiorenza Micheli, Nur Arafeh-Dalmau. 2026. Trends in Ecology & Evolution 41(7), 651–667.\n\nmarine refugia climate adaptation conservation planning\n\nDOI | Code\n\n\n\n\nCo-author · climate-velocity section lead · Nature Reviews Biodiversity · 2025\n\n\nCurrent approaches and future opportunities for climate-smart protected areas.\nBuenafe KCV, Dunn DC, Metaxas A, Schoeman DS, Everett JD, Pidd A, Hanson JO, Bentley LK, Kim SW, Neubert S, Scales KL, Dabala A, Brito-Morales I, Richardson AJ. Nature Reviews Biodiversity.\n\nclimate-smart conservation protected areas climate adaptation\n\nDOI\n\n\n\n\nAnalysis and writing lead · Nature · 2024\n\n\nTo save the high seas, plan for climate change.\nHannah L, Irvine A, Brito-Morales I, Fuller S, Davies T, Tittensor D, Reville G, Shackell N, Hennicke J, Stanley R. Nature.\n\nhigh seas climate policy marine spatial planning\n\nDOI\n\n\n\n\nCo-author · Ecological Indicators · 2024\n\n\nClimate velocity drives unexpected southward patterns of species shifts in the Western Mediterranean Sea.\nSanz-Martin M, Hidalgo M, Puerta P, Garcia Molinos J, Zamanillo M, Brito-Morales I, Gonzalez-Irusta JM, Esteban A, Punzon A, Garcia-Rodriguez E, Vivas M, Lopez-Lopez L. Ecological Indicators.\n\nclimate velocity species shifts marine biodiversity\n\nDOI\n\n\n\n\nCo-author · conceptual/methods contributor · Trends in Ecology & Evolution · 2023\n\n\nDemystifying global climate models for use in the life sciences.\nSchoeman DS, Sen Gupta A, Harrison CS, Everett J, Brito-Morales I, Hannah L, Bopp L, Roehrdanz P, Richardson AJ. Trends in Ecology & Evolution.\n\nclimate models life sciences biodiversity data science\n\nDOI\n\n\n\n\nCo-author · manuscript writing contributor · Ecological Applications · 2023\n\n\nA metric-based framework for climate-smart conservation planning.\nBuenafe KCV, Dunn D, Everett J, Brito-Morales I, Schoeman DS, Hanson JO, Dabala A, Neubert S, Cannicci S, Kaschner K, Richardson AJ. Ecological Applications.\n\nconservation planning climate adaptation metrics\n\nDOI\n\n\n\n\nFirst author · Nature Climate Change · 2022\n\n\nTowards climate-smart, three-dimensional protected areas for biodiversity conservation in the high seas.\nBrito-Morales I, Schoeman DS, Everett J, Klein CJ, Dunn D, Garcia Molinos J, Burrows MT, Buenafe KCV, Dominguez RM, Possingham HP, Richardson AJ. Nature Climate Change 12, 402-407.\n\nconservation planning high seas climate adaptation\n\nDOI\n\n\n\n\nEqual lead author · climate-velocity methods · Methods in Ecology and Evolution · 2021\n\n\nIncorporating climate velocity into the design of climate-smart networks of marine protected areas.\nArafeh-Dalmau N, Brito-Morales I, Schoeman DS, Possingham HP, Klein CJ, Richardson AJ. Methods in Ecology and Evolution.\n\nclimate velocity marine protected areas conservation planning\n\nDOI\n\n\n\n\nFirst author · Nature Climate Change · 2020\n\n\nClimate velocity reveals increasing exposure of deep-ocean biodiversity to future warming.\nBrito-Morales I, Schoeman DS, Garcia Molinos J, Burrows MT, Klein CJ, Arafeh-Dalmau N, Kaschner K, Garilao C, Kesner-Reyes K, Richardson AJ. Nature Climate Change 10, 576-581.\n\nclimate velocity marine biodiversity deep ocean\n\nDOI\n\n\n\n\nFirst author · Trends in Ecology & Evolution · 2018\n\n\nClimate velocity can inform conservation in a warming world.\nBrito-Morales I, Garcia Molinos J, Schoeman DS, Burrows MT, Poloczanska ES, Brown CJ, Ferrier S, Harwood TD, Klein CJ, McDonald-Madden E, Moore PJ, Pandolfi JM, Watson JEM, Wenger AS, Richardson AJ. Trends in Ecology & Evolution 33, 441-457.\n\nclimate velocity conservation science spatial ecology\n\nDOI"
+    "section": "Peer-reviewed articles",
+    "text": "Peer-reviewed articles\n\n2026\n\nBrito-Morales I, Egorova Y, Hannah L, Ortuño Crespo G, Arafeh-Dalmau N. 2026. Evolving area-based conservation for a dynamic ocean. Conservation Letters 19(6), e70106. Read paper · Research explainer\nSanz-Martín M, Olguin-Jacobson C, Bolin JA, Quiles-Pons C, Brito-Morales I, García Molinos J, Hidalgo M, Alabia ID, Gissi E, Provost MM, Micheli F, Arafeh-Dalmau N. 2026. Identifying marine climate refugia to advance climate-smart conservation. Trends in Ecology & Evolution 41(7), 651–667. Read paper · Code\n\n\n\n2025\n\nBuenafe KCV, Dunn DC, Metaxas A, Schoeman DS, Everett JD, Pidd A, Hanson JO, Bentley LK, Kim SW, Neubert S, Scales KL, Dabalà A, Brito-Morales I, Richardson AJ. 2025. Current approaches and future opportunities for climate-smart protected areas. Nature Reviews Biodiversity 1(5), 284–297. Read paper\n\n\n\n2024\n\nSanz-Martín M, Hidalgo M, Puerta P, García Molinos J, Zamanillo M, Brito-Morales I, González-Irusta JM, Esteban A, Punzón A, García-Rodríguez E, Vivas M, López-López L. 2024. Climate velocity drives unexpected southward patterns of species shifts in the Western Mediterranean Sea. Ecological Indicators 160, 111741. Read paper\n\n\n\n2023\n\nSchoeman DS, Sen Gupta A, Harrison CS, Everett J, Brito-Morales I, Hannah L, Bopp L, Roehrdanz P, Richardson AJ. 2023. Demystifying global climate models for use in the life sciences. Trends in Ecology & Evolution 38(9), 843–858. Read paper\nBuenafe KCV, Dunn D, Everett J, Brito-Morales I, Schoeman DS, Hanson JO, Dabalà A, Neubert S, Cannicci S, Kaschner K, Richardson AJ. 2023. A metric-based framework for climate-smart conservation planning. Ecological Applications 33(4), e2852. Read paper · Open-access copy · Data and code\n\n\n\n2022\n\nBrito-Morales I, Schoeman DS, Everett J, Klein CJ, Dunn D, García Molinos J, Burrows MT, Buenafe KCV, Dominguez RM, Possingham HP, Richardson AJ. 2022. Towards climate-smart, three-dimensional protected areas for biodiversity conservation in the high seas. Nature Climate Change 12, 402–407. Read paper · Repository record · Archived study data\n\n\n\n2021\n\nArafeh-Dalmau N, Brito-Morales I, Schoeman DS, Possingham HP, Klein CJ, Richardson AJ. 2021. Incorporating climate velocity into the design of climate-smart networks of marine protected areas. Methods in Ecology and Evolution 12(10), 1969–1983. Read paper · Data and R scripts\n\n\n\n2020\n\nBrito-Morales I, Schoeman DS, García Molinos J, Burrows MT, Klein CJ, Arafeh-Dalmau N, Kaschner K, Garilao C, Kesner-Reyes K, Richardson AJ. 2020. Climate velocity reveals increasing exposure of deep-ocean biodiversity to future warming. Nature Climate Change 10, 576–581. Read paper · Author manuscript (PDF) · Archived software\n\n\n\n2018\n\nBrito-Morales I, García Molinos J, Schoeman DS, Burrows MT, Poloczanska ES, Brown CJ, Ferrier S, Harwood TD, Klein CJ, McDonald-Madden E, Moore PJ, Pandolfi JM, Watson JEM, Wenger AS, Richardson AJ. 2018. Climate velocity can inform conservation in a warming world. Trends in Ecology & Evolution 33, 441–457. Read paper"
+  },
+  {
+    "objectID": "publications.html#commentaries",
+    "href": "publications.html#commentaries",
+    "title": "Publications",
+    "section": "Commentaries",
+    "text": "Commentaries\n\nHannah L, Irvine A, Brito-Morales I, Fuller S, Davies T, Tittensor D, Reville G, Shackell N, Hennicke J, Stanley R. 2024. To save the high seas, plan for climate change. Nature Comment. Read commentary"
   },
   {
     "objectID": "publications.html#technical-briefs",
     "href": "publications.html#technical-briefs",
     "title": "Publications",
-    "section": "Non-Peer-Reviewed Publications",
-    "text": "Non-Peer-Reviewed Publications\n\n\n\nTechnical brief · Zenodo · December 16, 2026\n\n\nTechnical Brief: Recommended actions for climate-smart implementation of the BBNJ Agreement\nAna M Queiros, Lisa Levin, Juliano Palacios-Abrantes, Matt Frost, Susanna Lidström, Christine Gaebel, Kristine Buenafe, Andres Beita-Jiménez, Anna Lafforgue, Anna Metaxas, Anthony Richardson, Derek Tittensor, Fuad Bateh, Isaac Brito-Morales, Jason D. Everett, Kristen Johannes, Elizabeth Talbot, Lowri Mai Griffiths, Magie Rodríguez, Pierre Karleskind, Sheila JJ Heymans, Tanya Brodie Rudolph, Talya S. ten Brink, Tekau Frere, Thecla Keizer, Tom Brook, Tom Dallison, Victor Brun.\n\n\n\n\nTechnical note no. 22 · IUCN WCPA · June 2025\n\n\nConnectivity in the Context of the BBNJ Agreement\nIUCN WCPA High Seas Specialist Group. Gland, Switzerland. 9 pp.\nWritten by Guillermo Ortuño Crespo, Kristine Buenafe, Isaac Brito-Morales, Tammy Davies, Susie Grant, Patrick N. Halpin, Barbara Lausche, Laur Aaron, Anna Metaxas, Spike Millington, Gabriel Oppler, Shane Orchard, Anthony J. Richardson, Fabrice Stephenson, and Emily Stokes."
+    "section": "Technical reports and policy briefs",
+    "text": "Technical reports and policy briefs\n\nQueiros AM, Levin L, Palacios-Abrantes J, Frost M, Lidström S, Gaebel C, Buenafe K, Beita-Jiménez A, Lafforgue A, Metaxas A, Richardson A, Tittensor D, Bateh F, Brito-Morales I, Everett JD, Johannes K, Talbot E, Griffiths LM, Rodríguez M, Karleskind P, Heymans SJJ, Brodie Rudolph T, ten Brink TS, Frere T, Keizer T, Brook T, Dallison T, Brun V. 2026. Technical Brief: Recommended actions for climate-smart implementation of the BBNJ Agreement. Zenodo. Read technical brief\nIUCN WCPA High Seas Specialist Group. 2025. Connectivity in the Context of the BBNJ Agreement. Technical Note No. 22. Gland, Switzerland: IUCN WCPA. 9 pp. Brito-Morales I, contributing author."
   },
   {
-    "objectID": "publications.html#in-review",
-    "href": "publications.html#in-review",
+    "objectID": "publications.html#public-preprints",
+    "href": "publications.html#public-preprints",
     "title": "Publications",
-    "section": "In Review",
-    "text": "In Review\nManuscripts are available upon request unless a preprint is linked.\n\n\n\nCo-author · writing and workflow support\n\n\nMultifaceted thermal exposure reveals climate refugia shortfalls in the Mediterranean marine protected areas.\nIan Omedes Bassat, Manuel Hidalgo, Carla Quiles-Pons, Jorge Garcia Molinos, Isaac Brito-Morales, Nur Arafeh-Dalmau, Javier Soto-Navarro, Marina Sanz-Martin. In review.\n\nclimate refugia thermal exposure marine protected areas\n\n\n\n\n\nSenior author · analysis, figures, and code lead\n\n\nOcean fronts concentrate fishing pressure on threatened megafauna.\nLee Hannah, Sarayu Ramnath, Kylie L. Scales, Vincent Rossi, Ana Sequeira, Tammy E. Davies, Elliott Hazen, Daniel Dunn, Peter I. Miller, Sophie Laran, Valeria Falabella, Lenaya-Aiden Gonzales, Isaac Brito-Morales. In review. Prepared for submission to Proceedings of the National Academy of Sciences (PNAS).\n\nocean fronts marine megafauna fishing pressure conservation policy\n\nCode\n\n\n\n\nFirst author · Preprint available\n\n\nMegafauna show pervasive yet distinct affinity to ocean fronts: the urgent need for adaptive conservation in a warming world.\nIsaac Brito-Morales, Boris Dewitte, Floriane Sudre, Christoph A. Rohner, Elliott L. Hazen, Kylie L. Scales, Matthieu Le Corre, Audrey Jaeger, Sophie Laran, Olivier Bousquet, Ana M. M. Sequeira, Tammy E. Davies, Daniel C. Dunn, Ronel Nel, Lee Hannah, Vincent Rossi. Commun. Biol. In review.\n\nocean fronts marine biodiversity SDM adaptive conservation\n\nPreprint DOI"
-  },
-  {
-    "objectID": "publications.html#manuscripts-in-preparation",
-    "href": "publications.html#manuscripts-in-preparation",
-    "title": "Publications",
-    "section": "Manuscripts in Preparation",
-    "text": "Manuscripts in Preparation\n\n\n\nSole author\n\n\nWhat happens to ocean conservation on 1 January 2031?\nIsaac Brito-Morales.\n\n\n\nA global high-resolution three-dimensional ocean climate dataset for biodiversity and ecosystem modelling\nIsaac Brito-Morales, Yulia Egorova."
+    "section": "Public preprints",
+    "text": "Public preprints\n\nBrito-Morales I, Dewitte B, Sudre F, Rohner CA, Hazen EL, Scales KL, Le Corre M, Jaeger A, Laran S, Bousquet O, Sequeira AMM, Davies TE, Dunn DC, Nel R, Hannah L, Rossi V. Megafauna show pervasive yet distinct affinity to ocean fronts: the urgent need for adaptive conservation in a warming world. bioRxiv (2025). Read preprint"
   },
   {
     "objectID": "publications.html#research-outputs-beyond-papers",
     "href": "publications.html#research-outputs-beyond-papers",
     "title": "Publications",
-    "section": "Research Outputs Beyond Papers",
-    "text": "Research Outputs Beyond Papers\n\n\nOcean Downscaling Viewer\nInteractive Shiny tool for inspecting high-resolution derived ocean products, including baseline and future layers, depth zones, regional overlays, and summary statistics.\n\nR/Shiny climate downscaling decision support\n\nOpen app\n\n\nMegafauna Data Viewer\nInteractive Shiny tool for filtering, mapping, and reviewing marine megafauna occurrence records for the Save the Blue 5 project.\n\nR/Shiny marine megafauna biodiversity data\n\nOpen app | Save the Blue 5"
+    "section": "Research software and data",
+    "text": "Research software and data\nSee Projects & Tools for the two Shiny research prototypes, archived climate-velocity software and links to public outputs."
   },
   {
     "objectID": "projects.html",
     "href": "projects.html",
-    "title": "Projects",
+    "title": "Projects & Tools",
     "section": "",
-    "text": "These projects emphasize reusable science: data products, decision-support tools, workshops, and workflows that help collaborators move from climate and biodiversity data to conservation action."
+    "text": "Jump to the interactive viewers and software"
   },
   {
-    "objectID": "projects.html#selected-research-tools-projects",
-    "href": "projects.html#selected-research-tools-projects",
-    "title": "Projects",
-    "section": "Selected Research Tools & Projects",
-    "text": "Selected Research Tools & Projects"
+    "objectID": "projects.html#research-projects",
+    "href": "projects.html#research-projects",
+    "title": "Projects & Tools",
+    "section": "Research projects",
+    "text": "Research projects\n\n\nSave the Blue Five\nHow will climate change affect habitat for migratory whales, dolphins, sharks, sea turtles and manta rays in the Eastern Tropical Pacific?\nI co-lead the climate-vulnerability component of this regional collaboration through Conservation International and UC Santa Barbara. We combine downscaled ocean projections and three-dimensional species distribution models to examine how habitat might shift across depths and national boundaries. The work supports regional conservation planning for migratory species.\nProject site · IKI project profile · Megafauna Data Viewer\n\n\nOcean Front Change\nWhere do physical ocean fronts concentrate marine megafauna, and how might shifting fronts affect conservation and fishing?\nI contributed to the Belmont Forum collaboration on ocean fronts, biodiversity and climate change. Our public preprint tests how marine megafauna associate with thermal and dynamical fronts in the southwestern Indian Ocean, including the Mozambique Channel. It connects those associations with the management of habitats that move.\nProject profile · Megafauna and fronts preprint · Ocean fronts map · Fronts and fishing analysis code\n\n\nThree-dimensional ocean climate downscaling\nWhat environmental layers do we need to model habitat when different parts of the water column change at different rates?\nI developed an R workflow that combines coarse climate-model projections with finer-resolution ocean baselines. The workflow harmonises model depth layers, calculates climatologies and anomalies, and produces layers for comparing variables, scenarios and time periods. I use these products for ongoing species distribution modelling and climate-exposure analyses.\n\n  \n    Align the layersMatch climate-model and reference data to the same grid and depths.\n    Estimate changeSubtract historical from future model climatology for each layer.\n    Downscale the projectionAdd the change to the finer-resolution ocean baseline.\n  \n  How the downscaling workflow produces future ocean layers at matched depths.\n\nDownscaling workflow · CESM downscaling code · Ocean Downscaling Viewer"
   },
   {
-    "objectID": "projects.html#ocean-downscaling-viewer",
-    "href": "projects.html#ocean-downscaling-viewer",
-    "title": "Projects",
-    "section": "Ocean Downscaling Viewer",
-    "text": "Ocean Downscaling Viewer\nInteractive viewer for high-resolution derived ocean products, designed for mapping, inspection, and summary statistics across baseline and future products.\nMethods and skills: R/Shiny, spatial raster workflows, ocean-climate downscaling, baseline and future climatologies, depth layers, regional overlays.\nConservation or policy relevance: Supports inspection of climate layers used in species distribution models, exposure analyses, and marine spatial planning.\nOpen app | Related post"
-  },
-  {
-    "objectID": "projects.html#megafauna-data-viewer",
-    "href": "projects.html#megafauna-data-viewer",
-    "title": "Projects",
-    "section": "Megafauna Data Viewer",
-    "text": "Megafauna Data Viewer\nInteractive explorer for marine megafauna occurrence records, with filters for species, data source, telemetry or observation records, quality control, year, and exclusive economic zone overlays.\nMethods and skills: R/Shiny, biodiversity-data processing, telemetry and observation data, interactive maps, quality-control workflows.\nConservation or policy relevance: Makes Save the Blue 5 biodiversity data easier to review, communicate, and use in climate-informed conservation analyses for the Southeast Pacific.\nOpen app | Save the Blue 5"
-  },
-  {
-    "objectID": "projects.html#save-the-blue-5",
-    "href": "projects.html#save-the-blue-5",
-    "title": "Projects",
-    "section": "Save the Blue 5",
-    "text": "Save the Blue 5\nApplied research on climate change, marine megafauna, and conservation planning in the Southeast Pacific, including data workflows and modelling products for migratory species.\nMethods and skills: Species distribution modelling, climate-data processing, spatial ecology, marine megafauna data synthesis, collaborative conservation science.\nConservation or policy relevance: Supports climate-smart conservation planning for threatened and migratory marine species across national waters and regional ocean governance contexts.\nProject site | Megafauna Data Viewer"
-  },
-  {
-    "objectID": "projects.html#ocean-fronts-and-biodiversity",
-    "href": "projects.html#ocean-fronts-and-biodiversity",
-    "title": "Projects",
-    "section": "Ocean Fronts and Biodiversity",
-    "text": "Ocean Fronts and Biodiversity\nResearch on how oceanographic fronts structure marine biodiversity, influence fishing pressure, and shape conservation priorities in a dynamic ocean.\nMethods and skills: Spatial ecology, oceanography, ocean fronts, biodiversity modelling, climate-change analysis.\nConservation or policy relevance: Connects dynamic habitat features to adaptive conservation, spatial management, and policy-relevant marine science.\nProject link"
-  },
-  {
-    "objectID": "projects.html#ocean-climate-downscaling-pipeline",
-    "href": "projects.html#ocean-climate-downscaling-pipeline",
-    "title": "Projects",
-    "section": "Ocean Climate Downscaling Pipeline",
-    "text": "Ocean Climate Downscaling Pipeline\nWorkflow for transforming coarse-resolution future ocean projections into high-resolution 3D marine data layers for species distribution models and climate exposure analyses.\nMethods and skills: R, HPC workflows, CMIP and reanalysis products, vertical interpolation, climatologies, anomaly methods, NetCDF and tabular exports.\nConservation or policy relevance: Converts raw climate-model products into reusable layers for ecological forecasting, climate-risk assessment, and conservation planning.\nRead the workflow post | Open viewer"
-  },
-  {
-    "objectID": "projects.html#reproducible-marine-ecology-in-r",
-    "href": "projects.html#reproducible-marine-ecology-in-r",
-    "title": "Projects",
-    "section": "Reproducible Marine Ecology in R",
-    "text": "Reproducible Marine Ecology in R\nReusable repositories and teaching material for transparent analysis, maps, species distribution workflows, environmental data processing, and collaborative code review.\nMethods and skills: R, Git/GitHub, Quarto, spatial data, gridded climate products, biodiversity data workflows.\nConservation or policy relevance: Builds capacity for transparent, repeatable conservation analyses across students, collaborators, and applied research teams.\nGitHub"
+    "objectID": "projects.html#research-software-and-data",
+    "href": "projects.html#research-software-and-data",
+    "title": "Projects & Tools",
+    "section": "Research software and data",
+    "text": "Research software and data\n\n\nOcean Downscaling Viewer\nR Shiny research prototype · 2026\nI built this viewer to inspect derived ocean climate layers across variables, depths, scenarios and time periods. It supports map comparisons and checks of the products used in downstream habitat analyses.\n\n  \n    \n  \n  Eastern Pacific sea-temperature layer, 2026 workshop demonstration. Basemap © OpenStreetMap contributors, © CARTO.\n\n\nOpen Ocean Downscaling Viewer Read the workflow\n\n\n\nMegafauna Data Viewer\nR Shiny research prototype · 2026\nI built this viewer to explore and check occurrence records used by Save the Blue Five. Users can filter the public view by species, record type, source, quality-control flag and year, and inspect distributions alongside jurisdictional boundaries.\n\n  \n    \n  \n  Marine megafauna occurrence records, 2026 workshop demonstration. Basemap © OpenStreetMap contributors, © CARTO.\n\n\nOpen Megafauna Data Viewer Save the Blue Five\n\n\n\n\nClimate velocity software\nBrito-Morales I and Schoeman D (2020). Version 2.1 of the research software supporting the analysis of climate velocity across ocean depths.\nArchived software on Zenodo · Associated paper · Other research code on GitHub"
   },
   {
     "objectID": "projects.html#workshops-and-teaching-materials",
     "href": "projects.html#workshops-and-teaching-materials",
-    "title": "Projects",
-    "section": "Workshops and Teaching Materials",
-    "text": "Workshops and Teaching Materials"
+    "title": "Projects & Tools",
+    "section": "Workshops and teaching materials",
+    "text": "Workshops and teaching materials\nFind practicals, workshop eBooks and R and Climate Data Operators guides under Teaching and Mentoring."
   },
   {
-    "objectID": "projects.html#climate-change-biology-hands-on-session",
-    "href": "projects.html#climate-change-biology-hands-on-session",
-    "title": "Projects",
-    "section": "Climate Change Biology Hands-on Session",
-    "text": "Climate Change Biology Hands-on Session\nCourse practicals for ESM 240 at the Bren School, focused on climate-smart marine conservation, CMIP6 climate data, R workflows, and applied climate-change biology.\nAudience: master’s students in environmental science and management.\nRole: instructor, with graduate-level lectures, assignments, project supervision, and coursework evaluation.\nGitHub | Course site"
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "A New Home for Research, Tools, and Notes",
+    "section": "",
+    "text": "This site is a place to collect my research, publications, reusable code, teaching material, and short notes on marine ecology, climate change, conservation planning, and reproducible data science.\nOver time, I plan to use this space for:\n\nplain-language summaries of new papers\nreusable R workflows\nworkshop material\nproject notes\nreflections on conservation science and career transitions\n\nThe goal is simple: make the work easier to find, understand, reuse, and share."
   },
   {
-    "objectID": "projects.html#ocean-fronts-and-marine-megafauna-workshop",
-    "href": "projects.html#ocean-fronts-and-marine-megafauna-workshop",
-    "title": "Projects",
-    "section": "Ocean Fronts and Marine Megafauna Workshop",
-    "text": "Ocean Fronts and Marine Megafauna Workshop\nWorkshop eBook and practical material from the 2024 NACECC workshop in Halifax, with modules on setup, Git and GitHub, climate data, gridded rasters, ocean fronts, megafauna data, and CMIP6 models.\nAudience: marine conservation researchers and workshop participants.\nGitHub | Workshop eBook"
+    "objectID": "posts/static-boundary-climate-strategy/index.html",
+    "href": "posts/static-boundary-climate-strategy/index.html",
+    "title": "A static boundary is not a climate strategy",
+    "section": "",
+    "text": "Photo: Sea Shepherd.\n\n\nToo often, climate change enters conservation after the key decisions have already been made. The area is chosen, the map is drawn, the boundaries are fixed. Only then comes the question: How do we include climate change?\nBy then, some of the decisions that would help us respond are already behind us.\n\n  \n    \n    \n    Download the video\n  \n  Dr Isaac Brito-Morales on designing marine conservation for a changing ocean.\n\n\nThat’s the difference I care about between managing conservation under climate change and designing it for climate change. Species move. Habitats shift. A protected area can still have the same boundaries years later, even when the conditions that made it worth protecting have changed.\nSome areas should keep fixed boundaries. The question is what we do when the ecology moves. When we draw a boundary, we should also decide what to monitor, what would trigger a review, and who can act when the species we’re trying to protect move across it. That last part matters when the response depends on more than one agency or jurisdiction.\nFor me, that’s why science needs to be part of the conversation while there’s still time to change the design. That’s the argument we make in our new paper.\nEvolving Area-Based Conservation for a Dynamic Ocean · Conservation Letters · 8 December 2026"
   },
   {
-    "objectID": "projects.html#megafauna-and-climate-change-workshop",
-    "href": "projects.html#megafauna-and-climate-change-workshop",
-    "title": "Projects",
-    "section": "Megafauna and Climate Change Workshop",
-    "text": "Megafauna and Climate Change Workshop\nTeaching repository for a marine megafauna and climate-change workshop, collecting reusable scripts, examples, and practical material for climate-informed biodiversity work.\nAudience: researchers and students working with marine species, climate exposure, and reproducible analysis.\nGitHub"
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research focuses on understanding how climate change and oceanographic processes shape marine biodiversity, improving our ability to anticipate ecological change, and developing conservation approaches that can respond to a dynamic ocean.\n\n\n\nEcological redistribution\n\n\nA dynamic ocean\n\n\nPredictive conservation\n\n\nConservation effectiveness\n\n\n\nThese questions are increasingly interconnected. Understanding where species may move is important, but we also need to understand what determines their responses, when those responses become relevant for conservation, and whether existing conservation strategies remain effective as environmental conditions and human activities change.\nMy research programme is organised around four connected areas. It builds on established work in climate change ecology and quantitative ocean science and develops new directions in predictive conservation and conservation effectiveness."
   },
   {
-    "objectID": "projects.html#guide-to-climate-models-in-r",
-    "href": "projects.html#guide-to-climate-models-in-r",
-    "title": "Projects",
-    "section": "Guide to Climate Models in R",
-    "text": "Guide to Climate Models in R\nTeaching notes for working with climate-model outputs in R, useful for onboarding students and collaborators to climate-data workflows.\nAudience: learners getting started with climate model data in R.\nGitHub"
+    "objectID": "research.html#forecasting-ecological-redistribution",
+    "href": "research.html#forecasting-ecological-redistribution",
+    "title": "Research",
+    "section": "Forecasting ecological redistribution",
+    "text": "Forecasting ecological redistribution\nWhere, when and why do marine species respond to environmental change?\n\n\nClimate change does not occur uniformly across the ocean, either geographically or through depth. Marine species vary in how they respond to changing conditions. Some track shifts in temperature, some move vertically or persist in place, and others respond only after thresholds are crossed.\nMy research has developed three-dimensional approaches to climate velocity, explored the persistence of climate refugia and investigated how future environmental conditions may reshape marine species distributions.\nThe next challenge is to move from estimating climate exposure to forecasting ecological responses. I will combine Earth system projections, oceanographic observations, species distribution models and biological datasets to investigate when species track changing conditions and what explains differences among species and regions. I will test forecasts against independent observations and observations withheld by region or time to establish where predictions are reliable.\n\nRelated work\n\nDeep-ocean climate velocity and exposure to future warming · Nature Climate Change, 2020\nIdentifying marine climate refugia · Trends in Ecology & Evolution, 2026\nArchived climate-velocity software · Ocean Downscaling Viewer · Save the Blue Five\n\n\n\n\n\n\n\nClimate velocity measures how fast and in which direction ocean temperatures shift. The figure compares four depth layers in 1955–2005 and under three emissions scenarios for 2050–2100. Brito-Morales et al. (2020), Figure 1 from the accepted manuscript.\n\n\n\n\nFull-size climate velocity figure\nAuthor manuscript (PDF)\nSource / reuse information\n\n\n\n\nView IPCC AR6 Figure 3.4\n\n\n  \n    \n  \n  IPCC (2022), Climate Change 2022: Impacts, Adaptation and Vulnerability. Contribution of Working Group II to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change. Cambridge University Press, Chapter 3, Figure 3.4, p. 393. Published figure and caption reproduced together.\n\nOriginal IPCC figure and caption · Chapter DOI · Brito-Morales et al. (2020)"
   },
   {
-    "objectID": "projects.html#climate-data-operators-guide",
-    "href": "projects.html#climate-data-operators-guide",
-    "title": "Projects",
-    "section": "Climate Data Operators Guide",
-    "text": "Climate Data Operators Guide\nIntroductory guide to using CDO for CMIP climate-data manipulation, including regridding, interpolation, batch processing, and summary operations on netCDF files.\nAudience: students and analysts working with gridded climate data.\nGitHub"
+    "objectID": "research.html#climate-change-in-a-dynamic-ocean",
+    "href": "research.html#climate-change-in-a-dynamic-ocean",
+    "title": "Research",
+    "section": "Climate change in a dynamic ocean",
+    "text": "Climate change in a dynamic ocean\nHow does oceanographic variability amplify or buffer climate impacts on biodiversity?\n\n\nMarine organisms encounter fronts, eddies, upwelling systems, marine heatwaves and other oceanographic processes that vary across space, depth and time. Long-term means capture only some of the conditions that species experience.\nMy research investigates how these dynamic features shape marine biodiversity, particularly the distributions of highly migratory species, and how their ecological importance may change under future climate conditions.\nA central question is how much ecological information is lost when environmental change is represented by long-term averages. I will integrate climate projections, high-resolution oceanographic data, satellite observations and biological information across scales. Comparing predictions based on long-term means with predictions that represent dynamic features and vertical gradients will help establish which ocean processes improve forecasts of observed habitat use.\n\nRelated work\n\nOcean Front Change · Collaborative research on fronts, biodiversity and human pressures\nMarine megafauna and ocean fronts · 2025 preprint\nOcean fronts map · Overlap of thermal and dynamical fronts in the southwestern Indian Ocean, 2003–2021 (preprint Figure 3, CC BY 4.0)\nOcean climate downscaling workflow · Megafauna Data Viewer\n\n\n\n\n\n  \n    \n    \n  \n  Perpetual Ocean 2: Western Boundary Currents (15-second silent excerpt). Modelled currents and eddies trace the flow around southern Africa. Blue trails indicate cooler water and yellow trails indicate warmer water. Credit: NASA’s Scientific Visualization Studio.\n\n\n\nStatic frame\nFull animation, colour scale and credits at NASA"
+  },
+  {
+    "objectID": "research.html#predictive-and-dynamic-ocean-conservation",
+    "href": "research.html#predictive-and-dynamic-ocean-conservation",
+    "title": "Research",
+    "section": "Predictive and dynamic ocean conservation",
+    "text": "Predictive and dynamic ocean conservation\nWhen and under what conditions can ecological forecasts improve conservation decisions?\n\n\nConservation strategies cannot rely indefinitely on historical species distributions in an ocean where environmental conditions, biodiversity and human activities are changing.\nMy research on climate-smart and dynamic ocean conservation has highlighted the need for management flexibility alongside predictable decision rules. The next scientific challenge is to establish when ecological forecasts provide sufficient evidence to justify management responses.\nI will investigate how machine learning, artificial intelligence, ocean forecasts and biological observations could improve the timing and reliability of conservation decisions. I will compare fixed, seasonal and forecast-based measures in terms of forecast skill, decision thresholds, false alerts, ecological coverage, operational costs and predictability for ocean users.\nThe aim is to establish when and where greater flexibility improves conservation outcomes and when simpler approaches are sufficient.\n\nScientific foundations\n\nThree-dimensional protected areas in the high seas · Nature Climate Change, 2022\nEvolving area-based conservation for a dynamic ocean · Conservation Letters, 2026\nA static boundary is not a climate strategy · Explainer and video\n\n\n\n\n\n\n\nSeasonal movements and climate-driven range shifts change how species overlap with fixed protection. Figure 3, Brito-Morales et al. (2026), Conservation Letters.\n\n\nFull-size dynamic conservation figure · Source paper · CC BY 4.0"
+  },
+  {
+    "objectID": "research.html#monitoring-and-evaluating-conservation-effectiveness",
+    "href": "research.html#monitoring-and-evaluating-conservation-effectiveness",
+    "title": "Research",
+    "section": "Monitoring and evaluating conservation effectiveness",
+    "text": "Monitoring and evaluating conservation effectiveness\nAre marine conservation measures achieving their intended ecological objectives?\n\n\nThe designation of a marine protected area does not establish that its ecological objectives are being achieved. Changing habitat conditions, human pressures and gaps in biological monitoring can undermine protection while boundaries remain in place.\nAdvances in Earth observation, artificial intelligence and biological monitoring provide opportunities to detect emerging pressures and ecological changes within and around protected areas. I will investigate how observations of habitat and human activity can inform what to monitor, and test whether the resulting indicators correspond to independent observations of biodiversity.\nI will keep pressure indicators separate from ecological outcomes. To evaluate possible management effects, I will compare historical baselines and suitable comparison areas, accounting for observational bias, uncertainty and changes in climate and human activity. Where biological observations are sparse, the evidence may be sufficient to prioritise monitoring while leaving effectiveness unresolved.\nI will test whether these approaches improve conservation assessments relative to existing methods and identify where credible attribution is possible.\n\nRelated foundations\n\nA metric-based framework for climate-smart conservation planning · Ecological Applications, 2023\nCurrent approaches and future opportunities for climate-smart protected areas · Nature Reviews Biodiversity, 2025\n\n\n\n\n\n\n\nProjected changes in how well existing protected areas represent marine species by 2050 under SSP5-8.5. Projected coverage can help prioritise monitoring. Evaluating effectiveness requires observed outcomes and suitable comparisons. Figure 2, Brito-Morales et al. (2026), Conservation Letters.\n\n\nFull-size projected coverage figure · Source paper · CC BY 4.0"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching and Mentoring",
+    "section": "",
+    "text": "My approach to teaching quantitative science comes from the way I learned to do research. Statistical and computational methods make more sense to me when I can connect them to a scientific problem, and I try to give students the same opportunity.\nI use real environmental and biological datasets wherever possible. Students practise interpreting uncertainty, making analyses reproducible and explaining what their results support. As datasets grow, I also teach the skills needed to work with them, from analysing climate models in R to using remote computing environments and reproducible workflows."
+  },
+  {
+    "objectID": "teaching.html#university-instruction",
+    "href": "teaching.html#university-instruction",
+    "title": "Teaching and Mentoring",
+    "section": "University instruction",
+    "text": "University instruction\n\n\nUC Santa Barbara · 2023 and 2025\nInstructor for ESM 240 Climate Change Biology, a graduate course at the Bren School of Environmental Science & Management. I designed and delivered lectures, practical exercises, assignments and assessment, and supported student projects.\nCourse practicals · Teaching code\n\n\nThe University of Queensland · 2018–2020\nTeaching assistant in Advanced Analysis of Scientific Data, Analysis of Scientific Data, Pharmacy (Data Analysis & Professional Practice), Probability & Statistics in Engineering, Environmental Data Analysis, and Biostatistics & Experimental Design.\n\n\nUniversidad Católica de la Santísima Concepción · 2008–2009\nLecturer in Experimental Design."
+  },
+  {
+    "objectID": "teaching.html#graduate-supervision-and-mentoring",
+    "href": "teaching.html#graduate-supervision-and-mentoring",
+    "title": "Teaching and Mentoring",
+    "section": "Graduate supervision and mentoring",
+    "text": "Graduate supervision and mentoring\nGraduate supervision and mentoring of master’s students working on climate change ecology, marine biodiversity modelling and spatial conservation planning."
+  },
+  {
+    "objectID": "teaching.html#educational-resources",
+    "href": "teaching.html#educational-resources",
+    "title": "Teaching and Mentoring",
+    "section": "Quantitative training and educational resources",
+    "text": "Quantitative training and educational resources\n\n\n\n\nResource\nWhat it covers\n\n\n\n\nOcean Fronts Change Workshop 2023\nR workflows for ocean fronts, climate and megafauna data.\n\n\nHands-on Ocean Front Workshop 2024 · Workshop eBook · Code\nQuantitative exercises in ocean fronts and megafauna distributions, with supporting modules on Git, gridded rasters and CMIP6.\n\n\nMegafauna and Climate Change Workshop\nReusable scripts and exercises for climate-informed biodiversity analyses.\n\n\nGuide to Climate Models in R\nAn introduction to working with climate-model outputs in R.\n\n\nClimate Data Operators guide\nRegridding, interpolation, batch processing and summary operations on NetCDF climate files."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I am glad to connect about marine climate-change ecology, biodiversity redistribution, conservation planning, spatial modelling, reproducible data workflows, teaching, workshops, collaborations, and faculty or research opportunities."
+  },
+  {
+    "objectID": "contact.html#email",
+    "href": "contact.html#email",
+    "title": "Contact",
+    "section": "Email",
+    "text": "Email\nibritomorales@gmail.com"
+  },
+  {
+    "objectID": "contact.html#profiles",
+    "href": "contact.html#profiles",
+    "title": "Contact",
+    "section": "Profiles",
+    "text": "Profiles\nGoogle Scholar\nORCID\nGitHub\nLinkedIn\nResearchGate"
+  },
+  {
+    "objectID": "contact.html#materials",
+    "href": "contact.html#materials",
+    "title": "Contact",
+    "section": "Materials",
+    "text": "Materials\nDownload CV\nBrowse publications\nExplore projects\nTeaching materials"
   },
   {
     "objectID": "posts/ocean-climate-downscaling-pipeline/index.html",
@@ -273,81 +308,32 @@
     "text": "What I Learned\nThe biggest lesson is that climate-data processing is not just plumbing. Every step encodes a choice: which baseline to trust, which remapping method to use, how to handle missing coastal cells, how to define climatology windows, how to aggregate depth layers, and how to prevent stale files from entering later stages.\nThose choices should be visible and documented.\nThat is why I now think about workflows like this as scientific infrastructure. They sit between raw climate model output and ecological interpretation. If they are brittle or opaque, the science downstream becomes harder to trust. If they are modular, documented, and explicit about assumptions, they become part of the research contribution.\nFor me, this pipeline is a step toward making ocean climate products more usable for marine conservation: not just technically processed, but organized in a way that people can inspect, reuse, and build on."
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
+    "objectID": "leadership.html",
+    "href": "leadership.html",
+    "title": "Leadership & Impact",
     "section": "",
-    "text": "I am glad to connect about marine climate-change ecology, biodiversity redistribution, conservation planning, spatial modelling, reproducible data workflows, teaching, workshops, collaborations, and faculty or research opportunities."
+    "text": "I work with scientists, conservation organisations and regional institutions to bring climate and biodiversity evidence into marine spatial planning and ocean governance. Those collaborations also shape my research questions about what decision-makers need to anticipate habitat shifts and evaluate conservation outcomes."
   },
   {
-    "objectID": "contact.html#email",
-    "href": "contact.html#email",
-    "title": "Contact",
-    "section": "Email",
-    "text": "Email\nibritomorales@gmail.com"
+    "objectID": "leadership.html#scientific-workshops-and-international-collaboration",
+    "href": "leadership.html#scientific-workshops-and-international-collaboration",
+    "title": "Leadership & Impact",
+    "section": "Scientific workshops and international collaboration",
+    "text": "Scientific workshops and international collaboration\n\n\nMarine Megafauna and Climate Change Modeling Workshop\nScientific lead and organiser · 8–12 June 2026 · Galápagos, Ecuador\nI led the scientific direction, developed the programme, and organised and delivered this Save the Blue Five workshop. It brought collaborators together to connect regional ocean projections, marine megafauna data and species distribution modelling for conservation planning.\nGalápagos workshop programme\n\n  \n    \n  \n  Save the Blue Five workshop participants, Galápagos, June 2026.\n\n\n\nInternational Workshop on Climate and Ocean Modeling\nScientific lead and organiser · 24–26 June 2025 · CERFACS, Toulouse, France\nI led the scientific direction, developed the programme, and organised and delivered the workshop. The programme connected climate and regional ocean modelling with the environmental inputs needed for marine megafauna research.\nCERFACS workshop programme\n\n  \n    \n  \n  Dr Isaac Brito-Morales and colleagues during a modelling discussion at CERFACS, June 2025.\n\n\n  CERFACS workshop group photograph\n  \n    \n      \n    \n    CERFACS workshop participants on a group outing, June 2025.\n  \n\n\n\n\nDavid, Panama · April–May 2025. I organised Conservation International’s Climate Change and Marine Megafauna Workshop for regional collaborators. Workshop report\nKioloa, Australia · December 2024. I co-organised and hosted the Ocean Fronts Change workshop at the Australian National University’s Kioloa Coastal Campus. Workshop report\nWolfville, Canada (2024) and Gqeberha, South Africa (2023). I contributed to invited workshops at Acadia University and Nelson Mandela University on ocean fronts, climate change and marine biodiversity."
   },
   {
-    "objectID": "contact.html#profiles",
-    "href": "contact.html#profiles",
-    "title": "Contact",
-    "section": "Profiles",
-    "text": "Profiles\nGoogle Scholar\nORCID\nGitHub\nLinkedIn\nResearchGate"
+    "objectID": "leadership.html#science-and-policy",
+    "href": "leadership.html#science-and-policy",
+    "title": "Leadership & Impact",
+    "section": "Science and policy",
+    "text": "Science and policy\n\nIPCC Sixth Assessment Report\nFigure 3.4 of the IPCC Sixth Assessment Report builds directly on our 2020 Nature Climate Change study on deep-ocean climate velocity, extending the analysis using updated climate model projections.\n\n  \n    \n  \n  IPCC (2022), Climate Change 2022: Impacts, Adaptation and Vulnerability. Contribution of Working Group II to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change. Cambridge University Press, Chapter 3, Figure 3.4, p. 393. Published figure and caption reproduced together.\n\nOriginal IPCC figure and caption · Chapter DOI · Brito-Morales et al. (2020)\n\n\nBiodiversity Beyond National Jurisdiction (BBNJ)\n\nClimate-smart implementation of the BBNJ Agreement (2026). I co-authored a technical brief on how to account for climate change when implementing the agreement. Technical brief\nConnectivity in the Context of the BBNJ Agreement (2025). I contributed to IUCN WCPA Technical Note No. 22 on ecological connectivity and high-seas area-based management. IUCN technical note\nHigh-seas network design (2025). At the joint Global Ocean Biodiversity Initiative and IUCN WCPA High Seas Specialist Group workshop at Duke University, I presented how climate change and the vertical structure of the ocean affect spatial planning. Workshop report · Programme (PDF)"
   },
   {
-    "objectID": "contact.html#materials",
-    "href": "contact.html#materials",
-    "title": "Contact",
-    "section": "Materials",
-    "text": "Materials\nDownload CV\nBrowse publications\nExplore projects\nTeaching materials"
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "My research focuses on understanding how climate change and oceanographic processes shape marine biodiversity, improving our ability to anticipate ecological change, and developing conservation approaches that can respond to a dynamic ocean.\n\n\n\nEcological redistribution\n\n\nA dynamic ocean\n\n\nPredictive conservation\n\n\nConservation effectiveness\n\n\n\nThese questions are increasingly interconnected. Understanding where species may move is important, but we also need to understand what determines their responses, when those responses become relevant for conservation, and whether existing conservation strategies remain effective as environmental conditions and human activities change.\nMy research programme is organised around four connected areas. It builds on established work in climate change ecology and quantitative ocean science and develops new directions in predictive conservation and conservation effectiveness."
-  },
-  {
-    "objectID": "research.html#forecasting-ecological-redistribution",
-    "href": "research.html#forecasting-ecological-redistribution",
-    "title": "Research",
-    "section": "Forecasting ecological redistribution",
-    "text": "Forecasting ecological redistribution\nWhere, when and why do marine species respond to environmental change?\n\n\nClimate change does not occur uniformly across the ocean, either geographically or through depth. Marine species vary in how they respond to changing conditions. Some track shifts in temperature, some move vertically or persist in place, and others respond only after thresholds are crossed.\nMy research has developed three-dimensional approaches to climate velocity, explored the persistence of climate refugia and investigated how future environmental conditions may reshape marine species distributions.\nThe next challenge is to move from estimating climate exposure to forecasting ecological responses. I will combine Earth system projections, oceanographic observations, species distribution models and biological datasets to investigate when species track changing conditions and what explains differences among species and regions. I will test forecasts against independent observations and observations withheld by region or time to establish where predictions are reliable.\n\nRelated work\n\nDeep-ocean climate velocity and exposure to future warming · Nature Climate Change, 2020\nIdentifying marine climate refugia · Trends in Ecology & Evolution, 2026\nArchived climate-velocity software · Ocean Downscaling Viewer · Save the Blue Five\n\n\n\n\n\n\n\nClimate velocity measures how fast and in which direction ocean temperatures shift. The figure compares four depth layers in 1955–2005 and under three emissions scenarios for 2050–2100. Brito-Morales et al. (2020), Figure 1 from the accepted manuscript.\n\n\n\n\nFull-size climate velocity figure\nAuthor manuscript (PDF)\nSource / reuse information"
-  },
-  {
-    "objectID": "research.html#climate-change-in-a-dynamic-ocean",
-    "href": "research.html#climate-change-in-a-dynamic-ocean",
-    "title": "Research",
-    "section": "Climate change in a dynamic ocean",
-    "text": "Climate change in a dynamic ocean\nHow does oceanographic variability amplify or buffer climate impacts on biodiversity?\n\n\nMarine organisms encounter fronts, eddies, upwelling systems, marine heatwaves and other oceanographic processes that vary across space, depth and time. Long-term means capture only some of the conditions that species experience.\nMy research investigates how these dynamic features shape marine biodiversity, particularly the distributions of highly migratory species, and how their ecological importance may change under future climate conditions.\nA central question is how much ecological information is lost when environmental change is represented by long-term averages. I will integrate climate projections, high-resolution oceanographic data, satellite observations and biological information across scales. Comparing predictions based on long-term means with predictions that represent dynamic features and vertical gradients will help establish which ocean processes improve forecasts of observed habitat use.\n\nRelated work\n\nOcean Front Change · Collaborative research on fronts, biodiversity and human pressures\nMarine megafauna and ocean fronts · 2025 preprint\nOcean fronts map · Overlap of thermal and dynamical fronts in the southwestern Indian Ocean, 2003–2021 (preprint Figure 3, CC BY 4.0)\nOcean climate downscaling workflow · Megafauna Data Viewer\n\n\n\n\n\n  \n    \n    \n  \n  Perpetual Ocean 2: Western Boundary Currents (15-second silent excerpt). Modelled currents and eddies trace the flow around southern Africa. Blue trails indicate cooler water and yellow trails indicate warmer water. Credit: NASA’s Scientific Visualization Studio.\n\n\n\nStatic frame\nFull animation, colour scale and credits at NASA"
-  },
-  {
-    "objectID": "research.html#predictive-and-dynamic-ocean-conservation",
-    "href": "research.html#predictive-and-dynamic-ocean-conservation",
-    "title": "Research",
-    "section": "Predictive and dynamic ocean conservation",
-    "text": "Predictive and dynamic ocean conservation\nWhen and under what conditions can ecological forecasts improve conservation decisions?\n\n\nConservation strategies cannot rely indefinitely on historical species distributions in an ocean where environmental conditions, biodiversity and human activities are changing.\nMy research on climate-smart and dynamic ocean conservation has highlighted the need for management flexibility alongside predictable decision rules. The next scientific challenge is to establish when ecological forecasts provide sufficient evidence to justify management responses.\nI will investigate how machine learning, artificial intelligence, ocean forecasts and biological observations could improve the timing and reliability of conservation decisions. I will compare fixed, seasonal and forecast-based measures in terms of forecast skill, decision thresholds, false alerts, ecological coverage, operational costs and predictability for ocean users.\nThe aim is to establish when and where greater flexibility improves conservation outcomes and when simpler approaches are sufficient.\n\nScientific foundations\n\nThree-dimensional protected areas in the high seas · Nature Climate Change, 2022\nEvolving area-based conservation for a dynamic ocean · Conservation Letters, 2026\nA static boundary is not a climate strategy · Explainer and video\n\n\n\n\n\n\n\nSeasonal movements and climate-driven range shifts change how species overlap with fixed protection. Figure 3, Brito-Morales et al. (2026), Conservation Letters.\n\n\nFull-size dynamic conservation figure · Source paper · CC BY 4.0"
-  },
-  {
-    "objectID": "research.html#monitoring-and-evaluating-conservation-effectiveness",
-    "href": "research.html#monitoring-and-evaluating-conservation-effectiveness",
-    "title": "Research",
-    "section": "Monitoring and evaluating conservation effectiveness",
-    "text": "Monitoring and evaluating conservation effectiveness\nAre marine conservation measures achieving their intended ecological objectives?\n\n\nThe designation of a marine protected area does not establish that its ecological objectives are being achieved. Changing habitat conditions, human pressures and gaps in biological monitoring can undermine protection while boundaries remain in place.\nAdvances in Earth observation, artificial intelligence and biological monitoring provide opportunities to detect emerging pressures and ecological changes within and around protected areas. I will investigate how observations of habitat and human activity can inform what to monitor, and test whether the resulting indicators correspond to independent observations of biodiversity.\nI will keep pressure indicators separate from ecological outcomes. To evaluate possible management effects, I will compare historical baselines and suitable comparison areas, accounting for observational bias, uncertainty and changes in climate and human activity. Where biological observations are sparse, the evidence may be sufficient to prioritise monitoring while leaving effectiveness unresolved.\nI will test whether these approaches improve conservation assessments relative to existing methods and identify where credible attribution is possible.\n\nRelated foundations\n\nA metric-based framework for climate-smart conservation planning · Ecological Applications, 2023\nCurrent approaches and future opportunities for climate-smart protected areas · Nature Reviews Biodiversity, 2025\n\n\n\n\n\n\n\nProjected changes in how well existing protected areas represent marine species by 2050 under SSP5-8.5. Projected coverage can help prioritise monitoring. Evaluating effectiveness requires observed outcomes and suitable comparisons. Figure 2, Brito-Morales et al. (2026), Conservation Letters.\n\n\nFull-size projected coverage figure · Source paper · CC BY 4.0"
-  },
-  {
-    "objectID": "posts/static-boundary-climate-strategy/index.html",
-    "href": "posts/static-boundary-climate-strategy/index.html",
-    "title": "A static boundary is not a climate strategy",
-    "section": "",
-    "text": "Photo: Sea Shepherd.\n\n\nToo often, climate change enters conservation after the key decisions have already been made. The area is chosen, the map is drawn, the boundaries are fixed. Only then comes the question: How do we include climate change?\nBy then, some of the decisions that would help us respond are already behind us.\n\n  \n    \n    \n    Download the video\n  \n  Dr Isaac Brito-Morales on designing marine conservation for a changing ocean.\n\n\nThat’s the difference I care about between managing conservation under climate change and designing it for climate change. Species move. Habitats shift. A protected area can still have the same boundaries years later, even when the conditions that made it worth protecting have changed.\nSome areas should keep fixed boundaries. The question is what we do when the ecology moves. When we draw a boundary, we should also decide what to monitor, what would trigger a review, and who can act when the species we’re trying to protect move across it. That last part matters when the response depends on more than one agency or jurisdiction.\nFor me, that’s why science needs to be part of the conversation while there’s still time to change the design. That’s the argument we make in our new paper.\nEvolving Area-Based Conservation for a Dynamic Ocean · Conservation Letters · 8 December 2026"
-  },
-  {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "A New Home for Research, Tools, and Notes",
-    "section": "",
-    "text": "This site is a place to collect my research, publications, reusable code, teaching material, and short notes on marine ecology, climate change, conservation planning, and reproducible data science.\nOver time, I plan to use this space for:\n\nplain-language summaries of new papers\nreusable R workflows\nworkshop material\nproject notes\nreflections on conservation science and career transitions\n\nThe goal is simple: make the work easier to find, understand, reuse, and share."
+    "objectID": "leadership.html#selected-media-coverage",
+    "href": "leadership.html#selected-media-coverage",
+    "title": "Leadership & Impact",
+    "section": "Selected media coverage",
+    "text": "Selected media coverage\nCoverage of the 2020 deep-ocean climate-velocity study.\n\nCBS News · 8 June 2020. World Oceans Day coverage of the deep-ocean study\nSky News · 26 May 2020. Coverage of climate risks to deep-ocean life\nThe Guardian · 25 May 2020 (EDT). Coverage of projected climate velocity in deep oceans"
   },
   {
     "objectID": "index.html",

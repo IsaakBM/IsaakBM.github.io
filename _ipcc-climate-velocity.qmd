@@ -1,0 +1,11 @@
+```{=html}
+<figure class="review-figure ipcc-figure">
+  <a href="content/images/ipcc-ar6-wgii-figure-3-4.webp" aria-label="View IPCC Figure 3.4 and its original caption at full size">
+    <img src="content/images/ipcc-ar6-wgii-figure-3-4.webp" width="1465" height="1065" loading="lazy" decoding="async"
+         alt="Nine world maps compare historical climate velocity in 1965–2014 with projected climate velocity in 2051–2100 under SSP1-2.6 and SSP5-8.5. The rows show the epipelagic, mesopelagic and bathypelagic zones. A diverging scale shows kilometres per decade.">
+  </a>
+  <figcaption>IPCC (2022), <em>Climate Change 2022: Impacts, Adaptation and Vulnerability. Contribution of Working Group II to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change.</em> Cambridge University Press, Chapter 3, Figure 3.4, p. 393. Published figure and caption reproduced together.</figcaption>
+</figure>
+```
+
+[Original IPCC figure and caption](https://www.ipcc.ch/report/ar6/wg2/figures/chapter-3/figure-3-004/) · [Chapter DOI](https://doi.org/10.1017/9781009325844.005) · [Brito-Morales et al. (2020)](https://doi.org/10.1038/s41558-020-0773-5)

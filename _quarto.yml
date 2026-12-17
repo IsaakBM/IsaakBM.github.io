@@ -26,6 +26,10 @@ website:
         text: Publications
       - href: projects.qmd
         text: Projects & Tools
+      - href: teaching.qmd
+        text: Teaching
+      - href: leadership.qmd
+        text: Leadership & Impact
       - href: posts.qmd
         text: Posts
       - href: cv.qmd

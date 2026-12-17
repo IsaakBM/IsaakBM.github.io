@@ -1,0 +1,52 @@
+---
+title: "Teaching and Mentoring"
+description: "University instruction, graduate mentoring and open quantitative training resources from Dr Isaac Brito-Morales."
+toc: true
+toc-depth: 2
+---
+
+My approach to teaching quantitative science comes from the way I learned to do research. Statistical and computational methods make more sense to me when I can connect them to a scientific problem, and I try to give students the same opportunity.
+
+I use real environmental and biological datasets wherever possible. Students practise interpreting uncertainty, making analyses reproducible and explaining what their results support. As datasets grow, I also teach the skills needed to work with them, from analysing climate models in R to using remote computing environments and reproducible workflows.
+
+## University instruction
+
+::: {.project-grid .detail-cards}
+::: {.project-card}
+### UC Santa Barbara · 2023 and 2025
+
+Instructor for **ESM 240 Climate Change Biology**, a graduate course at the Bren School of Environmental Science & Management. I designed and delivered lectures, practical exercises, assignments and assessment, and supported student projects.
+
+[Course practicals](https://isaakbm.github.io/ESM_240/) · [Teaching code](https://github.com/IsaakBM/ESM_240)
+:::
+
+::: {.project-card}
+### The University of Queensland · 2018–2020
+
+Teaching assistant in Advanced Analysis of Scientific Data, Analysis of Scientific Data, Pharmacy (Data Analysis & Professional Practice), Probability & Statistics in Engineering, Environmental Data Analysis, and Biostatistics & Experimental Design.
+:::
+
+::: {.project-card .full-card}
+### Universidad Católica de la Santísima Concepción · 2008–2009
+
+Lecturer in Experimental Design.
+:::
+:::
+
+## Graduate supervision and mentoring
+
+Graduate supervision and mentoring of master's students working on climate change ecology, marine biodiversity modelling and spatial conservation planning.
+
+## Quantitative training and educational resources {#educational-resources}
+
+::: {.resource-table}
+
+| Resource | What it covers |
+|---|---|
+| [Ocean Fronts Change Workshop 2023](https://isaakbm.quarto.pub/oceanfrontschange_workshop2023) | R workflows for ocean fronts, climate and megafauna data. |
+| [Hands-on Ocean Front Workshop 2024](https://isaakbm.github.io/NACECC_workshop_2024/09_fronts_megafauna.html) · [Workshop eBook](https://isaakbm.github.io/NACECC_workshop_2024/) · [Code](https://github.com/IsaakBM/NACECC_workshop_2024) | Quantitative exercises in ocean fronts and megafauna distributions, with supporting modules on Git, gridded rasters and CMIP6. |
+| [Megafauna and Climate Change Workshop](https://github.com/IsaakBM/megafauna_CC_workshop2025) | Reusable scripts and exercises for climate-informed biodiversity analyses. |
+| [Guide to Climate Models in R](https://github.com/IsaakBM/Guide_ClimateModelsR) | An introduction to working with climate-model outputs in R. |
+| [Climate Data Operators guide](https://github.com/IsaakBM/CDO-climate-data-operators-) | Regridding, interpolation, batch processing and summary operations on NetCDF climate files. |
+
+:::

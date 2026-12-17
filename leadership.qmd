@@ -1,0 +1,88 @@
+---
+title: "Leadership & Impact"
+description: "Scientific workshop leadership, international collaboration, policy contributions and documented research impact."
+toc: true
+toc-depth: 2
+---
+
+I work with scientists, conservation organisations and regional institutions to bring climate and biodiversity evidence into marine spatial planning and ocean governance. Those collaborations also shape my research questions about what decision-makers need to anticipate habitat shifts and evaluate conservation outcomes.
+
+## Scientific workshops and international collaboration
+
+::: {.project-grid .detail-cards .workshop-grid}
+::: {.project-card}
+### Marine Megafauna and Climate Change Modeling Workshop
+
+**Scientific lead and organiser** · 8–12 June 2026 · Galápagos, Ecuador
+
+I led the scientific direction, developed the programme, and organised and delivered this Save the Blue Five workshop. It brought collaborators together to connect regional ocean projections, marine megafauna data and species distribution modelling for conservation planning.
+
+[Galápagos workshop programme](https://isaakbm.github.io/megafauna_sdm_climate_workshop2026/agenda/)
+
+```{=html}
+<figure class="review-figure workshop-photo">
+  <a href="content/images/galapagos-workshop-group.webp" aria-label="Enlarge the Galápagos workshop group photograph">
+    <img src="content/images/galapagos-workshop-group.webp" width="1600" height="1086" loading="lazy" decoding="async"
+         alt="Save the Blue Five workshop participants pose together on a rocky shoreline in the Galápagos.">
+  </a>
+  <figcaption>Save the Blue Five workshop participants, Galápagos, June 2026.</figcaption>
+</figure>
+```
+:::
+
+::: {.project-card}
+### International Workshop on Climate and Ocean Modeling
+
+**Scientific lead and organiser** · 24–26 June 2025 · CERFACS, Toulouse, France
+
+I led the scientific direction, developed the programme, and organised and delivered the workshop. The programme connected climate and regional ocean modelling with the environmental inputs needed for marine megafauna research.
+
+[CERFACS workshop programme](https://isaakbm.github.io/megafauna_ROMs_workshop2025/agenda/day1.html)
+
+```{=html}
+<figure class="review-figure workshop-photo">
+  <a href="content/images/cerfacs-workshop-discussion.webp" aria-label="Enlarge the CERFACS workshop discussion photograph">
+    <img src="content/images/cerfacs-workshop-discussion.webp" width="1600" height="1200" loading="lazy" decoding="async"
+         alt="Dr Isaac Brito-Morales and colleagues discuss ocean modelling around a whiteboard at CERFACS.">
+  </a>
+  <figcaption>Dr Isaac Brito-Morales and colleagues during a modelling discussion at CERFACS, June 2025.</figcaption>
+</figure>
+<details class="figure-disclosure">
+  <summary>CERFACS workshop group photograph</summary>
+  <figure class="review-figure workshop-group-photo">
+    <a href="content/images/cerfacs-workshop-group.webp" aria-label="Enlarge the CERFACS workshop group photograph">
+      <img src="content/images/cerfacs-workshop-group.webp" width="747" height="1248" loading="lazy" decoding="async"
+           alt="CERFACS workshop participants pose together beside a stone tower during a group outing.">
+    </a>
+    <figcaption>CERFACS workshop participants on a group outing, June 2025.</figcaption>
+  </figure>
+</details>
+```
+:::
+:::
+
+- **David, Panama · April–May 2025.** I organised Conservation International’s Climate Change and Marine Megafauna Workshop for regional collaborators. [Workshop report](https://savethebluefive.net/comunicacion/noticias/ciencia-y-colaboracion-regional-frente-al-cambio-climatico)
+- **Kioloa, Australia · December 2024.** I co-organised and hosted the Ocean Fronts Change workshop at the Australian National University’s Kioloa Coastal Campus. [Workshop report](https://www.sequeiralab.com/news/workshop-ocean-fronts-2024/)
+- **Wolfville, Canada (2024) and Gqeberha, South Africa (2023).** I contributed to invited workshops at Acadia University and Nelson Mandela University on ocean fronts, climate change and marine biodiversity.
+
+## Science and policy
+
+### IPCC Sixth Assessment Report
+
+Figure 3.4 of the IPCC Sixth Assessment Report builds directly on our 2020 Nature Climate Change study on deep-ocean climate velocity, extending the analysis using updated climate model projections.
+
+{{< include _ipcc-climate-velocity.qmd >}}
+
+### Biodiversity Beyond National Jurisdiction (BBNJ)
+
+- **Climate-smart implementation of the BBNJ Agreement (2026).** I co-authored a technical brief on how to account for climate change when implementing the agreement. [Technical brief](https://doi.org/10.5281/zenodo.25191081)
+- **Connectivity in the Context of the BBNJ Agreement (2025).** I contributed to IUCN WCPA Technical Note No. 22 on ecological connectivity and high-seas area-based management. [IUCN technical note](https://iucn.org/resources/information-brief/iucn-wcpa-technical-note-connectivity-context-bbnj-agreement)
+- **High-seas network design (2025).** At the joint Global Ocean Biodiversity Initiative and IUCN WCPA High Seas Specialist Group workshop at Duke University, I presented how climate change and the vertical structure of the ocean affect spatial planning. [Workshop report](https://gobi.org/building-scientific-foundations-for-ecologically-representative-and-well-connected-high-seas-abmt-networks/) · [Programme (PDF)](https://gobi.org/wp-content/uploads/2025/03/Joint-GOBI-HSSG-workshop_12-14Mar25_programme_FINAL.pdf#page=6)
+
+## Selected media coverage
+
+Coverage of the 2020 deep-ocean climate-velocity study.
+
+- **CBS News · 8 June 2020.** [World Oceans Day coverage of the deep-ocean study](https://www.cbsnews.com/news/world-oceans-day-new-study-finds-deep-ocean-waters-warming-at-a-faster-pace/)
+- **Sky News · 26 May 2020.** [Coverage of climate risks to deep-ocean life](https://news.sky.com/story/deep-ocean-life-faces-escalating-threat-from-speed-of-warming-study-11994785)
+- **The Guardian · 25 May 2020 (EDT).** [Coverage of projected climate velocity in deep oceans](https://www.theguardian.com/environment/2020/may/26/climate-change-in-deep-oceans-could-be-seven-times-faster-by-middle-of-century-report-says)

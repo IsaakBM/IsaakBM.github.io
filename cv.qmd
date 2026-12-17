@@ -60,9 +60,6 @@ International Climate Initiative, BMUV/Germany, 2023 - Present. Co-lead on clima
 **Belmont Forum / Ocean Front Change Project**  
 International project on climate and dynamic ocean features, 2021 - 2024.
 
-**Competitive PhD scholarship**  
-Doctoral funding support for PhD studies.
-
 **Academic Excellence**  
 Science Faculty, Universidad Católica de la Santísima Concepción, 2008.
 
@@ -80,7 +77,7 @@ Teaching and supervision interests include quantitative ecology, marine conserva
 Climate and Ocean Modeling Workshop at CERFACS, Climate Change and Marine Megafauna Workshop in Panama, Ocean Front Megafauna and Climate Change workshop at Acadia University, and Ocean Front and Climate Change workshop at Nelson Mandela University.
 
 **Mentoring**  
-Mentored graduate students and collaborators on Save the Blue Five climate-change assessment, megafauna-fisheries interactions, climate-smart closures for pelagic fisheries, high-seas conservation, and climate-proof marine protected areas.
+Graduate supervision and mentoring of master's students working on climate change ecology, marine biodiversity modelling and spatial conservation planning.
 
 Selected public teaching materials are available on the [Projects page](projects.qmd#workshops-and-teaching-materials), including climate-change biology practicals, ocean-front and marine-megafauna workshop material, climate-model tutorials in R, and Climate Data Operators training notes.
 

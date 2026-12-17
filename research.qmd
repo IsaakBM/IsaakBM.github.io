@@ -60,6 +60,13 @@ The next challenge is to move from estimating climate exposure to forecasting ec
 - [Author manuscript (PDF)](https://pureadmin.uhi.ac.uk/ws/portalfiles/portal/8269544/Brito_Morales_etal.2020.MainText.pdf)
 - [Source / reuse information](https://pure.uhi.ac.uk/en/publications/climate-velocity-reveals-increasing-exposure-of-deep-ocean-biodiv/)
 :::
+
+<details class="figure-disclosure">
+<summary>View IPCC AR6 Figure 3.4</summary>
+
+{{< include _ipcc-climate-velocity.qmd >}}
+
+</details>
 :::
 ::::
 

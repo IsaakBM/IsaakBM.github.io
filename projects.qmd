@@ -1,138 +1,115 @@
 ---
-title: "Projects"
-description: "Research tools, applied conservation projects, and teaching materials."
+title: "Projects & Tools"
+description: "Research projects, interactive Shiny viewers and reusable software for quantitative ocean science and marine conservation."
+toc: true
+toc-depth: 2
 ---
 
-These projects emphasize reusable science: data products, decision-support tools, workshops, and workflows that help collaborators move from climate and biodiversity data to conservation action.
+[Jump to the interactive viewers and software](#research-software-and-data)
 
-## Selected Research Tools & Projects
+## Research projects
 
-::: {.project-grid}
-::: {.project-card}
-## Ocean Downscaling Viewer
-
-Interactive viewer for high-resolution derived ocean products, designed for mapping, inspection, and summary statistics across baseline and future products.
-
-**Methods and skills:** R/Shiny, spatial raster workflows, ocean-climate downscaling, baseline and future climatologies, depth layers, regional overlays.
-
-**Conservation or policy relevance:** Supports inspection of climate layers used in species distribution models, exposure analyses, and marine spatial planning.
-
-[Open app](https://isaakbm-ocean-downscaling-viewer.share.connect.posit.cloud/) | [Related post](posts/ocean-climate-downscaling-pipeline/)
-:::
+::: {.project-grid .detail-cards}
 
 ::: {.project-card}
-## Megafauna Data Viewer
+### Save the Blue Five {#save-the-blue-five}
 
-Interactive explorer for marine megafauna occurrence records, with filters for species, data source, telemetry or observation records, quality control, year, and exclusive economic zone overlays.
+How will climate change affect habitat for migratory whales, dolphins, sharks, sea turtles and manta rays in the Eastern Tropical Pacific?
 
-**Methods and skills:** R/Shiny, biodiversity-data processing, telemetry and observation data, interactive maps, quality-control workflows.
+I co-lead the climate-vulnerability component of this regional collaboration through Conservation International and UC Santa Barbara. We combine downscaled ocean projections and three-dimensional species distribution models to examine how habitat might shift across depths and national boundaries. The work supports regional conservation planning for migratory species.
 
-**Conservation or policy relevance:** Makes Save the Blue 5 biodiversity data easier to review, communicate, and use in climate-informed conservation analyses for the Southeast Pacific.
-
-[Open app](https://isaakbm-megafauna-data-viewer.share.connect.posit.cloud/) | [Save the Blue 5](https://savethebluefive.net/)
+[Project site](https://savethebluefive.net/) · [IKI project profile](https://www.international-climate-initiative.com/en/project/save-the-blue-five-regional-approach-to-protect-migratory-marine-megafauna-in-the-southeast-pacific-region-sepr-23-iv-107-lac-g-save-the-blue-five/) · [Megafauna Data Viewer](#megafauna-data-viewer)
 :::
 
 ::: {.project-card}
-## Save the Blue 5
+### Ocean Front Change {#ocean-fronts-and-biodiversity}
 
-Applied research on climate change, marine megafauna, and conservation planning in the Southeast Pacific, including data workflows and modelling products for migratory species.
+Where do physical ocean fronts concentrate marine megafauna, and how might shifting fronts affect conservation and fishing?
 
-**Methods and skills:** Species distribution modelling, climate-data processing, spatial ecology, marine megafauna data synthesis, collaborative conservation science.
+I contributed to the Belmont Forum collaboration on ocean fronts, biodiversity and climate change. Our public preprint tests how marine megafauna associate with thermal and dynamical fronts in the southwestern Indian Ocean, including the Mozambique Channel. It connects those associations with the management of habitats that move.
 
-**Conservation or policy relevance:** Supports climate-smart conservation planning for threatened and migratory marine species across national waters and regional ocean governance contexts.
+[Project profile](https://jpi-oceans.eu/en/oceanfrontchange) · [Megafauna and fronts preprint](https://doi.org/10.1101/2025.06.17.660201) · [Ocean fronts map](content/images/mozambique-channel-ocean-fronts.jpg) · [Fronts and fishing analysis code](https://github.com/IsaakBM/fronts-threatened-megafauna)
+:::
 
-[Project site](https://savethebluefive.net/) | [Megafauna Data Viewer](https://isaakbm-megafauna-data-viewer.share.connect.posit.cloud/)
+::: {.project-card .full-card}
+### Three-dimensional ocean climate downscaling {#ocean-climate-downscaling-pipeline}
+
+What environmental layers do we need to model habitat when different parts of the water column change at different rates?
+
+I developed an R workflow that combines coarse climate-model projections with finer-resolution ocean baselines. The workflow harmonises model depth layers, calculates climatologies and anomalies, and produces layers for comparing variables, scenarios and time periods. I use these products for ongoing species distribution modelling and climate-exposure analyses.
+
+```{=html}
+<figure class="review-figure downscaling-method">
+  <ol>
+    <li><strong>Align the layers</strong><span>Match climate-model and reference data to the same grid and depths.</span></li>
+    <li><strong>Estimate change</strong><span>Subtract historical from future model climatology for each layer.</span></li>
+    <li><strong>Downscale the projection</strong><span>Add the change to the finer-resolution ocean baseline.</span></li>
+  </ol>
+  <figcaption>How the downscaling workflow produces future ocean layers at matched depths.</figcaption>
+</figure>
+```
+
+[Downscaling workflow](posts/ocean-climate-downscaling-pipeline/index.qmd) · [CESM downscaling code](https://github.com/IsaakBM/cesmle-ocn-fetch) · [Ocean Downscaling Viewer](#ocean-downscaling-viewer)
+:::
+
+:::
+
+## Research software and data
+
+::: {.project-grid .detail-cards .viewer-grid}
+
+::: {.project-card}
+### Ocean Downscaling Viewer
+
+*R Shiny research prototype · 2026*
+
+I built this viewer to inspect derived ocean climate layers across variables, depths, scenarios and time periods. It supports map comparisons and checks of the products used in downstream habitat analyses.
+
+```{=html}
+<figure class="review-figure">
+  <a href="content/images/ocean-downscaling-viewer-preview.webp" aria-label="Enlarge the Ocean Downscaling Viewer screenshot">
+    <img src="content/images/ocean-downscaling-viewer-preview.webp" width="1514" height="1275" loading="lazy" decoding="async"
+         alt="The Ocean Downscaling Viewer shows a sea-temperature raster in the Eastern Pacific, with environmental variable, depth, scenario and time controls alongside the map.">
+  </a>
+  <figcaption>Eastern Pacific sea-temperature layer, 2026 workshop demonstration. Basemap © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, © <a href="https://carto.com/attribution/">CARTO</a>.</figcaption>
+</figure>
+```
+
+::: {.viewer-actions}
+[Open Ocean Downscaling Viewer](https://isaakbm-ocean-downscaling-viewer.share.connect.posit.cloud/){.btn .btn-primary} [Read the workflow](posts/ocean-climate-downscaling-pipeline/index.qmd)
+:::
 :::
 
 ::: {.project-card}
-## Ocean Fronts and Biodiversity
+### Megafauna Data Viewer
 
-Research on how oceanographic fronts structure marine biodiversity, influence fishing pressure, and shape conservation priorities in a dynamic ocean.
+*R Shiny research prototype · 2026*
 
-**Methods and skills:** Spatial ecology, oceanography, ocean fronts, biodiversity modelling, climate-change analysis.
+I built this viewer to explore and check occurrence records used by Save the Blue Five. Users can filter the public view by species, record type, source, quality-control flag and year, and inspect distributions alongside jurisdictional boundaries.
 
-**Conservation or policy relevance:** Connects dynamic habitat features to adaptive conservation, spatial management, and policy-relevant marine science.
+```{=html}
+<figure class="review-figure">
+  <a href="content/images/megafauna-data-viewer-preview.webp" aria-label="Enlarge the Megafauna Data Viewer screenshot">
+    <img src="content/images/megafauna-data-viewer-preview.webp" width="1514" height="1280" loading="lazy" decoding="async"
+         alt="The Megafauna Data Viewer maps marine megafauna records in the Eastern Tropical Pacific and shows filters for species, data source, record type and year.">
+  </a>
+  <figcaption>Marine megafauna occurrence records, 2026 workshop demonstration. Basemap © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, © <a href="https://carto.com/attribution/">CARTO</a>.</figcaption>
+</figure>
+```
 
-[Project link](https://www.conservation.org/projects/oceanfrontchange)
-:::
-
-::: {.project-card}
-## Ocean Climate Downscaling Pipeline
-
-Workflow for transforming coarse-resolution future ocean projections into high-resolution 3D marine data layers for species distribution models and climate exposure analyses.
-
-**Methods and skills:** R, HPC workflows, CMIP and reanalysis products, vertical interpolation, climatologies, anomaly methods, NetCDF and tabular exports.
-
-**Conservation or policy relevance:** Converts raw climate-model products into reusable layers for ecological forecasting, climate-risk assessment, and conservation planning.
-
-[Read the workflow post](posts/ocean-climate-downscaling-pipeline/) | [Open viewer](https://isaakbm-ocean-downscaling-viewer.share.connect.posit.cloud/)
-:::
-
-::: {.project-card}
-## Reproducible Marine Ecology in R
-
-Reusable repositories and teaching material for transparent analysis, maps, species distribution workflows, environmental data processing, and collaborative code review.
-
-**Methods and skills:** R, Git/GitHub, Quarto, spatial data, gridded climate products, biodiversity data workflows.
-
-**Conservation or policy relevance:** Builds capacity for transparent, repeatable conservation analyses across students, collaborators, and applied research teams.
-
-[GitHub](https://github.com/IsaakBM)
+::: {.viewer-actions}
+[Open Megafauna Data Viewer](https://isaakbm-megafauna-data-viewer.share.connect.posit.cloud/){.btn .btn-primary} [Save the Blue Five](#save-the-blue-five)
 :::
 :::
 
-## Workshops and Teaching Materials
-
-::: {.project-grid}
-::: {.project-card}
-## Climate Change Biology Hands-on Session
-
-Course practicals for ESM 240 at the Bren School, focused on climate-smart marine conservation, CMIP6 climate data, R workflows, and applied climate-change biology.
-
-**Audience:** master's students in environmental science and management.
-
-**Role:** instructor, with graduate-level lectures, assignments, project supervision, and coursework evaluation.
-
-[GitHub](https://github.com/IsaakBM/ESM_240) | [Course site](https://isaakbm.github.io/ESM_240/)
 :::
 
-::: {.project-card}
-## Ocean Fronts and Marine Megafauna Workshop
+### Climate velocity software
 
-Workshop eBook and practical material from the 2024 NACECC workshop in Halifax, with modules on setup, Git and GitHub, climate data, gridded rasters, ocean fronts, megafauna data, and CMIP6 models.
+Brito-Morales I and Schoeman D (2020). Version 2.1 of the research software supporting the analysis of climate velocity across ocean depths.
 
-**Audience:** marine conservation researchers and workshop participants.
+[Archived software on Zenodo](https://doi.org/10.5281/zenodo.3596584) · [Associated paper](https://doi.org/10.1038/s41558-020-0773-5) · [Other research code on GitHub](https://github.com/IsaakBM)
 
-[GitHub](https://github.com/IsaakBM/NACECC_workshop_2024) | [Workshop eBook](https://isaakbm.github.io/NACECC_workshop_2024/)
-:::
+## Workshops and teaching materials {#workshops-and-teaching-materials}
 
-::: {.project-card}
-## Megafauna and Climate Change Workshop
-
-Teaching repository for a marine megafauna and climate-change workshop, collecting reusable scripts, examples, and practical material for climate-informed biodiversity work.
-
-**Audience:** researchers and students working with marine species, climate exposure, and reproducible analysis.
-
-[GitHub](https://github.com/IsaakBM/megafauna_CC_workshop2025)
-:::
-
-::: {.project-card}
-## Guide to Climate Models in R
-
-Teaching notes for working with climate-model outputs in R, useful for onboarding students and collaborators to climate-data workflows.
-
-**Audience:** learners getting started with climate model data in R.
-
-[GitHub](https://github.com/IsaakBM/Guide_ClimateModelsR)
-:::
-
-::: {.project-card}
-## Climate Data Operators Guide
-
-Introductory guide to using CDO for CMIP climate-data manipulation, including regridding, interpolation, batch processing, and summary operations on netCDF files.
-
-**Audience:** students and analysts working with gridded climate data.
-
-[GitHub](https://github.com/IsaakBM/CDO-climate-data-operators-)
-:::
-:::
+Find practicals, workshop eBooks and R and Climate Data Operators guides under [Teaching and Mentoring](teaching.qmd#educational-resources).

@@ -1,406 +1,132 @@
 ---
-title: "Publications"
+title: Publications
+description: "Publications, commentaries, technical reports, policy briefs and public preprints by Dr Isaac Brito-Morales."
 toc: true
 ---
 
-Selected publications are organized for quick scanning by search committees, collaborators, and conservation-science partners. Tags highlight major research themes; DOI links are included where available.
+[Jump to the complete publication record](#published-papers)
 
-## Selected / Flagship Papers
+## Selected publications {#selected-flagship-papers}
 
-::: {.publication-list}
-::: {.publication}
-::: {.pub-meta}
-**First author** · *Nature Climate Change* · 2022
-:::
-
-### Towards climate-smart, three-dimensional protected areas for biodiversity conservation in the high seas.
-
-**Brito-Morales I**, Schoeman DS, Everett J, Klein CJ, Dunn D, Garcia Molinos J, Burrows MT, Buenafe KCV, Dominguez RM, Possingham HP, Richardson AJ. *Nature Climate Change* 12, 402-407.
-
-::: {.tag-row}
-`climate adaptation` `conservation planning` `high seas` `spatial ecology`
-:::
-
-**Significance:** Advances climate-smart, depth-aware protected-area design for biodiversity conservation in the high seas.
-
-[DOI](https://doi.org/10.1038/s41558-022-01323-7)
-:::
+::: {.publication-list .milestone-publications .detail-cards}
 
 ::: {.publication}
 ::: {.pub-meta}
-**First author** · *Nature Climate Change* · 2020
+*Conservation Letters* · 2026
 :::
 
-### Climate velocity reveals increasing exposure of deep-ocean biodiversity to future warming.
-
-**Brito-Morales I**, Schoeman DS, Garcia Molinos J, Burrows MT, Klein CJ, Arafeh-Dalmau N, Kaschner K, Garilao C, Kesner-Reyes K, Richardson AJ. *Nature Climate Change* 10, 576-581.
-
-::: {.tag-row}
-`climate velocity` `marine biodiversity` `deep ocean` `global change ecology`
-:::
-
-**Significance:** Shows that deep-ocean biodiversity faces increasing exposure to future warming, broadening climate-risk assessment beyond surface ecosystems.
-
-[DOI](https://doi.org/10.1038/s41558-020-0773-5)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**First author** · *Trends in Ecology & Evolution* · 2018
-:::
-
-### Climate velocity can inform conservation in a warming world.
-
-**Brito-Morales I**, Garcia Molinos J, Schoeman DS, Burrows MT, Poloczanska ES, Brown CJ, Ferrier S, Harwood TD, Klein CJ, McDonald-Madden E, Moore PJ, Pandolfi JM, Watson JEM, Wenger AS, Richardson AJ. *Trends in Ecology & Evolution* 33, 441-457.
-
-::: {.tag-row}
-`climate velocity` `conservation science` `climate adaptation` `spatial ecology`
-:::
-
-**Significance:** Synthesizes how climate velocity can guide conservation decisions as species and environmental conditions move under climate change.
-
-[DOI](https://doi.org/10.1016/j.tree.2018.03.009)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**Co-author** · conceptual/methods contributor · *Trends in Ecology & Evolution* · 2023
-:::
-
-### Demystifying global climate models for use in the life sciences.
-
-Schoeman DS, Sen Gupta A, Harrison CS, Everett J, **Brito-Morales I**, Hannah L, Bopp L, Roehrdanz P, Richardson AJ. *Trends in Ecology & Evolution*.
-
-::: {.tag-row}
-`climate models` `biodiversity data science` `reproducible workflows`
-:::
-
-**Significance:** Helps ecologists and conservation scientists use global climate-model products more defensibly in biodiversity research.
-
-[DOI](https://doi.org/10.1016/j.tree.2023.04.005)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**Co-author** · climate-velocity and reproducible figures lead · *Trends in Ecology & Evolution* · 2026
-:::
-
-### Identifying marine climate refugia to advance climate-smart conservation.
-
-Sanz-Martín M, Olguín-Jacobson C, Bolin JA, Quiles-Pons C, **Brito-Morales I**, García Molinos J, Hidalgo M, Alabia ID, Gissi E, Provost MM, Micheli F, Arafeh-Dalmau N. 2026. *Trends in Ecology & Evolution* 41(7), 651–667.
-
-::: {.tag-row}
-`marine refugia` `climate-smart conservation` `protected areas`
-:::
-
-**Significance:** Reviews how marine climate refugia can strengthen climate-smart conservation and protected-area planning.
-
-[DOI](https://doi.org/10.1016/j.tree.2026.04.007) | [Code](https://github.com/IsaakBM/tree_climate_refugia)
-:::
-:::
-
-## Published Papers
-
-::: {.publication-list}
-::: {.publication}
-::: {.pub-meta}
-**First author** · *Conservation Letters* · Published online December 8, 2026
-:::
-
-### Evolving Area-Based Conservation for a Dynamic Ocean
-
-**Isaac Brito-Morales**, Yulia Egorova, Lee Hannah, Guillermo Ortuño Crespo, Nur Arafeh-Dalmau. 2026. *Conservation Letters* 19(6), e70106.
+### Evolving area-based conservation for a dynamic ocean
 
 ::: {.tag-row}
 `dynamic ocean` `area-based conservation` `climate adaptation`
 :::
 
-[DOI](https://doi.org/10.1111/con4.70106)
+Examines how area-based conservation can adapt to shifting ocean conditions while maintaining predictable rules for ocean users.
+
+[Read paper](https://doi.org/10.1111/con4.70106) · [Research explainer](posts/static-boundary-climate-strategy/index.qmd)
 :::
 
 ::: {.publication}
 ::: {.pub-meta}
-**Co-author** · climate-velocity and reproducible figures lead · *Trends in Ecology & Evolution* · 2026
+*Trends in Ecology & Evolution* · 2026
 :::
 
 ### Identifying marine climate refugia to advance climate-smart conservation.
 
-Marina Sanz-Martín, Carolina Olguín-Jacobson, Jessica A. Bolin, Carla Quiles-Pons, **Isaac Brito-Morales**, Jorge García Molinos, Manuel Hidalgo, Irene D. Alabia, Elena Gissi, Mikaela M. Provost, Fiorenza Micheli, Nur Arafeh-Dalmau. 2026. *Trends in Ecology & Evolution* 41(7), 651–667.
-
 ::: {.tag-row}
-`marine refugia` `climate adaptation` `conservation planning`
+`marine refugia` `climate-smart conservation` `protected areas`
 :::
 
-[DOI](https://doi.org/10.1016/j.tree.2026.04.007) | [Code](https://github.com/IsaakBM/tree_climate_refugia)
+Reviews how marine climate refugia can strengthen climate-smart conservation and protected-area planning.
+
+[Read paper](https://doi.org/10.1016/j.tree.2026.04.007) | [Code](https://github.com/IsaakBM/tree_climate_refugia)
 :::
 
 ::: {.publication}
 ::: {.pub-meta}
-**Co-author** · climate-velocity section lead · *Nature Reviews Biodiversity* · 2025
-:::
-
-### Current approaches and future opportunities for climate-smart protected areas.
-
-Buenafe KCV, Dunn DC, Metaxas A, Schoeman DS, Everett JD, Pidd A, Hanson JO, Bentley LK, Kim SW, Neubert S, Scales KL, Dabala A, **Brito-Morales I**, Richardson AJ. *Nature Reviews Biodiversity*.
-
-::: {.tag-row}
-`climate-smart conservation` `protected areas` `climate adaptation`
-:::
-
-[DOI](https://doi.org/10.1038/s44358-025-00041-0)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**Analysis and writing lead** · *Nature* · 2024
-:::
-
-### To save the high seas, plan for climate change.
-
-Hannah L, Irvine A, **Brito-Morales I**, Fuller S, Davies T, Tittensor D, Reville G, Shackell N, Hennicke J, Stanley R. *Nature*.
-
-::: {.tag-row}
-`high seas` `climate policy` `marine spatial planning`
-:::
-
-[DOI](https://doi.org/10.1038/d41586-024-01720-2)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**Co-author** · *Ecological Indicators* · 2024
-:::
-
-### Climate velocity drives unexpected southward patterns of species shifts in the Western Mediterranean Sea.
-
-Sanz-Martin M, Hidalgo M, Puerta P, Garcia Molinos J, Zamanillo M, **Brito-Morales I**, Gonzalez-Irusta JM, Esteban A, Punzon A, Garcia-Rodriguez E, Vivas M, Lopez-Lopez L. *Ecological Indicators*.
-
-::: {.tag-row}
-`climate velocity` `species shifts` `marine biodiversity`
-:::
-
-[DOI](https://doi.org/10.1016/j.ecolind.2024.111741)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**Co-author** · conceptual/methods contributor · *Trends in Ecology & Evolution* · 2023
-:::
-
-### Demystifying global climate models for use in the life sciences.
-
-Schoeman DS, Sen Gupta A, Harrison CS, Everett J, **Brito-Morales I**, Hannah L, Bopp L, Roehrdanz P, Richardson AJ. *Trends in Ecology & Evolution*.
-
-::: {.tag-row}
-`climate models` `life sciences` `biodiversity data science`
-:::
-
-[DOI](https://doi.org/10.1016/j.tree.2023.04.005)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**Co-author** · manuscript writing contributor · *Ecological Applications* · 2023
-:::
-
-### A metric-based framework for climate-smart conservation planning.
-
-Buenafe KCV, Dunn D, Everett J, **Brito-Morales I**, Schoeman DS, Hanson JO, Dabala A, Neubert S, Cannicci S, Kaschner K, Richardson AJ. *Ecological Applications*.
-
-::: {.tag-row}
-`conservation planning` `climate adaptation` `metrics`
-:::
-
-[DOI](https://doi.org/10.1002/eap.2852)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**First author** · *Nature Climate Change* · 2022
+*Nature Climate Change* · 2022
 :::
 
 ### Towards climate-smart, three-dimensional protected areas for biodiversity conservation in the high seas.
 
-**Brito-Morales I**, Schoeman DS, Everett J, Klein CJ, Dunn D, Garcia Molinos J, Burrows MT, Buenafe KCV, Dominguez RM, Possingham HP, Richardson AJ. *Nature Climate Change* 12, 402-407.
-
 ::: {.tag-row}
-`conservation planning` `high seas` `climate adaptation`
+`climate adaptation` `conservation planning` `high seas` `spatial ecology`
 :::
 
-[DOI](https://doi.org/10.1038/s41558-022-01323-7)
+Advances climate-smart, depth-aware protected-area design for biodiversity conservation in the high seas.
+
+[Read paper](https://doi.org/10.1038/s41558-022-01323-7)
 :::
 
 ::: {.publication}
 ::: {.pub-meta}
-**Equal lead author** · climate-velocity methods · *Methods in Ecology and Evolution* · 2021
-:::
-
-### Incorporating climate velocity into the design of climate-smart networks of marine protected areas.
-
-Arafeh-Dalmau N, **Brito-Morales I**, Schoeman DS, Possingham HP, Klein CJ, Richardson AJ. *Methods in Ecology and Evolution*.
-
-::: {.tag-row}
-`climate velocity` `marine protected areas` `conservation planning`
-:::
-
-[DOI](https://doi.org/10.1111/2041-210X.13675)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**First author** · *Nature Climate Change* · 2020
+*Nature Climate Change* · 2020
 :::
 
 ### Climate velocity reveals increasing exposure of deep-ocean biodiversity to future warming.
 
-**Brito-Morales I**, Schoeman DS, Garcia Molinos J, Burrows MT, Klein CJ, Arafeh-Dalmau N, Kaschner K, Garilao C, Kesner-Reyes K, Richardson AJ. *Nature Climate Change* 10, 576-581.
-
 ::: {.tag-row}
-`climate velocity` `marine biodiversity` `deep ocean`
+`climate velocity` `marine biodiversity` `deep ocean` `global change ecology`
 :::
 
-[DOI](https://doi.org/10.1038/s41558-020-0773-5)
+Shows that deep-ocean biodiversity faces increasing exposure to future warming, broadening climate-risk assessment beyond surface ecosystems.
+
+[Read paper](https://doi.org/10.1038/s41558-020-0773-5)
 :::
 
-::: {.publication}
-::: {.pub-meta}
-**First author** · *Trends in Ecology & Evolution* · 2018
 :::
 
-### Climate velocity can inform conservation in a warming world.
+## Peer-reviewed articles {#published-papers}
 
-**Brito-Morales I**, Garcia Molinos J, Schoeman DS, Burrows MT, Poloczanska ES, Brown CJ, Ferrier S, Harwood TD, Klein CJ, McDonald-Madden E, Moore PJ, Pandolfi JM, Watson JEM, Wenger AS, Richardson AJ. *Trends in Ecology & Evolution* 33, 441-457.
+### 2026
 
-::: {.tag-row}
-`climate velocity` `conservation science` `spatial ecology`
-:::
+- **Brito-Morales I**, Egorova Y, Hannah L, Ortuño Crespo G, Arafeh-Dalmau N. 2026. Evolving area-based conservation for a dynamic ocean. *Conservation Letters* 19(6), e70106. [Read paper](https://doi.org/10.1111/con4.70106) · [Research explainer](posts/static-boundary-climate-strategy/index.qmd)
 
-[DOI](https://doi.org/10.1016/j.tree.2018.03.009)
-:::
-:::
+- Sanz-Martín M, Olguin-Jacobson C, Bolin JA, Quiles-Pons C, **Brito-Morales I**, García Molinos J, Hidalgo M, Alabia ID, Gissi E, Provost MM, Micheli F, Arafeh-Dalmau N. 2026. Identifying marine climate refugia to advance climate-smart conservation. *Trends in Ecology & Evolution* 41(7), 651–667. [Read paper](https://doi.org/10.1016/j.tree.2026.04.007) · [Code](https://github.com/IsaakBM/tree_climate_refugia)
 
-## Non-Peer-Reviewed Publications {#technical-briefs}
+### 2025
 
-::: {.publication-list}
-::: {.publication}
-::: {.pub-meta}
-**Technical brief** · Zenodo · December 16, 2026
-:::
+- Buenafe KCV, Dunn DC, Metaxas A, Schoeman DS, Everett JD, Pidd A, Hanson JO, Bentley LK, Kim SW, Neubert S, Scales KL, Dabalà A, **Brito-Morales I**, Richardson AJ. 2025. Current approaches and future opportunities for climate-smart protected areas. *Nature Reviews Biodiversity* 1(5), 284–297. [Read paper](https://doi.org/10.1038/s44358-025-00041-0)
 
-### [Technical Brief: Recommended actions for climate-smart implementation of the BBNJ Agreement](https://doi.org/10.5281/zenodo.25191081)
+### 2024
 
-Ana M Queiros, Lisa Levin, Juliano Palacios-Abrantes, Matt Frost, Susanna Lidström, Christine Gaebel, Kristine Buenafe, Andres Beita-Jiménez, Anna Lafforgue, Anna Metaxas, Anthony Richardson, Derek Tittensor, Fuad Bateh, **Isaac Brito-Morales**, Jason D. Everett, Kristen Johannes, Elizabeth Talbot, Lowri Mai Griffiths, Magie Rodríguez, Pierre Karleskind, Sheila JJ Heymans, Tanya Brodie Rudolph, Talya S. ten Brink, Tekau Frere, Thecla Keizer, Tom Brook, Tom Dallison, Victor Brun.
-:::
+- Sanz-Martín M, Hidalgo M, Puerta P, García Molinos J, Zamanillo M, **Brito-Morales I**, González-Irusta JM, Esteban A, Punzón A, García-Rodríguez E, Vivas M, López-López L. 2024. Climate velocity drives unexpected southward patterns of species shifts in the Western Mediterranean Sea. *Ecological Indicators* 160, 111741. [Read paper](https://doi.org/10.1016/j.ecolind.2024.111741)
 
-::: {.publication}
-::: {.pub-meta}
-**Technical note no. 22** · IUCN WCPA · June 2025
-:::
+### 2023
 
-### [Connectivity in the Context of the BBNJ Agreement](https://iucn.org/resources/information-brief/iucn-wcpa-technical-note-connectivity-context-bbnj-agreement)
+- Schoeman DS, Sen Gupta A, Harrison CS, Everett J, **Brito-Morales I**, Hannah L, Bopp L, Roehrdanz P, Richardson AJ. 2023. Demystifying global climate models for use in the life sciences. *Trends in Ecology & Evolution* 38(9), 843–858. [Read paper](https://doi.org/10.1016/j.tree.2023.04.005)
 
-IUCN WCPA High Seas Specialist Group. Gland, Switzerland. 9 pp.
+- Buenafe KCV, Dunn D, Everett J, **Brito-Morales I**, Schoeman DS, Hanson JO, Dabalà A, Neubert S, Cannicci S, Kaschner K, Richardson AJ. 2023. A metric-based framework for climate-smart conservation planning. *Ecological Applications* 33(4), e2852. [Read paper](https://doi.org/10.1002/eap.2852) · [Open-access copy](https://flore.unifi.it/handle/2158/1306679) · [Data and code](https://doi.org/10.5281/zenodo.7112925)
 
-Written by Guillermo Ortuño Crespo, Kristine Buenafe, **Isaac Brito-Morales**, Tammy Davies, Susie Grant, Patrick N. Halpin, Barbara Lausche, Laur Aaron, Anna Metaxas, Spike Millington, Gabriel Oppler, Shane Orchard, Anthony J. Richardson, Fabrice Stephenson, and Emily Stokes.
-:::
-:::
+### 2022
 
-## In Review
+- **Brito-Morales I**, Schoeman DS, Everett J, Klein CJ, Dunn D, García Molinos J, Burrows MT, Buenafe KCV, Dominguez RM, Possingham HP, Richardson AJ. 2022. Towards climate-smart, three-dimensional protected areas for biodiversity conservation in the high seas. *Nature Climate Change* 12, 402–407. [Read paper](https://doi.org/10.1038/s41558-022-01323-7) · [Repository record](https://hdl.handle.net/2440/135015) · [Archived study data](https://doi.org/10.5281/zenodo.5912047)
 
-Manuscripts are available upon request unless a preprint is linked.
+### 2021
 
-::: {.publication-list}
-::: {.publication}
-::: {.pub-meta}
-**Co-author** · writing and workflow support
-:::
+- Arafeh-Dalmau N, **Brito-Morales I**, Schoeman DS, Possingham HP, Klein CJ, Richardson AJ. 2021. Incorporating climate velocity into the design of climate-smart networks of marine protected areas. *Methods in Ecology and Evolution* 12(10), 1969–1983. [Read paper](https://doi.org/10.1111/2041-210X.13675) · [Data and R scripts](https://doi.org/10.5281/zenodo.3875796)
 
-### Multifaceted thermal exposure reveals climate refugia shortfalls in the Mediterranean marine protected areas.
+### 2020
 
-Ian Omedes Bassat, Manuel Hidalgo, Carla Quiles-Pons, Jorge Garcia Molinos, **Isaac Brito-Morales**, Nur Arafeh-Dalmau, Javier Soto-Navarro, Marina Sanz-Martin. In review.
+- **Brito-Morales I**, Schoeman DS, García Molinos J, Burrows MT, Klein CJ, Arafeh-Dalmau N, Kaschner K, Garilao C, Kesner-Reyes K, Richardson AJ. 2020. Climate velocity reveals increasing exposure of deep-ocean biodiversity to future warming. *Nature Climate Change* 10, 576–581. [Read paper](https://doi.org/10.1038/s41558-020-0773-5) · [Author manuscript (PDF)](https://pureadmin.uhi.ac.uk/ws/portalfiles/portal/8269544/Brito_Morales_etal.2020.MainText.pdf) · [Archived software](https://doi.org/10.5281/zenodo.3596584)
 
-::: {.tag-row}
-`climate refugia` `thermal exposure` `marine protected areas`
-:::
-:::
+### 2018
 
-::: {.publication}
-::: {.pub-meta}
-**Senior author** · analysis, figures, and code lead
-:::
+- **Brito-Morales I**, García Molinos J, Schoeman DS, Burrows MT, Poloczanska ES, Brown CJ, Ferrier S, Harwood TD, Klein CJ, McDonald-Madden E, Moore PJ, Pandolfi JM, Watson JEM, Wenger AS, Richardson AJ. 2018. Climate velocity can inform conservation in a warming world. *Trends in Ecology & Evolution* 33, 441–457. [Read paper](https://doi.org/10.1016/j.tree.2018.03.009)
 
-### Ocean fronts concentrate fishing pressure on threatened megafauna.
+## Commentaries
 
-Lee Hannah, Sarayu Ramnath, Kylie L. Scales, Vincent Rossi, Ana Sequeira, Tammy E. Davies, Elliott Hazen, Daniel Dunn, Peter I. Miller, Sophie Laran, Valeria Falabella, Lenaya-Aiden Gonzales, **Isaac Brito-Morales**. In review. Prepared for submission to *Proceedings of the National Academy of Sciences (PNAS)*.
+- Hannah L, Irvine A, **Brito-Morales I**, Fuller S, Davies T, Tittensor D, Reville G, Shackell N, Hennicke J, Stanley R. 2024. To save the high seas, plan for climate change. *Nature* Comment. [Read commentary](https://doi.org/10.1038/d41586-024-01720-2)
 
-::: {.tag-row}
-`ocean fronts` `marine megafauna` `fishing pressure` `conservation policy`
-:::
+## Technical reports and policy briefs {#technical-briefs}
 
-[Code](https://github.com/IsaakBM/fronts-threatened-megafauna)
-:::
+- Queiros AM, Levin L, Palacios-Abrantes J, Frost M, Lidström S, Gaebel C, Buenafe K, Beita-Jiménez A, Lafforgue A, Metaxas A, Richardson A, Tittensor D, Bateh F, **Brito-Morales I**, Everett JD, Johannes K, Talbot E, Griffiths LM, Rodríguez M, Karleskind P, Heymans SJJ, Brodie Rudolph T, ten Brink TS, Frere T, Keizer T, Brook T, Dallison T, Brun V. 2026. Technical Brief: Recommended actions for climate-smart implementation of the BBNJ Agreement. Zenodo. [Read technical brief](https://doi.org/10.5281/zenodo.25191081)
+- IUCN WCPA High Seas Specialist Group. 2025. [Connectivity in the Context of the BBNJ Agreement](https://iucn.org/resources/information-brief/iucn-wcpa-technical-note-connectivity-context-bbnj-agreement). Technical Note No. 22. Gland, Switzerland: IUCN WCPA. 9 pp. **Brito-Morales I**, contributing author.
 
-::: {.publication}
-::: {.pub-meta}
-**First author** · Preprint available
-:::
+## Public preprints
 
-### Megafauna show pervasive yet distinct affinity to ocean fronts: the urgent need for adaptive conservation in a warming world.
+- **Brito-Morales I**, Dewitte B, Sudre F, Rohner CA, Hazen EL, Scales KL, Le Corre M, Jaeger A, Laran S, Bousquet O, Sequeira AMM, Davies TE, Dunn DC, Nel R, Hannah L, Rossi V. Megafauna show pervasive yet distinct affinity to ocean fronts: the urgent need for adaptive conservation in a warming world. *bioRxiv* (2025). [Read preprint](https://doi.org/10.1101/2025.06.17.660201)
 
-**Isaac Brito-Morales**, Boris Dewitte, Floriane Sudre, Christoph A. Rohner, Elliott L. Hazen, Kylie L. Scales, Matthieu Le Corre, Audrey Jaeger, Sophie Laran, Olivier Bousquet, Ana M. M. Sequeira, Tammy E. Davies, Daniel C. Dunn, Ronel Nel, Lee Hannah, Vincent Rossi. *Commun. Biol.* In review.
+## Research software and data {#research-outputs-beyond-papers}
 
-::: {.tag-row}
-`ocean fronts` `marine biodiversity` `SDM` `adaptive conservation`
-:::
-
-[Preprint DOI](https://doi.org/10.1101/2025.06.17.660201)
-:::
-:::
-
-## Manuscripts in Preparation
-
-::: {.publication-list}
-::: {.publication}
-::: {.pub-meta}
-**Sole author**
-:::
-
-### What happens to ocean conservation on 1 January 2031?
-
-**Isaac Brito-Morales**.
-:::
-
-::: {.publication}
-### A global high-resolution three-dimensional ocean climate dataset for biodiversity and ecosystem modelling
-
-**Isaac Brito-Morales**, Yulia Egorova.
-:::
-:::
-
-## Research Outputs Beyond Papers
-
-::: {.publication-list}
-::: {.publication}
-### Ocean Downscaling Viewer
-
-Interactive Shiny tool for inspecting high-resolution derived ocean products, including baseline and future layers, depth zones, regional overlays, and summary statistics.
-
-::: {.tag-row}
-`R/Shiny` `climate downscaling` `decision support`
-:::
-
-[Open app](https://isaakbm-ocean-downscaling-viewer.share.connect.posit.cloud/)
-:::
-
-::: {.publication}
-### Megafauna Data Viewer
-
-Interactive Shiny tool for filtering, mapping, and reviewing marine megafauna occurrence records for the Save the Blue 5 project.
-
-::: {.tag-row}
-`R/Shiny` `marine megafauna` `biodiversity data`
-:::
-
-[Open app](https://isaakbm-megafauna-data-viewer.share.connect.posit.cloud/) | [Save the Blue 5](https://savethebluefive.net/)
-:::
-:::
+See [Projects & Tools](projects.qmd#research-software-and-data) for the two Shiny research prototypes, archived climate-velocity software and links to public outputs.
