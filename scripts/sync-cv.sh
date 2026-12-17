@@ -3,15 +3,25 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SITE_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
-SOURCE_CV="${CV_SOURCE:-/Users/ibrito/Developer/career-materials/cv/outputs/isaac_brito_morales_academic_cv.pdf}"
 TARGET_CV="$SITE_DIR/content/pdf/isaac_brito_morales_academic_cv.pdf"
-PYTHON_BIN="${PYTHON_BIN:-/Users/ibrito/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3}"
+CAREER_ROOT="${CV_CAREER_ROOT:-/Users/ibrito/Developer/career-materials}"
+VERIFIER="$CAREER_ROOT/cv/public_cv.py"
+BUNDLED_PYTHON="/Users/ibrito/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3"
 
-if [[ ! -f "$SOURCE_CV" ]]; then
-  echo "CV sync skipped: source PDF not found at $SOURCE_CV" >&2
-  exit 0
+if [[ -n "${CV_SOURCE+x}" ]]; then
+  echo "CV sync stopped: CV_SOURCE is retired. Set CV_CAREER_ROOT to the private checkout." >&2
+  exit 1
 fi
 
-mkdir -p "$(dirname "$TARGET_CV")"
-"$PYTHON_BIN" "$SCRIPT_DIR/redact-public-cv.py" "$SOURCE_CV" "$TARGET_CV"
-echo "Synced public CV from $SOURCE_CV to $TARGET_CV"
+if [[ ! -f "$VERIFIER" ]]; then
+  echo "CV sync stopped: public CV workflow not found at $VERIFIER" >&2
+  exit 1
+fi
+
+if [[ -x "$BUNDLED_PYTHON" ]]; then
+  PYTHON_BIN="${PYTHON_BIN:-$BUNDLED_PYTHON}"
+else
+  PYTHON_BIN="${PYTHON_BIN:-python3}"
+fi
+
+exec "$PYTHON_BIN" -B "$VERIFIER" sync "$TARGET_CV"
