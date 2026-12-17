@@ -24,4 +24,11 @@ else
   PYTHON_BIN="${PYTHON_BIN:-python3}"
 fi
 
-exec "$PYTHON_BIN" -B "$VERIFIER" sync "$TARGET_CV"
+# Stage the approved PDF so a failed phone check cannot replace the live copy.
+STAGED_CV="$(mktemp "${TARGET_CV}.pending.XXXXXX")"
+trap 'rm -f -- "$STAGED_CV"' EXIT
+
+"$PYTHON_BIN" -B "$VERIFIER" sync "$STAGED_CV"
+"$PYTHON_BIN" -B "$SCRIPT_DIR/check-cv-phones.py" "$STAGED_CV"
+chmod 0644 "$STAGED_CV"
+mv -f -- "$STAGED_CV" "$TARGET_CV"

@@ -30,6 +30,9 @@ Run `quarto render` here once the public copy is approved. The pre-render hook
 synchronises it into `content/pdf/` and Quarto places it in `docs/content/pdf/`.
 Use `bash scripts/sync-cv.sh` for synchronisation alone. A missing, stale, changed,
 or unapproved build stops the hook before it replaces the website PDF.
+Before publishing the synchronised file to the website checkout, the hook checks
+searchable PDF text, links, annotations and metadata for direct phone contacts.
+A match or an unreadable PDF leaves the last approved website copy in place.
 Set `CV_CAREER_ROOT` for a different private checkout or `PYTHON_BIN` for a
 different Python environment with `pypdf`. The hook uses the bundled Codex Python
 when available and otherwise uses `python3`.
