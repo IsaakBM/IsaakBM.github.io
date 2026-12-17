@@ -2,7 +2,6 @@
 title: "A static boundary is not a climate strategy"
 description: "What would it look like to design marine conservation for an ocean that keeps changing?"
 date: "2026-12-08"
-author: Isaac Brito-Morales
 categories: [research, marine conservation, climate change]
 image: whale-and-krill-fishing-vessel.jpg
 image-alt: "A whale surfaces near a krill fishing vessel."
@@ -77,12 +76,12 @@ By then, some of the decisions that would help us respond are already behind us.
 
 ```{=html}
 <figure style="width: 100%; max-width: 360px; margin: 1.5rem auto;">
-  <video id="article-reel" controls playsinline muted preload="none" poster="reel-poster.jpg" aria-label="Isaac Brito-Morales on designing marine conservation for a changing ocean" style="display: block; width: 100%; aspect-ratio: 9 / 16;">
+  <video id="article-reel" controls playsinline muted preload="none" poster="reel-poster.jpg" aria-label="Dr Isaac Brito-Morales on designing marine conservation for a changing ocean" style="display: block; width: 100%; aspect-ratio: 9 / 16;">
     <source src="reel-mobile.mp4" media="(max-width: 767px)" type="video/mp4">
     <source src="instagram-reel-en-centred.mp4" type="video/mp4">
     <a href="instagram-reel-en-centred.mp4">Download the video</a>
   </video>
-  <figcaption>Isaac Brito-Morales on designing marine conservation for a changing ocean.</figcaption>
+  <figcaption>Dr Isaac Brito-Morales on designing marine conservation for a changing ocean.</figcaption>
 </figure>
 <script>
 (() => {

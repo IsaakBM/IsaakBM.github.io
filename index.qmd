@@ -1,7 +1,7 @@
 ---
-title: ""
+title: "Dr Isaac Brito-Morales"
 pagetitle: "Dr Isaac Brito-Morales"
-description: "Marine climate-change ecologist and conservation scientist working on biodiversity redistribution, climate velocity, spatial modelling, and policy-relevant marine conservation."
+description: "Dr Isaac Brito-Morales is a marine scientist studying ecological redistribution, a changing three-dimensional ocean, and climate-smart marine conservation."
 page-layout: full
 toc: false
 format:
@@ -9,272 +9,244 @@ format:
     include-in-header:
       text: |
         <link rel="canonical" href="https://isaakbm.github.io/">
-        <style>
-        header#title-block-header {
-          display: none !important;
-          height: 0 !important;
-          margin: 0 !important;
-          padding: 0 !important;
-        }
-        </style>
 ---
 
-<style>
-.paper-ticker { position: fixed; z-index: 1000; inset: var(--paper-nav-bottom, 60px) 0 auto; background: #eaf5f5; border-bottom: 2px solid #087582; color: #183b3e; }
-.paper-ticker a { display: flex; align-items: center; gap: .75rem; padding: .8rem 1rem; font-size: 1.08rem; color: #075861; }
-.paper-ticker-window { flex: 1; min-width: 0; overflow: hidden; }
-.paper-ticker-track { display: flex; width: max-content; animation: paper-scroll 24s linear infinite; }
-.paper-ticker-track > span { white-space: nowrap; padding-inline-end: 3rem; }
-.paper-ticker-track strong { display: inline-flex; align-items: center; gap: .25em; }
-.paper-ticker:hover .paper-ticker-track, .paper-ticker:focus-within .paper-ticker-track,
-.paper-ticker:has(input:checked) .paper-ticker-track { animation-play-state: paused; }
-.paper-ticker label { display: flex; align-items: center; gap: .3rem; margin: 0 .75rem; font-size: .8rem; }
-.paper-ticker { display: flex; align-items: center; }
-.paper-ticker a { flex: 1; min-width: 0; }
-.paper-ticker + .hero { margin-top: 4rem; }
-@keyframes paper-scroll { to { transform: translateX(-50%); } }
-.paper-ticker-track strong > span { display: inline-block; animation: paper-siren 1.8s ease-in-out infinite; }
-.paper-ticker-track strong > span:last-child { animation-delay: .2s; }
-.paper-ticker:hover .paper-ticker-track strong > span,
-.paper-ticker:focus-within .paper-ticker-track strong > span,
-.paper-ticker:has(input:checked) .paper-ticker-track strong > span { animation-play-state: paused; }
-@keyframes paper-siren {
-  0%, 100% { transform: perspective(2em) rotateY(0); filter: brightness(1); }
-  25% { transform: perspective(2em) rotateY(40deg); filter: brightness(1.2) drop-shadow(0 0 .2em #d52835); }
-  75% { transform: perspective(2em) rotateY(-40deg); filter: brightness(1.2) drop-shadow(0 0 .2em #d52835); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .paper-ticker-track strong > span { animation: none; }
-  .paper-ticker-track { animation: none; width: auto; }
-  .paper-ticker-track > span { white-space: normal; padding: 0; }
-  .paper-ticker-track [aria-hidden], .paper-ticker label { display: none; }
-}
-</style>
-<aside class="paper-ticker" aria-label="New paper announcement">
-  <a href="./posts/static-boundary-climate-strategy/index.html">
-    <span class="paper-ticker-window"><span class="paper-ticker-track">
-      <span><strong><span aria-hidden="true">&#128680;</span> New Paper Alert <span aria-hidden="true">&#128680;</span></strong> · How can marine conservation keep pace with a dynamic ocean? · <em>Conservation Letters</em></span>
-      <span aria-hidden="true"><strong><span aria-hidden="true">&#128680;</span> New Paper Alert <span aria-hidden="true">&#128680;</span></strong> · How can marine conservation keep pace with a dynamic ocean? · <em>Conservation Letters</em></span>
-    </span></span>
-    <strong>Read &amp; watch &rarr;</strong>
-  </a>
-  <label><input type="checkbox"> Pause</label>
-</aside>
-<script>
-(() => {
-  const header = document.getElementById("quarto-header");
-  const ticker = document.querySelector(".paper-ticker");
-  if (!header || !ticker) return;
-  const alignTicker = () => {
-    ticker.style.setProperty("--paper-nav-bottom", Math.max(0, header.getBoundingClientRect().bottom) + "px");
-  };
-  alignTicker();
-  new ResizeObserver(alignTicker).observe(header);
-  new MutationObserver(alignTicker).observe(header, { attributes: true, attributeFilter: ["class", "style"] });
-  header.addEventListener("transitionend", alignTicker);
-  window.addEventListener("scroll", alignTicker, { passive: true });
-})();
-</script>
-
-::: {.hero}
+:::: {.hero .academic-hero}
 ::: {.hero-copy}
-## Marine climate-change ecology, biodiversity redistribution, and conservation planning.
 
-# Dr Isaac Brito-Morales
+<h1>Dr Isaac <span class="hero-surname">Brito-Morales</span></h1>
 
-My research links climate velocity, species distribution modelling, and conservation planning to forecast marine biodiversity redistribution and design climate-smart ocean protection.
+[Quantitative ocean science, marine ecology and conservation]{.research-identity}
+
+::: {.hero-affiliations}
+Senior Associate Scientist, Conservation International\
+Research Associate, UC Santa Barbara
+:::
 
 ::: {.hero-actions}
-[Download CV](content/pdf/isaac_brito_morales_academic_cv.pdf){.btn .btn-primary}
-[Publications](publications.qmd){.btn .btn-outline}
-[Projects](projects.qmd){.btn .btn-outline}
+[Explore my research](research.qmd){.btn .btn-primary}
+[Download CV](content/pdf/isaac_brito_morales_academic_cv.pdf){.btn .btn-outline}
 :::
 
 ::: {.profile-links}
-[Google Scholar](https://scholar.google.com.au/citations?hl=en&view_op=list_works&gmla=AJsN-F5xl24DTIsGvaLU0eC3m1MDcho9MYiREe36Fg2N9Gi43a7GrLAl9R9cx9tlP3Ojy3Pbw3vQR5GjWGaxFt8PX-UPtBPkYpyCpTKp2huz5V-G2VpbMQ0&user=o0-V01oAAAAJ#d=gsc_md_cod&t=1777789187183&u=%2Fcitations%3Fview_op%3Dlist_colleagues%26hl%3Den%26json%3D%26user%3Do0-V01oAAAAJ%23t%3Dgsc_cod_lc) · [ORCID](https://orcid.org/0000-0003-0073-2431) · [GitHub](https://github.com/IsaakBM) · [LinkedIn](https://www.linkedin.com/in/isaakbm/)
+[Google Scholar](https://scholar.google.com/citations?user=o0-V01oAAAAJ) · [ORCID](https://orcid.org/0000-0003-0073-2431) · [GitHub](https://github.com/IsaakBM) · [LinkedIn](https://www.linkedin.com/in/isaakbm/)
 :::
+
 :::
 
 ::: {.hero-portrait}
 ![](content/images/isaac-brito-morales_v02.jpg){fig-alt="Portrait of Dr Isaac Brito-Morales"}
 :::
+::::
+
+```{=html}
+<div class="paper-announcement" role="complementary" aria-label="Latest publication">
+  <div class="milestone-shell">
+    <span class="announcement-label">New paper</span>
+    <a href="https://doi.org/10.1111/con4.70106">Evolving area-based conservation for a dynamic ocean</a>
+    <a class="announcement-explainer" href="posts/static-boundary-climate-strategy/index.html">Read the explainer <span aria-hidden="true">↗</span></a>
+  </div>
+</div>
+```
+
+:::::: {.milestone-band .programme-band}
+::::: {.milestone-shell}
+
+## Understanding and anticipating change in the ocean {#research-program}
+
+:::: {.programme-grid}
+::: {.programme-card}
+[Established research]{.pillar-status}
+
+### [Forecasting ecological redistribution](research.qmd#forecasting-ecological-redistribution)
+
+Where, when and why marine species respond to environmental change.
+
 :::
 
-::: {.content-band .program-band}
-## Research Program
+::: {.programme-card}
+[Established research]{.pillar-status}
 
-Marine species are already shifting as the ocean changes. My work focuses on understanding those shifts and translating them into something useful for conservation, from climate metrics and 3D species distribution models to tools that can support marine planning, protected areas, and policy.
+### [Climate change in a dynamic ocean](research.qmd#climate-change-in-a-dynamic-ocean)
 
-::: {.snapshot-grid .proof-cards}
-::: {.snapshot-item}
-**10+ papers**
+How oceanographic variability amplifies or buffers climate impacts on biodiversity.
 
-published or in press
 :::
 
-::: {.snapshot-item}
-**Flagship journals**
+::: {#future-research-directions .programme-card .emerging-card}
+[Emerging research]{.pillar-status .pillar-emerging}
 
-*Nature Climate Change*, *TREE*, *Nature*
+### [Predictive and dynamic ocean conservation](research.qmd#predictive-and-dynamic-ocean-conservation)
+
+When ecological forecasts can improve the timing and reliability of conservation decisions.
+
 :::
 
-::: {.snapshot-item}
-**Applied leadership**
+::: {.programme-card .emerging-card}
+[Emerging research]{.pillar-status .pillar-emerging}
 
-analysis, senior-author, and writing roles
+### [Monitoring and evaluating conservation effectiveness](research.qmd#monitoring-and-evaluating-conservation-effectiveness)
+
+How Earth observation, biological data and AI could help test whether conservation measures achieve their objectives.
+
+:::
+::::
+
+::: {.research-tags .programme-tags}
+[Climate velocity](research.qmd#forecasting-ecological-redistribution){.topic-link}
+[Climate refugia](research.qmd#forecasting-ecological-redistribution){.topic-link}
+[Ocean fronts](research.qmd#climate-change-in-a-dynamic-ocean){.topic-link}
+[Conservation planning](research.qmd#predictive-and-dynamic-ocean-conservation){.topic-link}
 :::
 
-::: {.snapshot-item}
-**Funded projects**
+:::::
+::::::
 
-IKI Save the Blue Five and Belmont Forum Ocean Front Change
+:::: {.milestone-band .milestone-tint .home-about}
+::: {.milestone-shell .readable-copy}
+
+## About me
+
+I am a marine scientist working at the intersection of quantitative ocean science, ecology and conservation. I use Earth system models, oceanographic observations, satellite data and biological records to study where marine species can persist, where they may move, and what determines their responses to a changing three-dimensional ocean. My work has focused on climate velocity, climate refugia, species redistribution and the role of dynamic ocean processes in shaping biodiversity.
+
+I am building on this work to test when ecological forecasts can inform conservation decisions and how we can tell whether those decisions are achieving their objectives. This includes testing what machine learning, AI and Earth observation can contribute. I am based at Conservation International's Moore Center for Science and affiliated with the Marine Science Institute at UC Santa Barbara, where I work with researchers, governments and conservation organisations on applied conservation questions.
+
 :::
-:::
+::::
 
-::: {.research-tags .compact-tags}
-`marine climate-change ecology` `biodiversity redistribution` `species distribution modelling` `conservation planning` `climate adaptation` `reproducible R`
-:::
-:::
+:::::: {.milestone-band}
+::::: {.milestone-shell}
 
-::: {.content-band .subtle}
-## Selected Publications
+## Selected publications
 
-New in *Conservation Letters*: [Evolving Area-Based Conservation for a Dynamic Ocean](https://doi.org/10.1111/con4.70106), published online December 8, 2026. The paper explores how adaptive spatial design and flexible governance can help marine conservation keep pace with a changing ocean.
-
-::: {.publication-list .selected-publications}
+:::: {.publication-list .milestone-publications}
 ::: {.publication}
-::: {.pub-meta}
-**First author** · *Nature Climate Change* · 2022
-:::
 
-### Towards climate-smart, three-dimensional protected areas for biodiversity conservation in the high seas.
+[*Conservation Letters* · 2026]{.pub-meta}
 
-**Brito-Morales I**, Schoeman DS, Everett J, Klein CJ, Dunn D, Garcia Molinos J, Burrows MT, Buenafe KCV, Dominguez RM, Possingham HP, Richardson AJ. *Nature Climate Change* 12, 402-407.
+### Evolving area-based conservation for a dynamic ocean
+
+Examines how adaptive spatial design and flexible governance can help area-based conservation respond to changing ocean conditions and human activities.
 
 ::: {.tag-row}
-`climate adaptation` `conservation planning` `high seas` `spatial ecology`
+`dynamic conservation` `ocean governance`
 :::
 
-**Why it matters:** Advances climate-smart, depth-aware protected-area design for biodiversity conservation beyond national jurisdictions.
-
-[DOI](https://doi.org/10.1038/s41558-022-01323-7)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**First author** · *Nature Climate Change* · 2020
-:::
-
-### Climate velocity reveals increasing exposure of deep-ocean biodiversity to future warming.
-
-**Brito-Morales I**, Schoeman DS, Garcia Molinos J, Burrows MT, Klein CJ, Arafeh-Dalmau N, Kaschner K, Garilao C, Kesner-Reyes K, Richardson AJ. *Nature Climate Change* 10, 576-581.
-
-::: {.tag-row}
-`climate velocity` `marine biodiversity` `deep ocean` `global change ecology`
-:::
-
-**Why it matters:** Shows that deep-ocean biodiversity faces increasing climate exposure, extending climate-risk assessment beyond surface ecosystems.
-
-[DOI](https://doi.org/10.1038/s41558-020-0773-5)
+[Read the paper](https://doi.org/10.1111/con4.70106)
 :::
 
 ::: {.publication}
-::: {.pub-meta}
-**First author** · *Trends in Ecology & Evolution* · 2018
-:::
 
-### Climate velocity can inform conservation in a warming world.
+[*Trends in Ecology & Evolution* · 2026]{.pub-meta}
 
-**Brito-Morales I**, Garcia Molinos J, Schoeman DS, Burrows MT, Poloczanska ES, Brown CJ, Ferrier S, Harwood TD, Klein CJ, McDonald-Madden E, Moore PJ, Pandolfi JM, Watson JEM, Wenger AS, Richardson AJ. *Trends in Ecology & Evolution* 33, 441-457.
+### Identifying marine climate refugia to advance climate-smart conservation
+
+Examines the processes that create marine refugia and how they can inform climate adaptation and protected-area planning.
 
 ::: {.tag-row}
-`climate velocity` `conservation science` `climate adaptation` `spatial ecology`
+`climate refugia` `protected areas`
 :::
 
-**Why it matters:** A widely used synthesis linking climate velocity metrics to conservation decisions under climate change.
-
-[DOI](https://doi.org/10.1016/j.tree.2018.03.009)
+[Read the paper](https://doi.org/10.1016/j.tree.2026.04.007) · [Analysis code](https://github.com/IsaakBM/tree_climate_refugia)
 :::
 
+::: {.publication}
+
+[*Nature Climate Change* · 2022]{.pub-meta}
+
+### Towards climate-smart, three-dimensional protected areas for biodiversity conservation in the high seas
+
+Shows how accounting for depth and future climate can inform protected-area design beyond national jurisdictions.
+
+::: {.tag-row}
+`high seas` `spatial planning`
 :::
 
-[Browse publications](publications.qmd){.text-link}
+[Read the paper](https://doi.org/10.1038/s41558-022-01323-7)
 :::
 
-::: {.content-band}
-## Research Tools & Projects
+::: {.publication}
 
-Applied outputs include Shiny viewers, climate-data pipelines, and reusable teaching/workshop material that make ocean-climate and biodiversity data easier to inspect, model, and use in conservation decisions.
+[*Nature Climate Change* · 2020]{.pub-meta}
 
-::: {.project-grid .compact-projects}
+### Climate velocity reveals increasing exposure of deep-ocean biodiversity to future warming
+
+Extends climate-exposure assessment below the surface by comparing the pace at which temperature conditions shift across ocean depths.
+
+::: {.tag-row}
+`climate velocity` `deep ocean`
+:::
+
+[Read the paper](https://doi.org/10.1038/s41558-020-0773-5) · [Archived software](https://doi.org/10.5281/zenodo.3596584)
+:::
+::::
+
+[All publications](publications.qmd){.text-link}
+
+:::::
+::::::
+
+:::::: {.milestone-band .milestone-tint}
+::::: {.milestone-shell}
+
+## Research projects and tools {#research-tools-projects}
+
+:::: {.project-grid .milestone-projects}
 ::: {.project-card}
-## Ocean Downscaling Viewer
 
-High-resolution derived ocean products for mapping, inspection, and summary statistics across baseline and future layers.
+### Save the Blue Five
 
-[Open app](https://isaakbm-ocean-downscaling-viewer.share.connect.posit.cloud/) · [Related post](posts/ocean-climate-downscaling-pipeline/)
+I co-lead the research component on climate vulnerability, ocean projections and species modelling for highly migratory marine species in the Eastern Tropical Pacific.
+
+[Project site](https://savethebluefive.net/)
 :::
 
 ::: {.project-card}
-## Megafauna Data Viewer
 
-Marine megafauna occurrence records for filtering, mapping, and data-ready review in the Southeast Pacific.
+### Ocean Front Change
 
-[Open app](https://isaakbm-megafauna-data-viewer.share.connect.posit.cloud/) · [Save the Blue 5](https://savethebluefive.net/)
+I contributed to this collaborative project on how dynamic ocean fronts shape marine biodiversity, megafauna habitat and conservation priorities.
+
+[Project and related work](projects.qmd#ocean-fronts-and-biodiversity)
 :::
 
 ::: {.project-card}
-## Ocean Fronts and Biodiversity
 
-Research on how dynamic oceanographic fronts structure marine biodiversity, migratory megafauna habitat, and conservation priorities.
+### Ocean Downscaling Viewer
 
-[Project link](https://www.conservation.org/projects/oceanfrontchange)
-:::
-:::
+[R Shiny research prototype]{.tool-status}
 
-[View all projects and teaching materials](projects.qmd){.text-link}
-:::
+Explore high-resolution ocean climate projections by variable, depth, scenario and time period.
 
-::: {.content-band .subtle}
-## Teaching & Supervision
-
-::: {.compact-info-grid}
-::: {.info-panel}
-### Teaching Areas
-
-Quantitative ecology, climate-change biology, spatial modelling, marine conservation, biodiversity data science, statistics, and reproducible R workflows.
+[Open the viewer](https://isaakbm-ocean-downscaling-viewer.share.connect.posit.cloud/) · [How the pipeline works](posts/ocean-climate-downscaling-pipeline/index.qmd)
 :::
 
-::: {.info-panel}
-### Instruction & Workshops
+::: {.project-card}
 
-UCSB ESM240 Climate Change Biology; UQ data-analysis and biostatistics courses; workshops on ocean models, marine megafauna, CMIP data, Git/GitHub, and conservation workflows.
+### Megafauna Data Viewer
+
+[R Shiny research prototype]{.tool-status}
+
+Filter and map marine megafauna occurrence records in the Eastern Tropical Pacific.
+
+[Open the viewer](https://isaakbm-megafauna-data-viewer.share.connect.posit.cloud/)
 :::
+::::
+
+[All projects and tools](projects.qmd){.text-link} · [Workshops and teaching materials](projects.qmd#workshops-and-teaching-materials){#teaching-supervision}
+
+:::::
+::::::
+
+:::: {.milestone-band}
+::: {.milestone-shell .readable-copy}
+
+## Recent research updates
+
+- [A static boundary is not a climate strategy](posts/static-boundary-climate-strategy/index.qmd) · December 2026. An explainer and short video on designing marine conservation for a changing ocean.
+- [How I Built an Ocean Climate Downscaling Pipeline](posts/ocean-climate-downscaling-pipeline/index.qmd) · May 2026. A walkthrough of turning coarse climate projections into depth-resolved layers for ecological analysis.
+
+[All posts](posts.qmd){.text-link}
+
 :::
-
-[Explore teaching materials](projects.qmd#workshops-and-teaching-materials){.text-link}
-:::
-
-::: {.content-band}
-## Future Research Directions
-
-::: {.compact-info-grid .three-up}
-::: {.info-panel}
-### Forecasting Redistribution
-
-Integrate climate velocity, 3D ocean conditions, species traits, and uncertainty-aware biodiversity models.
-:::
-
-::: {.info-panel}
-### Linking Models to Planning
-
-Connect biodiversity models to protected-area design, dynamic management, and marine spatial planning across depth, time, and jurisdiction.
-:::
-
-::: {.info-panel}
-### Building Adaptation Tools
-
-Translate ocean-climate data into decision-support products for governance, protected-area design, and conservation practice.
-:::
-:::
-:::
+::::

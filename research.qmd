@@ -1,0 +1,194 @@
+---
+title: "Research"
+description: "Four connected research areas in marine climate change ecology, quantitative ocean science, predictive conservation, and conservation effectiveness."
+page-layout: full
+toc: false
+---
+
+:::: {.milestone-band .research-lead}
+::: {.milestone-shell .readable-copy}
+
+My research focuses on understanding how climate change and oceanographic processes shape marine biodiversity, improving our ability to anticipate ecological change, and developing conservation approaches that can respond to a dynamic ocean.
+
+<nav class="research-jump" aria-label="Research pillars">
+  <ul class="milestone-shell">
+    <li><a href="#forecasting-ecological-redistribution">Ecological redistribution</a></li>
+    <li><a href="#climate-change-in-a-dynamic-ocean">A dynamic ocean</a></li>
+    <li><a href="#predictive-and-dynamic-ocean-conservation">Predictive conservation</a></li>
+    <li><a href="#monitoring-and-evaluating-conservation-effectiveness">Conservation effectiveness</a></li>
+  </ul>
+</nav>
+
+These questions are increasingly interconnected. Understanding where species may move is important, but we also need to understand what determines their responses, when those responses become relevant for conservation, and whether existing conservation strategies remain effective as environmental conditions and human activities change.
+
+My research programme is organised around four connected areas. It builds on established work in climate change ecology and quantitative ocean science and develops new directions in predictive conservation and conservation effectiveness.
+
+:::
+::::
+
+:::::: {.milestone-band .research-pillar}
+::::: {.milestone-shell}
+
+[Established research]{.pillar-status}
+
+## Forecasting ecological redistribution {#forecasting-ecological-redistribution}
+
+[Where, when and why do marine species respond to environmental change?]{.pillar-question}
+
+:::: {.pillar-layout}
+::: {.pillar-copy}
+
+Climate change does not occur uniformly across the ocean, either geographically or through depth. Marine species vary in how they respond to changing conditions. Some track shifts in temperature, some move vertically or persist in place, and others respond only after thresholds are crossed.
+
+My research has developed three-dimensional approaches to climate velocity, explored the persistence of climate refugia and investigated how future environmental conditions may reshape marine species distributions.
+
+The next challenge is to move from estimating climate exposure to forecasting ecological responses. I will combine Earth system projections, oceanographic observations, species distribution models and biological datasets to investigate when species track changing conditions and what explains differences among species and regions. I will test forecasts against independent observations and observations withheld by region or time to establish where predictions are reliable.
+
+### Related work
+
+- [Deep-ocean climate velocity and exposure to future warming](https://doi.org/10.1038/s41558-020-0773-5) · *Nature Climate Change*, 2020
+- [Identifying marine climate refugia](https://doi.org/10.1016/j.tree.2026.04.007) · *Trends in Ecology & Evolution*, 2026
+- [Archived climate-velocity software](https://doi.org/10.5281/zenodo.3596584) · [Ocean Downscaling Viewer](https://isaakbm-ocean-downscaling-viewer.share.connect.posit.cloud/) · [Save the Blue Five](https://savethebluefive.net/)
+
+:::
+
+::: {.research-figure}
+![Climate velocity measures how fast and in which direction ocean temperatures shift. The figure compares four depth layers in 1955–2005 and under three emissions scenarios for 2050–2100. Brito-Morales et al. (2020), Figure 1 from the accepted manuscript.](content/images/climate-velocity-by-depth.png){fig-alt="Sixteen global maps show the speed of temperature shifts across surface, mesopelagic, bathypelagic and abyssopelagic waters. Adjacent plots summarise speed by latitude and direction for the historical period."}
+
+::: {.figure-links}
+- [Full-size climate velocity figure](content/images/climate-velocity-by-depth.png)
+- [Author manuscript (PDF)](https://pureadmin.uhi.ac.uk/ws/portalfiles/portal/8269544/Brito_Morales_etal.2020.MainText.pdf)
+- [Source / reuse information](https://pure.uhi.ac.uk/en/publications/climate-velocity-reveals-increasing-exposure-of-deep-ocean-biodiv/)
+:::
+:::
+::::
+
+:::::
+::::::
+
+:::::: {.milestone-band .research-pillar .milestone-tint}
+::::: {.milestone-shell}
+
+[Established research]{.pillar-status}
+
+## Climate change in a dynamic ocean {#climate-change-in-a-dynamic-ocean}
+
+[How does oceanographic variability amplify or buffer climate impacts on biodiversity?]{.pillar-question}
+
+:::: {.pillar-layout}
+::: {.pillar-copy}
+
+Marine organisms encounter fronts, eddies, upwelling systems, marine heatwaves and other oceanographic processes that vary across space, depth and time. Long-term means capture only some of the conditions that species experience.
+
+My research investigates how these dynamic features shape marine biodiversity, particularly the distributions of highly migratory species, and how their ecological importance may change under future climate conditions.
+
+A central question is how much ecological information is lost when environmental change is represented by long-term averages. I will integrate climate projections, high-resolution oceanographic data, satellite observations and biological information across scales. Comparing predictions based on long-term means with predictions that represent dynamic features and vertical gradients will help establish which ocean processes improve forecasts of observed habitat use.
+
+### Related work
+
+- [Ocean Front Change](projects.qmd#ocean-fronts-and-biodiversity) · Collaborative research on fronts, biodiversity and human pressures
+- [Marine megafauna and ocean fronts](https://doi.org/10.1101/2025.06.17.660201) · 2025 preprint
+- [Ocean fronts map](content/images/mozambique-channel-ocean-fronts.jpg) · Overlap of thermal and dynamical fronts in the southwestern Indian Ocean, 2003–2021 ([preprint Figure 3](https://www.biorxiv.org/content/10.1101/2025.06.17.660201v1.full#F3), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+- [Ocean climate downscaling workflow](posts/ocean-climate-downscaling-pipeline/index.qmd) · [Megafauna Data Viewer](https://isaakbm-megafauna-data-viewer.share.connect.posit.cloud/)
+
+:::
+
+::: {.research-figure}
+```{=html}
+<figure>
+  <video controls playsinline preload="none" width="768" height="432"
+         poster="content/images/perpetual-ocean-2-poster.jpg"
+         aria-label="Perpetual Ocean 2, silent animation excerpt"
+         aria-describedby="perpetual-ocean-caption">
+    <source src="content/media/perpetual-ocean-2-preview.mp4" type="video/mp4">
+    <img src="content/images/perpetual-ocean-2-poster.jpg"
+         alt="Temperature-coloured particle trails show currents and eddies around southern Africa.">
+  </video>
+  <figcaption id="perpetual-ocean-caption"><em>Perpetual Ocean 2: Western Boundary Currents</em> (15-second silent excerpt). Modelled currents and eddies trace the flow around southern Africa. Blue trails indicate cooler water and yellow trails indicate warmer water. Credit: NASA’s Scientific Visualization Studio.</figcaption>
+</figure>
+```
+
+::: {.figure-links}
+- [Static frame](content/images/perpetual-ocean-2-poster.jpg)
+- [Full animation, colour scale and credits at NASA](https://science.nasa.gov/svs/perpetual-ocean-2-western-boundary-currents/)
+:::
+:::
+::::
+
+:::::
+::::::
+
+:::::: {.milestone-band .research-pillar}
+::::: {.milestone-shell}
+
+[Emerging research]{.pillar-status .pillar-emerging}
+
+## Predictive and dynamic ocean conservation {#predictive-and-dynamic-ocean-conservation}
+
+[When and under what conditions can ecological forecasts improve conservation decisions?]{.pillar-question}
+
+:::: {.pillar-layout}
+::: {.pillar-copy}
+
+Conservation strategies cannot rely indefinitely on historical species distributions in an ocean where environmental conditions, biodiversity and human activities are changing.
+
+My research on climate-smart and dynamic ocean conservation has highlighted the need for management flexibility alongside predictable decision rules. The next scientific challenge is to establish when ecological forecasts provide sufficient evidence to justify management responses.
+
+I will investigate how machine learning, artificial intelligence, ocean forecasts and biological observations could improve the timing and reliability of conservation decisions. I will compare fixed, seasonal and forecast-based measures in terms of forecast skill, decision thresholds, false alerts, ecological coverage, operational costs and predictability for ocean users.
+
+The aim is to establish when and where greater flexibility improves conservation outcomes and when simpler approaches are sufficient.
+
+### Scientific foundations
+
+- [Three-dimensional protected areas in the high seas](https://doi.org/10.1038/s41558-022-01323-7) · *Nature Climate Change*, 2022
+- [Evolving area-based conservation for a dynamic ocean](https://doi.org/10.1111/con4.70106) · *Conservation Letters*, 2026
+- [A static boundary is not a climate strategy](posts/static-boundary-climate-strategy/index.qmd) · Explainer and video
+
+:::
+
+::: {.research-figure}
+![Seasonal movements and climate-driven range shifts change how species overlap with fixed protection. Figure 3, Brito-Morales et al. (2026), *Conservation Letters*.](content/images/dynamic-ocean-protection.png){fig-alt="Two conceptual panels contrast seasonal species movement and adjustable fisheries closures with the loss of overlap between fixed protected areas and species ranges shifting over time."}
+
+[Full-size dynamic conservation figure](content/images/dynamic-ocean-protection.png) · [Source paper](https://doi.org/10.1111/con4.70106) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+:::
+::::
+
+:::::
+::::::
+
+:::::: {.milestone-band .research-pillar .milestone-tint}
+::::: {.milestone-shell}
+
+[Emerging research]{.pillar-status .pillar-emerging}
+
+## Monitoring and evaluating conservation effectiveness {#monitoring-and-evaluating-conservation-effectiveness}
+
+[Are marine conservation measures achieving their intended ecological objectives?]{.pillar-question}
+
+:::: {.pillar-layout}
+::: {.pillar-copy}
+
+The designation of a marine protected area does not establish that its ecological objectives are being achieved. Changing habitat conditions, human pressures and gaps in biological monitoring can undermine protection while boundaries remain in place.
+
+Advances in Earth observation, artificial intelligence and biological monitoring provide opportunities to detect emerging pressures and ecological changes within and around protected areas. I will investigate how observations of habitat and human activity can inform what to monitor, and test whether the resulting indicators correspond to independent observations of biodiversity.
+
+I will keep pressure indicators separate from ecological outcomes. To evaluate possible management effects, I will compare historical baselines and suitable comparison areas, accounting for observational bias, uncertainty and changes in climate and human activity. Where biological observations are sparse, the evidence may be sufficient to prioritise monitoring while leaving effectiveness unresolved.
+
+I will test whether these approaches improve conservation assessments relative to existing methods and identify where credible attribution is possible.
+
+### Related foundations
+
+- [A metric-based framework for climate-smart conservation planning](https://doi.org/10.1002/eap.2852) · *Ecological Applications*, 2023
+- [Current approaches and future opportunities for climate-smart protected areas](https://doi.org/10.1038/s44358-025-00041-0) · *Nature Reviews Biodiversity*, 2025
+
+:::
+
+::: {.research-figure}
+![Projected changes in how well existing protected areas represent marine species by 2050 under SSP5-8.5. Projected coverage can help prioritise monitoring. Evaluating effectiveness requires observed outcomes and suitable comparisons. Figure 2, Brito-Morales et al. (2026), *Conservation Letters*.](content/images/projected-mpa-coverage.jpg){fig-alt="A map of projected rarity hotspot change in the eastern tropical Pacific and Caribbean alongside a bar chart of projected changes in species representation within existing marine protected areas."}
+
+[Full-size projected coverage figure](content/images/projected-mpa-coverage.jpg) · [Source paper](https://doi.org/10.1111/con4.70106) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+:::
+::::
+
+:::::
+::::::
