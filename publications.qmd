@@ -99,78 +99,6 @@ Sanz-Martín M, Olguín-Jacobson C, Bolin JA, Quiles-Pons C, **Brito-Morales I**
 :::
 :::
 
-## In Review
-
-Manuscripts are available upon request unless a preprint is linked.
-
-::: {.publication-list}
-::: {.publication}
-::: {.pub-meta}
-**Co-author** · writing and workflow support
-:::
-
-### Multifaceted thermal exposure reveals climate refugia shortfalls in the Mediterranean marine protected areas.
-
-Ian Omedes Bassat, Manuel Hidalgo, Carla Quiles-Pons, Jorge Garcia Molinos, **Isaac Brito-Morales**, Nur Arafeh-Dalmau, Javier Soto-Navarro, Marina Sanz-Martin. In review.
-
-::: {.tag-row}
-`climate refugia` `thermal exposure` `marine protected areas`
-:::
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**Senior author** · analysis, figures, and code lead
-:::
-
-### Ocean fronts concentrate fishing pressure on threatened megafauna.
-
-Lee Hannah, Sarayu Ramnath, Kylie L. Scales, Vincent Rossi, Ana Sequeira, Tammy E. Davies, Elliott Hazen, Daniel Dunn, Peter I. Miller, Sophie Laran, Valeria Falabella, Lenaya-Aiden Gonzales, **Isaac Brito-Morales**. In review. Prepared for submission to *Proceedings of the National Academy of Sciences (PNAS)*.
-
-::: {.tag-row}
-`ocean fronts` `marine megafauna` `fishing pressure` `conservation policy`
-:::
-
-[Code](https://github.com/IsaakBM/fronts-threatened-megafauna)
-:::
-
-::: {.publication}
-::: {.pub-meta}
-**First author** · Preprint available
-:::
-
-### Megafauna show pervasive yet distinct affinity to ocean fronts: the urgent need for adaptive conservation in a warming world.
-
-**Isaac Brito-Morales**, Boris Dewitte, Floriane Sudre, Christoph A. Rohner, Elliott L. Hazen, Kylie L. Scales, Matthieu Le Corre, Audrey Jaeger, Sophie Laran, Olivier Bousquet, Ana M. M. Sequeira, Tammy E. Davies, Daniel C. Dunn, Ronel Nel, Lee Hannah, Vincent Rossi. *Commun. Biol.* In review.
-
-::: {.tag-row}
-`ocean fronts` `marine biodiversity` `SDM` `adaptive conservation`
-:::
-
-[Preprint DOI](https://doi.org/10.1101/2025.06.17.660201)
-:::
-:::
-
-## Manuscripts in Preparation
-
-::: {.publication-list}
-::: {.publication}
-::: {.pub-meta}
-**Sole author**
-:::
-
-### What happens to ocean conservation on 1 January 2031?
-
-**Isaac Brito-Morales**.
-:::
-
-::: {.publication}
-### A global high-resolution three-dimensional ocean climate dataset for biodiversity and ecosystem modelling
-
-**Isaac Brito-Morales**, Yulia Egorova.
-:::
-:::
-
 ## Published Papers
 
 ::: {.publication-list}
@@ -374,6 +302,78 @@ Ana M Queiros, Lisa Levin, Juliano Palacios-Abrantes, Matt Frost, Susanna Lidstr
 IUCN WCPA High Seas Specialist Group. Gland, Switzerland. 9 pp.
 
 Written by Guillermo Ortuño Crespo, Kristine Buenafe, **Isaac Brito-Morales**, Tammy Davies, Susie Grant, Patrick N. Halpin, Barbara Lausche, Laur Aaron, Anna Metaxas, Spike Millington, Gabriel Oppler, Shane Orchard, Anthony J. Richardson, Fabrice Stephenson, and Emily Stokes.
+:::
+:::
+
+## In Review
+
+Manuscripts are available upon request unless a preprint is linked.
+
+::: {.publication-list}
+::: {.publication}
+::: {.pub-meta}
+**Co-author** · writing and workflow support
+:::
+
+### Multifaceted thermal exposure reveals climate refugia shortfalls in the Mediterranean marine protected areas.
+
+Ian Omedes Bassat, Manuel Hidalgo, Carla Quiles-Pons, Jorge Garcia Molinos, **Isaac Brito-Morales**, Nur Arafeh-Dalmau, Javier Soto-Navarro, Marina Sanz-Martin. In review.
+
+::: {.tag-row}
+`climate refugia` `thermal exposure` `marine protected areas`
+:::
+:::
+
+::: {.publication}
+::: {.pub-meta}
+**Senior author** · analysis, figures, and code lead
+:::
+
+### Ocean fronts concentrate fishing pressure on threatened megafauna.
+
+Lee Hannah, Sarayu Ramnath, Kylie L. Scales, Vincent Rossi, Ana Sequeira, Tammy E. Davies, Elliott Hazen, Daniel Dunn, Peter I. Miller, Sophie Laran, Valeria Falabella, Lenaya-Aiden Gonzales, **Isaac Brito-Morales**. In review. Prepared for submission to *Proceedings of the National Academy of Sciences (PNAS)*.
+
+::: {.tag-row}
+`ocean fronts` `marine megafauna` `fishing pressure` `conservation policy`
+:::
+
+[Code](https://github.com/IsaakBM/fronts-threatened-megafauna)
+:::
+
+::: {.publication}
+::: {.pub-meta}
+**First author** · Preprint available
+:::
+
+### Megafauna show pervasive yet distinct affinity to ocean fronts: the urgent need for adaptive conservation in a warming world.
+
+**Isaac Brito-Morales**, Boris Dewitte, Floriane Sudre, Christoph A. Rohner, Elliott L. Hazen, Kylie L. Scales, Matthieu Le Corre, Audrey Jaeger, Sophie Laran, Olivier Bousquet, Ana M. M. Sequeira, Tammy E. Davies, Daniel C. Dunn, Ronel Nel, Lee Hannah, Vincent Rossi. *Commun. Biol.* In review.
+
+::: {.tag-row}
+`ocean fronts` `marine biodiversity` `SDM` `adaptive conservation`
+:::
+
+[Preprint DOI](https://doi.org/10.1101/2025.06.17.660201)
+:::
+:::
+
+## Manuscripts in Preparation
+
+::: {.publication-list}
+::: {.publication}
+::: {.pub-meta}
+**Sole author**
+:::
+
+### What happens to ocean conservation on 1 January 2031?
+
+**Isaac Brito-Morales**.
+:::
+
+::: {.publication}
+### A global high-resolution three-dimensional ocean climate dataset for biodiversity and ecosystem modelling
+
+**Isaac Brito-Morales**, Yulia Egorova.
 :::
 :::
 
