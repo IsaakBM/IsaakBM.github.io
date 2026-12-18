@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-736994a640a6d5107288bc97d33913c9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-fd60ae28405e6beabbd6552a173e05d2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -230,8 +230,8 @@ ul.task-list li input[type="checkbox"] {
 <div class="figure-links">
 <ul>
 <li><a href="content/images/climate-velocity-by-depth.png">Full-size climate velocity figure</a></li>
-<li><a href="https://pureadmin.uhi.ac.uk/ws/portalfiles/portal/8269544/Brito_Morales_etal.2020.MainText.pdf">Author manuscript (PDF)</a></li>
-<li><a href="https://pure.uhi.ac.uk/en/publications/climate-velocity-reveals-increasing-exposure-of-deep-ocean-biodiv/">Source / reuse information</a></li>
+<li><a href="content/publications/brito-morales-et-al-2020-climate-velocity.pdf">Published PDF (32 MB)</a></li>
+<li><a href="https://www.nature.com/articles/s41558-020-0773-5">Published paper (Nature Climate Change)</a></li>
 </ul>
 </div>
 <details class="figure-disclosure">
@@ -274,12 +274,55 @@ View IPCC AR6 Figure 3.4
 </div>
 <div class="research-figure">
 <figure class="figure">
-  <video controls="" playsinline="" preload="none" width="768" height="432" poster="content/images/perpetual-ocean-2-poster.jpg" aria-label="Perpetual Ocean 2, silent animation excerpt" aria-describedby="perpetual-ocean-caption">
+  <video id="perpetual-ocean-preview" controls="" muted="" loop="" playsinline="" preload="none" width="768" height="432" poster="content/images/perpetual-ocean-2-poster.jpg" aria-label="Perpetual Ocean 2, silent animation excerpt" aria-describedby="perpetual-ocean-caption">
     <source src="content/media/perpetual-ocean-2-preview.mp4" type="video/mp4">
     <img src="content/images/perpetual-ocean-2-poster.jpg" alt="Temperature-coloured particle trails show currents and eddies around southern Africa." class="figure-img">
   </video>
   <figcaption id="perpetual-ocean-caption"><em>Perpetual Ocean 2: Western Boundary Currents</em> (15-second silent excerpt). Modelled currents and eddies trace the flow around southern Africa. Blue trails indicate cooler water and yellow trails indicate warmer water. Credit: NASA’s Scientific Visualization Studio.</figcaption>
 </figure>
+<script>
+(() => {
+  const video = document.getElementById('perpetual-ocean-preview');
+  if (!video || !('IntersectionObserver' in window)) return;
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let visibility = 0;
+  let pausedForVisibility = false;
+  let pausedByViewer = false;
+
+  function pauseForVisibility() {
+    if (video.paused) return;
+    pausedForVisibility = true;
+    video.pause();
+  }
+
+  function updatePlayback() {
+    if (!visibility || document.hidden) {
+      pauseForVisibility();
+    } else if (visibility >= 0.25 && video.paused && !pausedByViewer && !reducedMotion.matches) {
+      video.muted = true;
+      video.play().catch(() => {}); // Playback remains available through the controls.
+    }
+  }
+
+  video.addEventListener('pause', () => {
+    if (!pausedForVisibility) pausedByViewer = true;
+    pausedForVisibility = false;
+  });
+  video.addEventListener('play', () => { pausedByViewer = false; });
+
+  new IntersectionObserver(([entry]) => {
+    visibility = entry.intersectionRatio;
+    updatePlayback();
+  }, {threshold: [0, 0.25]}).observe(video);
+
+  document.addEventListener('visibilitychange', updatePlayback);
+  reducedMotion.addEventListener('change', () => {
+    if (reducedMotion.matches) pauseForVisibility();
+    else updatePlayback();
+  });
+})();
+</script>
 <div class="figure-links">
 <ul>
 <li><a href="content/images/perpetual-ocean-2-poster.jpg">Static frame</a></li>

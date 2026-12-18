@@ -239,14 +239,41 @@ Filter and map marine megafauna occurrence records in the Eastern Tropical Pacif
 ::::::
 
 :::: {.milestone-band}
-::: {.milestone-shell .readable-copy}
+::::: {.milestone-shell}
 
 ## Recent research updates
 
-- [A static boundary is not a climate strategy](posts/static-boundary-climate-strategy/index.qmd) · December 2026. An explainer and short video on designing marine conservation for a changing ocean.
-- [How I Built an Ocean Climate Downscaling Pipeline](posts/ocean-climate-downscaling-pipeline/index.qmd) · May 2026. A walkthrough of turning coarse climate projections into depth-resolved layers for ecological analysis.
+:::: {.research-updates}
+::: {.research-update}
+```{=html}
+<img src="posts/static-boundary-climate-strategy/whale-and-krill-fishing-vessel.jpg" alt="A whale surfaces near a krill fishing vessel." width="1600" height="1066" loading="lazy" decoding="async">
+```
+
+::: {.update-copy}
+<time datetime="2026-12-08">8 December 2026</time>
+
+### [A static boundary is not a climate strategy](posts/static-boundary-climate-strategy/index.qmd){.stretched-link}
+
+An explainer and short video on designing marine conservation for a changing ocean.
+:::
+:::
+
+::: {.research-update}
+```{=html}
+<img src="content/images/noaa-earth-2026-04-14.jpg" alt="NOAA satellite view of Earth over the Pacific Ocean." width="1255" height="1568" loading="lazy" decoding="async">
+```
+
+::: {.update-copy}
+<time datetime="2026-05-03">3 May 2026</time>
+
+### [How I Built an Ocean Climate Downscaling Pipeline](posts/ocean-climate-downscaling-pipeline/index.qmd){.stretched-link}
+
+A walkthrough of turning coarse climate projections into depth-resolved layers for ecological analysis.
+:::
+:::
+::::
 
 [All posts](posts.qmd){.text-link}
 
-:::
+:::::
 ::::

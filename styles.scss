@@ -983,11 +983,63 @@ main:has(.academic-hero) .milestone-shell {
 }
 
 .home-about .readable-copy > p {
-  max-width: 84ch;
+  max-width: 67ch;
+  font-size: clamp(17px, 1rem + .2vw, 19px);
+  line-height: 1.72;
 }
 
 .home-about .readable-copy > p:last-child {
   margin-bottom: 0;
+}
+
+.research-updates {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+  gap: 1.2rem;
+}
+
+.research-update {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  box-shadow: 0 8px 22px rgba(23, 33, 31, .06);
+}
+
+.research-update > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.35;
+  object-fit: cover;
+}
+
+.update-copy {
+  padding: clamp(1rem, 2vw, 1.5rem);
+}
+
+.update-copy time {
+  color: var(--kelp);
+  font-size: .9rem;
+  font-weight: 650;
+}
+
+.update-copy h3 {
+  margin: .45rem 0 .6rem;
+  font-size: clamp(1.25rem, 1.1rem + .55vw, 1.6rem);
+}
+
+.update-copy p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.research-update:focus-within {
+  outline: 2px solid var(--reef);
+  outline-offset: 3px;
 }
 
 .programme-grid,
